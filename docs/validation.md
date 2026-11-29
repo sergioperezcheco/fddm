@@ -100,3 +100,30 @@ GitHub 工作流只做模板与本地命令验证，未远端执行；main 保�
 远端验证工作流 46294330473 成功，83 个测试通过；main 直接推送场景按设计跳过 trusted-data-validation（该检查只在 PR 执行）。首轮发布工作流 46294422972 在创建草稿后失败：GitHub `releases/tags/catalog-r1` 对草稿返回 404，而已认证的 releases 列表可返回草稿。此时附件数为 0，尚无正式发布。
 
 修复为从已认证的发布列表查找精确标签；新增草稿查找与保留原来源 data 的恢复测试。已预留的 catalog-r1 继续指向 7290bd8f0e47a563db92f37ab0de3d2ed9611360，修复工具从最新 main 执行时只恢复该祖先提交的资料和时间，逐一对比草稿说明/已有附件，禁止标签移动或内容替换。发布前测试增加到 85 项。
+
+
+### catalog-r1 正式发布及 GitHub 设置验收
+
+北京时间 2026-11-30 02:21:29（GitHub UTC 2026-11-29T18:21:29Z）发布 `catalog-r1`，为正式 Latest，非草稿、非预发布。标签及 manifest.sourceCommit 保持 7290bd8f0e47a563db92f37ab0de3d2ed9611360；修复后的发布工具提交为 32cdb23fdcba4c31aebb126f7bf64db1a332fb88。
+
+- Release：https://github.com/solar-42/fddm/releases/tag/catalog-r1
+- 成功发布工作流：https://github.com/solar-42/fddm/actions/runs/46294729450
+- 修复后 CI：https://github.com/solar-42/fddm/actions/runs/46294660740
+- 发布工作流 Node 22：85/85 测试通过，597 条记录验证、698 个仓库文件检查通过。
+
+| 附件 | 字节数 | SHA-256 |
+| --- | ---: | --- |
+| fddm-public.nexttime | 1525091 | f0bb996d4e05424d6de0d4c3e2b0ca1c41bc45ad1cf8c37b501dcb4b66d83c23 |
+| snapshot.ndjson.gz | 193363 | 384060f42e14b0eb4d7d48cb66fce11beed3847571e72f87a52bad7d8e0e0115 |
+| manifest.json | 1016 | 1600e80562d134356234f17b8c6649b146eaffac6bd3b84cf4cd2d5401b96280 |
+| latest.json | 221 | 7c14a99bdd424b516c63e8b9e7eef651d95224b619413e790e605fff56e267a5 |
+
+状态摘要为 `4010586ec6aabdfec708e7cfd14415e52fba4088fe4286aef5547a2df8608ec0`。包含 595 event、1 artist、1 source，无实际媒体条目，private=null；首版 previousReleaseVersion=null、deltas=[]。本机下载正式附件后 verify 成功，解包后的全部 JSON 信息与 data 精确相等。证据保存在忽略目录 `dist/gh-public-r1-download/report.json`。
+
+无认证 curl 对固定 latest.json 和完整包返回 HTTP 200，字节和摘要与认证回读完全相同。系统 Python urllib 曾停在 TLS 握手，已停止该探测并用 curl/gh 完成实测；不将此视为 PWA 浏览器 CORS 验收。
+
+已生效并回读：main 严格要求 proposed-tools/trusted-data-validation、1 个批准、CODEOWNERS、撤销旧批准和解决讨论；禁止强推/删除；保留单维护者管理员例外。Actions 默认只读、禁止代批 PR、只允许 GitHub 官方 Actions、要求 SHA 固定；合并后自动删除分支。Immutable Releases 未启用，未创建 Pages/Cloudflare 资源或长期 Token Secret。
+
+首次部署和发布修复由用户明确授权直接推送 main，GitHub 如实报告使用了管理员保护例外。后续贡献通过 PR 审核；维护者自己无法批准自己的 PR，应核验检查后明确使用管理员合并权限。该配置不构成双人审核。
+
+后续发布演练：在正式 r1 上尝试 --version 2 --mode prepare，远端历史基线恢复及校验成功，随后因状态未变化以 `Catalog unchanged; no release needed` 拒绝，未写新标签或 Release。

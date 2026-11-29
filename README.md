@@ -10,7 +10,7 @@
 - [下载完整公共资料包](https://github.com/solar-42/fddm/releases/latest/download/fddm-public.nexttime)
 - [固定订阅入口 latest.json](https://github.com/solar-42/fddm/releases/latest/download/latest.json)
 
-完整包使用 NTIME002 / content v3，包含全部公共记录、墓碑和当前可分发图片，私人分区为 null。首次版本为 597 条记录，无实际图片、歌曲/专辑实体和歌词正文；歌单仍随演出记录保存。需支持新版格式的客户端或本仓库 CLI 才能读取，现有 PWA/Swift 界面尚未适配。
+完整包使用 NTIME002 / content v3，包含全部公共记录、墓碑和当前可分发图片，私人分区为 null。首个正式版本 [catalog-r1](https://github.com/solar-42/fddm/releases/tag/catalog-r1) 已于 2026-11-30（北京时间）发布：597 条记录，无实际图片、歌曲/专辑实体和歌词正文；歌单仍随演出记录保存。需支持新版格式的客户端或本仓库 CLI 才能读取，现有 PWA/Swift 界面尚未适配。
 
 订阅方读取 latest，再按具体版本取得 manifest；核对摘要后下载快照或匹配本地基线的增量。不得用朋友分享包自报的版本号作为可信基线。详见 [发布与下载](docs/releases.md)。
 
