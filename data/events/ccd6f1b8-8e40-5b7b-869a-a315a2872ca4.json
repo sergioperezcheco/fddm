@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "ccd6f1b8-8e40-5b7b-869a-a315a2872ca4",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2025-03-20|上海|音乐节",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "音乐节",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "festival",
+    "originalType": "音乐节",
+    "status": "unknown",
+    "time": {
+      "date": "2025-03-20",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "上海",
+      "city": "上海",
+      "venue": null,
+      "address": "上海",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "5f183c9f-65bd-5785-9daf-43cafa7cb9d7",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "银河迪厅",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "aa72682a-d25f-547b-a548-6b6b2a102672",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "城市动物园",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "3c378acd-f6b8-553e-9433-3edbdda66fca",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "这是你想要的生活吗",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "3af873e9-a64e-57e9-b797-e8176c7a7109",
+        "position": 4,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "真空",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "f0cc45b3-714d-576a-826e-10277cb82427",
+        "position": 5,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "少年时",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "388cc450-b4f2-50c4-aeb9-ea72f1fd75ec",
+        "position": 6,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "云烟成雨",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "c5d371d8-857d-528f-9c8d-a3843a7baaa6",
+        "position": 7,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "生日祝福歌",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://www.bilibili.com/video/BV1vFXeYxEwh/?spm_id_from=333.337.search-card.all.click",
+        "kind": "other"
+      }
+    ]
+  }
+}

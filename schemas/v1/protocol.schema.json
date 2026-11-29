@@ -1,0 +1,418 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:fddm:schema:v1:protocol",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/channel"
+    },
+    {
+      "$ref": "#/$defs/manifest"
+    },
+    {
+      "$ref": "#/$defs/contribution"
+    }
+  ],
+  "$defs": {
+    "file": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "bytes",
+        "sha256"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "pattern": "^releases/[1-9][0-9]*/(manifest\\.json|snapshot\\.ndjson\\.gz|delta-from-[1-9][0-9]*\\.ndjson\\.gz)$"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "packedFile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "bytes",
+        "sha256",
+        "uncompressedBytes"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "pattern": "^releases/[1-9][0-9]*/(snapshot\\.ndjson\\.gz|delta-from-[1-9][0-9]*\\.ndjson\\.gz)$"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "uncompressedBytes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        }
+      }
+    },
+    "deltaDescriptor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fromVersion",
+        "fromStateSha256",
+        "changedRecordCount",
+        "file"
+      ],
+      "properties": {
+        "fromVersion": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "fromStateSha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "changedRecordCount": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "file": {
+          "$ref": "#/$defs/packedFile"
+        }
+      }
+    },
+    "channel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "documentType",
+        "protocolVersion",
+        "datasetId",
+        "releaseVersion",
+        "manifest"
+      ],
+      "properties": {
+        "documentType": {
+          "const": "channel"
+        },
+        "protocolVersion": {
+          "const": 1
+        },
+        "datasetId": {
+          "const": "fddm"
+        },
+        "releaseVersion": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "manifest": {
+          "$ref": "#/$defs/file"
+        }
+      }
+    },
+    "manifest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "documentType",
+        "protocolVersion",
+        "recordSchemaVersion",
+        "datasetId",
+        "releaseVersion",
+        "previousReleaseVersion",
+        "sourceCommit",
+        "publishedAt",
+        "summary",
+        "stateSha256",
+        "recordCount",
+        "activeRecordCount",
+        "snapshot",
+        "deltas"
+      ],
+      "properties": {
+        "documentType": {
+          "const": "manifest"
+        },
+        "protocolVersion": {
+          "const": 1
+        },
+        "recordSchemaVersion": {
+          "const": 1
+        },
+        "datasetId": {
+          "const": "fddm"
+        },
+        "releaseVersion": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "previousReleaseVersion": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sourceCommit": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "publishedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "stateSha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "recordCount": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "activeRecordCount": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "snapshot": {
+          "$ref": "#/$defs/packedFile"
+        },
+        "deltas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/deltaDescriptor"
+          },
+          "minItems": 0,
+          "maxItems": 30
+        }
+      }
+    },
+    "contribution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "documentType",
+        "protocolVersion",
+        "datasetId",
+        "repository",
+        "submissionId",
+        "baseRelease",
+        "baseManifestSha256",
+        "summary",
+        "changes"
+      ],
+      "properties": {
+        "documentType": {
+          "const": "contribution"
+        },
+        "protocolVersion": {
+          "const": 1
+        },
+        "datasetId": {
+          "const": "fddm"
+        },
+        "repository": {
+          "const": "solar-42/fddm"
+        },
+        "submissionId": {
+          "$ref": "urn:fddm:schema:v1:record#/$defs/uuid"
+        },
+        "baseRelease": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "baseManifestSha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "changes": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "$ref": "#/$defs/create"
+              },
+              {
+                "$ref": "#/$defs/update"
+              },
+              {
+                "$ref": "#/$defs/retire"
+              }
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 50
+        }
+      }
+    },
+    "create": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "action",
+        "record"
+      ],
+      "properties": {
+        "action": {
+          "const": "create"
+        },
+        "record": {
+          "allOf": [
+            {
+              "$ref": "urn:fddm:schema:v1:record"
+            },
+            {
+              "properties": {
+                "kind": {
+                  "enum": [
+                    "artist",
+                    "source",
+                    "song",
+                    "recording",
+                    "album",
+                    "event",
+                    "lyrics"
+                  ]
+                },
+                "revision": {
+                  "const": 1
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "update": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "action",
+        "id",
+        "baseRevision",
+        "baseRecordSha256",
+        "proposedRecord"
+      ],
+      "properties": {
+        "action": {
+          "const": "update"
+        },
+        "id": {
+          "$ref": "urn:fddm:schema:v1:record#/$defs/uuid"
+        },
+        "baseRevision": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "baseRecordSha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "proposedRecord": {
+          "allOf": [
+            {
+              "$ref": "urn:fddm:schema:v1:record"
+            },
+            {
+              "properties": {
+                "kind": {
+                  "enum": [
+                    "artist",
+                    "source",
+                    "song",
+                    "recording",
+                    "album",
+                    "event",
+                    "lyrics"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "retire": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "action",
+        "id",
+        "baseRevision",
+        "baseRecordSha256",
+        "reason",
+        "replacedBy"
+      ],
+      "properties": {
+        "action": {
+          "const": "retire"
+        },
+        "id": {
+          "$ref": "urn:fddm:schema:v1:record#/$defs/uuid"
+        },
+        "baseRevision": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "baseRecordSha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "reason": {
+          "enum": [
+            "duplicate",
+            "incorrect",
+            "rights",
+            "other"
+          ]
+        },
+        "replacedBy": {
+          "anyOf": [
+            {
+              "$ref": "urn:fddm:schema:v1:record#/$defs/uuid"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

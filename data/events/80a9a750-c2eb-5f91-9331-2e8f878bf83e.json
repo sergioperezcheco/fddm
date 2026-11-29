@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "80a9a750-c2eb-5f91-9331-2e8f878bf83e",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2025-01-18|南平|群星演唱会",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "群星演唱会",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "commercial_gala",
+    "originalType": "群星演唱会",
+    "status": "unknown",
+    "time": {
+      "date": "2025-01-18",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "福建",
+      "city": "南平",
+      "venue": null,
+      "address": "南平",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "089b24f4-25f3-5153-94f7-f17f42991c72",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "真空",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "cbeae8f0-a15d-5f78-81a8-f87a6031c6d2",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "和宇宙的温柔关联",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "751fcc23-810b-5e18-9932-661e28a2714b",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "少年时",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "76fe65aa-717e-59dc-9075-ba6768474b44",
+        "position": 4,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "边界",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "88a8fd6c-70de-5acc-8de4-dc3023dce64c",
+        "position": 5,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "银河迪厅",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "84641841-89fc-59d8-849a-65e011af728e",
+        "position": 6,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "下一次",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "8fc49021-dfa9-52c7-a29b-c87945a22d3f",
+        "position": 7,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "云烟成雨",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://www.bilibili.com/video/BV1uaw4e9Ezw?spm_id_from=333.788.recommend_more_video.0&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "kind": "other"
+      }
+    ]
+  }
+}

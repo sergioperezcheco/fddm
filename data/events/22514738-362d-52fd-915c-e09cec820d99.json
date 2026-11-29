@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 1,
+  "id": "22514738-362d-52fd-915c-e09cec820d99",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2017-03-17|广州|一专春酒巡演",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "一专春酒巡演",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "concert",
+    "originalType": "一专春酒巡演",
+    "status": "unknown",
+    "time": {
+      "date": "2017-03-17",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "广东",
+      "city": "广州",
+      "venue": null,
+      "address": "广州",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "34f4c4c4-9737-5b6a-9fd4-eacc2c29bafd",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "往往",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "99156b93-f194-5146-9fc2-89318e26d7b1",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "所以来吧",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "b0adc950-e517-55c2-8ada-11a534edd459",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "等我们老了，就定居在重庆",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "e7b129c2-9a2c-57ca-8da0-d5e4a9bc0e25",
+        "position": 4,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "秋酿",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "1a1794cc-65d0-5e0e-a643-8b76c8530aa9",
+        "position": 5,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "狮子座",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "910b1dc8-f6a4-5c53-83e5-401b0fa0f669",
+        "position": 6,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "爱你就像爱生命",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "d9ac487b-ca89-5da2-90a4-47b434b35684",
+        "position": 7,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "短叹",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "e87d5b11-3f28-5df8-adeb-65075400b6e6",
+        "position": 8,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "八月十五",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "ce239b13-a810-5a01-b904-1ebc1c6f81fd",
+        "position": 9,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "房东的猫",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "ff92ca1f-fdd5-5a9a-8b9a-5f5d41667602",
+        "position": 10,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "简情歌",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "fe7d2e36-ecc2-5e6e-85c3-6e65db98e39a",
+        "position": 11,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "南方姑娘",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "89d80e98-a084-5355-94ed-9ce2d2af3652",
+        "position": 12,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "美好事物",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "8df3d9b0-a1d8-5ab6-896b-223d15c06b07",
+        "position": 13,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "斑马斑马",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://www.youku.com/profile/index/?spm=a2h0c.8166622.PhoneSokuUgc_136.1&uid=UNDAzMjUyMDUzMg==",
+        "kind": "other"
+      }
+    ]
+  }
+}

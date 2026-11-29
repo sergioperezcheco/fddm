@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "a286649b-e496-5466-a24d-cf444aef11f8",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2024-02-16|亳州|群星演唱会",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "群星演唱会",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "commercial_gala",
+    "originalType": "群星演唱会",
+    "status": "unknown",
+    "time": {
+      "date": "2024-02-16",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "安徽",
+      "city": "亳州",
+      "venue": null,
+      "address": "亳州",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "16299853-19ba-5eac-839b-2abe012de6f1",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "所念皆星河",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "e1af8bed-4ed2-52ba-a450-9aa8cce8d3e6",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "下一站茶山刘",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "9b2b932e-bfad-5256-b05a-357bbcad0cae",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "是永不止息的海浪",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "d8e450cb-ad62-5ccf-9c46-6f5cab881a55",
+        "position": 4,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "边界",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "02c279c3-2ec9-56af-b12d-85759ede4dd9",
+        "position": 5,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "银河迪厅",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "fc503c6c-01b1-5c09-a8d7-7c0f52c94566",
+        "position": 6,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "时间简史",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "8e0d1226-fe92-50ad-afef-3cec4ddb4d5e",
+        "position": 7,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "和宇宙的温柔关联",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "57b67640-0c76-5bf8-9035-1b5f11134584",
+        "position": 8,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "云烟成雨",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://www.bilibili.com/video/BV1Ft421Y7TL/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "kind": "other"
+      }
+    ]
+  }
+}

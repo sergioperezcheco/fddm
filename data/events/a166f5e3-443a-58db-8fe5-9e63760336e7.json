@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "a166f5e3-443a-58db-8fe5-9e63760336e7",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2019-10-04|南京|音乐节",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "音乐节",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "festival",
+    "originalType": "音乐节",
+    "status": "unknown",
+    "time": {
+      "date": "2019-10-04",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "江苏",
+      "city": "南京",
+      "venue": null,
+      "address": "南京",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "45bf3b06-63a3-5c95-9b3a-5ba4d68d3fd1",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "美好事物",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "5dfa5604-281b-5537-bbd4-351acf6648af",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "白",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "078d4dc3-137f-56b0-a88b-8f6cc5eb00b5",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "秋酿",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "1c6703e2-a54d-5a60-81c6-02389943d582",
+        "position": 4,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "由于时间与地域的关系",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "9266b620-6cf4-5c3d-a751-96d3755b0a69",
+        "position": 5,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "你是我最愚蠢的一次浪漫",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "f23f6dc2-df45-55ee-ba8d-d60af785ee92",
+        "position": 6,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "下一站茶山刘",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "0059a431-122f-579b-8452-a289905ef849",
+        "position": 7,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "云烟成雨",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "d4bf35f9-bbef-5e32-a6f1-b14c53aa7063",
+        "position": 8,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "至此",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://www.bilibili.com/video/BV1zE411D7xo?spm_id_from=333.788.videopod.episodes&vd_source=1bf4ec9100ad145d8bda4444308e0281&p=2",
+        "kind": "other"
+      }
+    ]
+  }
+}

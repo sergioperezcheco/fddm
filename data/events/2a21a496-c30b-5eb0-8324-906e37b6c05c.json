@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "2a21a496-c30b-5eb0-8324-906e37b6c05c",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2025-05-02|滁州|音乐节",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "音乐节",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "festival",
+    "originalType": "音乐节",
+    "status": "unknown",
+    "time": {
+      "date": "2025-05-02",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "安徽",
+      "city": "滁州",
+      "venue": null,
+      "address": "滁州",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "96240ea7-294a-537b-bbe2-28bf143f4e02",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "所念皆星河",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "4fc15751-23f8-521c-8aeb-66d491fc3a64",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "躺在凌晨五点半的海岸",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "47046b9c-9cc9-513e-842f-db2e1d2b9ed7",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "城市动物园",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "2e09b8c0-737c-5145-91aa-06606d63e308",
+        "position": 4,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "边界",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "c27f3611-2e7e-5836-9ed0-869f36c174af",
+        "position": 5,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "银河迪厅",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "6d9b7905-f849-5050-8543-f55cd48d8084",
+        "position": 6,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "日暮里",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "ee39fe4e-da0b-5301-a754-0fca9c55992a",
+        "position": 7,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "美好事物",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "941479b7-6f56-52c4-a8df-25dbde98d36d",
+        "position": 8,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "云烟成雨",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://www.bilibili.com/video/BV13kVVzuEFy/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "kind": "other"
+      }
+    ]
+  }
+}

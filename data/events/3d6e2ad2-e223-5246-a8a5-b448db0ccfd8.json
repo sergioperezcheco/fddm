@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "3d6e2ad2-e223-5246-a8a5-b448db0ccfd8",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2023-05-02|常州|音乐节",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "音乐节",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "festival",
+    "originalType": "音乐节",
+    "status": "unknown",
+    "time": {
+      "date": "2023-05-02",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "江苏",
+      "city": "常州",
+      "venue": null,
+      "address": "常州",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "275a8f83-7235-5776-ab0d-72e6302b0b79",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "所念皆星河",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "ac956bc7-38d7-5ef9-af2f-8cb837114605",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "是永不止息的海浪",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "c2f60d78-1eb2-5348-abb4-d4537b94c8b9",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "银河迪厅",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "35b40689-634d-568a-8437-131173c42064",
+        "position": 4,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "城市动物园",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "1ae9dc14-f8d2-5891-af00-3af0826f8e5b",
+        "position": 5,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "西部故事",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "92861562-64d1-5e50-9fb3-19c7a67949a0",
+        "position": 6,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "美好事物",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "94d095f0-b9f7-50c4-b702-bf9e9cccb836",
+        "position": 7,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "云烟成雨",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://www.bilibili.com/video/BV12c411T7fH/?spm_id_from=333.788.recommend_more_video.10&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "kind": "other"
+      }
+    ]
+  }
+}

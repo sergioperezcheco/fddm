@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "id": "77357bee-6c92-5326-9f61-9cf4e1dc12f2",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2018-05-25|兰州|音乐节",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "音乐节",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "festival",
+    "originalType": "音乐节",
+    "status": "unknown",
+    "time": {
+      "date": "2018-05-25",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "甘肃",
+      "city": "兰州",
+      "venue": null,
+      "address": "兰州",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "344d7840-88e5-5f83-9964-678107a8a216",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "不知归期的故人",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "00972553-c796-536d-b89d-3eaee0ce8ea4",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "你是我最愚蠢的一次浪漫",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "7d002e00-57ee-5c0f-aa02-cd7c7dbec562",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "秋酿",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "20901e27-10ac-5382-b6fc-32201b27d777",
+        "position": 4,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "云烟成雨",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "45f22ee6-d062-5972-8479-fce3bc7e3cb1",
+        "position": 5,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "下一站茶山刘",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "de5bb372-179f-51ac-9813-55acd2d64837",
+        "position": 6,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "美好事物",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": []
+  }
+}

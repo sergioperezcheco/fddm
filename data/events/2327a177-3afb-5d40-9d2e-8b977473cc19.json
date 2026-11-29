@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 1,
+  "id": "2327a177-3afb-5d40-9d2e-8b977473cc19",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2019-05-25|广州|“生活”巡演",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "“生活”巡演",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "concert",
+    "originalType": "“生活”巡演",
+    "status": "unknown",
+    "time": {
+      "date": "2019-05-25",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "广东",
+      "city": "广州",
+      "venue": null,
+      "address": "广州",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "bf745b9c-3a1d-57ff-a3f9-3c4a5ee9a925",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "独一",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "5173b63f-21bc-5c3e-adc9-c6cefd08cfef",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "白",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "04471b8a-76e8-5a0c-b9ea-48c95fafd4ed",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "亲爱的你",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "5573060b-4627-525c-900a-392ad17f89ce",
+        "position": 4,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "孤独之书",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "add36725-f659-5beb-842e-5b7756bb2be6",
+        "position": 5,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "柔软",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "10094658-71c0-5250-be0a-e85287903cee",
+        "position": 6,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "至此",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "934cc306-8af2-520d-a23b-f772486f75e9",
+        "position": 7,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "简情歌",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "d5713032-ff0d-56b0-b3ff-98283d87e8b8",
+        "position": 8,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "所以来吧",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "9bdb1005-7e0f-5717-9b0b-b463e85ad424",
+        "position": 9,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "这是你想要的生活吗",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "7fc83949-703d-51fe-9374-1e1a3b84e41c",
+        "position": 10,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "秋酿",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "2de8c3df-76c9-5e66-80cb-0156bc2301d5",
+        "position": 11,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "如常",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "d2ef2e5a-26fe-5f90-a92f-8ddaceba9231",
+        "position": 12,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "远去的飞鸟",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "671df97a-5e3d-59a8-b5b9-408c37d1b2ab",
+        "position": 13,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "不知归期的故人",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "31ed6ac3-c83f-5c49-9057-702654cd87b7",
+        "position": 14,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "奇洛李维斯回信",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "99bf0024-e3e7-5b3b-bb8c-de540c8ce89e",
+        "position": 15,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "火车开过破晓",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "d4b20139-c1a3-524a-a454-826af25d5653",
+        "position": 16,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "你是我最愚蠢的一次浪漫",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "eb0e6fe2-3e0f-53af-8ae7-359b8e2b1d96",
+        "position": 17,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "因为时间与地域的关系",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "6450d1bc-bea6-57c6-ba2e-9bd9518885fe",
+        "position": 18,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "等我们老了，就定居在重庆",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "e5737601-3dd0-501d-bfc8-d064a30ebc93",
+        "position": 19,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "给妈妈",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "87b62e35-6e63-55a7-8699-f4e35f8f156f",
+        "position": 20,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "云烟成雨",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "874052c6-28ad-502c-b37c-8c3f29f0306e",
+        "position": 21,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "下一站茶山刘",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "642041b7-c198-5a2e-847c-43562254f8ed",
+        "position": 22,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "房东的猫",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "4ea12ed2-7679-5d29-b7f1-6d1a3414b822",
+        "position": 23,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "美好事物",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://www.bilibili.com/video/BV1A4411x7f9/?spm_id_from=333.337.search-card.all.click",
+        "kind": "other"
+      }
+    ]
+  }
+}

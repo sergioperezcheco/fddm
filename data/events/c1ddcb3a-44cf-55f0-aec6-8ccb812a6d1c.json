@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "id": "c1ddcb3a-44cf-55f0-aec6-8ccb812a6d1c",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2023-05-03|泰安|音乐节",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "音乐节",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "festival",
+    "originalType": "音乐节",
+    "status": "unknown",
+    "time": {
+      "date": "2023-05-03",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "山东",
+      "city": "泰安",
+      "venue": null,
+      "address": "泰安",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "5e4e7be5-913e-512e-b719-1fa46607eed4",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "今天是星期几",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "d46a102c-1717-50dc-bc63-a967ea564536",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "银河迪厅",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "0adb8f85-ca4c-5f3e-8ddc-0418e9dbe465",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "下一站茶山刘",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "83897395-d58a-5735-ba53-d4d9b9d980a8",
+        "position": 4,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "所念皆星河",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "f0421dad-b323-5e64-9367-c386eb50a468",
+        "position": 5,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "西部故事",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "ae5ed84f-47f4-5aa4-9a5e-ce70aaa7916f",
+        "position": 6,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "城市动物园",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "9f72c000-fb86-55e9-ae2b-da5d1096075c",
+        "position": 7,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "时间简史",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "5d84567e-9e6a-5c9a-8523-0a40174d8651",
+        "position": 8,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "此刻是不会再拥有的此刻了",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "8ad8392c-cb72-511b-9355-57eb24ea720c",
+        "position": 9,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "云烟成雨",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://www.bilibili.com/video/BV18T411b7pn/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "kind": "other"
+      }
+    ]
+  }
+}

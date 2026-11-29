@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 1,
+  "id": "a60f2b9f-fb80-53a6-b8e4-30bfeb3ec315",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2024-03-08|香港|世界/青年巡演",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "世界/青年巡演",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "concert",
+    "originalType": "世界/青年巡演",
+    "status": "unknown",
+    "time": {
+      "date": "2024-03-08",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "香港",
+      "city": "香港",
+      "venue": null,
+      "address": "香港",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "54d593cb-3050-501c-933e-5af73053a818",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "浅的堆叠",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "0a2569de-b4ec-5dd0-851e-746ff31e93a6",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "孤独之书",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "63dca0aa-5d61-5da9-802e-0759da6ec8de",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "城市动物园",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "f683740e-0b10-5c5f-8d94-3896084e63ea",
+        "position": 4,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "是永不止息的海浪",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "a75186d2-f85a-5b6a-94ce-eb7a2a7a7133",
+        "position": 5,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "秋酿",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "d0c16e2b-99c0-5b4b-b281-102313f17b44",
+        "position": 6,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "等我们老了，就定居在重庆",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "24431786-89c6-5cfd-9719-4f66f68c985c",
+        "position": 7,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "边界",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "8652dedd-5de6-5486-b74f-f66fd0679576",
+        "position": 8,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "时间简史",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "4d43328e-349a-5030-bb9d-0ec558d01c69",
+        "position": 9,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "和宇宙的温柔关联",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "2c1896b2-2043-5ac2-ade1-94ff37f1da7a",
+        "position": 10,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "街灯晚餐",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "0bae3431-737a-5ca6-8126-c759229153ee",
+        "position": 11,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "所念皆星河",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "3b74d83f-2861-55d3-8e3b-073dabad099e",
+        "position": 12,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "下一站茶山刘",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "fe92fbd1-2404-5011-aa3f-cd0fe9070528",
+        "position": 13,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "Rainy Night+爱你就像爱生命+海+房东的猫+今天是星期几",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "838ddae1-ee74-5f87-b80e-0777eadca709",
+        "position": 14,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "光的房子",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "9866881f-2ca8-5a11-96c1-02d029b8988b",
+        "position": 15,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "如常",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "27fe2bfa-a97b-5383-b5ee-6784c0f6d38f",
+        "position": 16,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "银河迪厅",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "65ae4959-f9b5-53ee-8e04-d3c0582e80e0",
+        "position": 17,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "纵情年代",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "739b91fa-a95e-583f-b26f-2e399bbd5364",
+        "position": 18,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "慢游",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "44fe26a8-6277-5a37-b879-345705c5786b",
+        "position": 19,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "短叹",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "5f69c7d4-191e-57e1-a161-9f535f30610c",
+        "position": 20,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "你是我最愚蠢的一次浪漫",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "cfc2933c-0ad5-59db-a582-3a0b6602342c",
+        "position": 21,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "美好事物",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "fcc043b6-6330-53c5-962f-15c9ef2810d8",
+        "position": 22,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "八月十五+由于时间与地域的关系+小彩之歌+100 days",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "ccd29ca0-c3ee-5015-ba3e-30c576466233",
+        "position": 23,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "云烟成雨",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://www.bilibili.com/video/BV1ox421y7WP/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "kind": "other"
+      }
+    ]
+  }
+}

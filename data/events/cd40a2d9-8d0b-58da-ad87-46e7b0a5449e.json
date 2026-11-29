@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "id": "cd40a2d9-8d0b-58da-ad87-46e7b0a5449e",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2025-06-01|广州|群星演唱会",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "群星演唱会",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "commercial_gala",
+    "originalType": "群星演唱会",
+    "status": "unknown",
+    "time": {
+      "date": "2025-06-01",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "广东",
+      "city": "广州",
+      "venue": null,
+      "address": "广州",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "80f1ee87-9094-577b-abc5-89e1b7e6dc42",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "所念皆星河",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "60fd1f61-05cf-503b-8ce9-50faa9cd510f",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "真空",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "1bd4c7e7-dda5-5f34-84dc-d1f0e8b0aa21",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "躺在凌晨五点半的海岸",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "4c6b6d9d-06a1-5c01-a8c8-588d5e88c002",
+        "position": 4,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "城市动物园",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "f8bc522a-af89-5918-9859-8fa70b1e49da",
+        "position": 5,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "银河迪厅",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "ed8c65e1-769d-50fa-8cd2-57f9bec43f61",
+        "position": 6,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "时间简史",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "b2b624fa-9206-588f-9ad7-03683e2d85f4",
+        "position": 7,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "下一次",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "9c1988a0-75ae-5eff-aa69-4ab283ec7443",
+        "position": 8,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "和宇宙的温柔关联",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "f429c98a-79b4-5a53-ad93-7596c36848d5",
+        "position": 9,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "云烟成雨",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://www.bilibili.com/video/BV1397UzpEer/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "kind": "other"
+      }
+    ]
+  }
+}

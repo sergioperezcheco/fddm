@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "de1d76f0-0ffd-51c5-9fd1-fde6c13c4f85",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2025-07-05|沈阳|时尚音乐大赏",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "时尚音乐大赏",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "commercial_gala",
+    "originalType": "时尚音乐大赏",
+    "status": "unknown",
+    "time": {
+      "date": "2025-07-05",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "辽宁",
+      "city": "沈阳",
+      "venue": null,
+      "address": "沈阳",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "59ec92df-8443-5ba5-bc02-f3b1a5b27a6f",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "云烟成雨",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "bc383394-2bc8-5e02-b363-75f86b6e0492",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "此刻是不会再拥有的此刻了",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://weibo.com/tv/show/1034:5185469852352558?from=old_pc_videoshow",
+        "kind": "other"
+      }
+    ]
+  }
+}

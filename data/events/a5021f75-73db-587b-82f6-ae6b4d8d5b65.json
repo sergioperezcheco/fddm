@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "a5021f75-73db-587b-82f6-ae6b4d8d5b65",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2020-04-26|杭州|踏青音乐会",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "踏青音乐会",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "commercial_gala",
+    "originalType": "踏青音乐会",
+    "status": "unknown",
+    "time": {
+      "date": "2020-04-26",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "浙江",
+      "city": "杭州",
+      "venue": null,
+      "address": "杭州",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "b4025c01-c522-58f1-b961-a9d213fbc298",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "这是你想要的生活吗",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "93d34cfb-0626-5189-95c7-e1214e9b936b",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "海",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "eb83c0de-f405-50dd-9e48-874a78a837b3",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "愿你有故乡",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "de4071f4-84b4-5e91-b27c-d7359b06171d",
+        "position": 4,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "Indigo",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "bad5982f-0651-5922-a33e-e2c8ba38cfc4",
+        "position": 5,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "由于时间与地域的关系",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "0d59a7c5-a636-55af-b1fd-946869c917e1",
+        "position": 6,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "月亮拥抱我",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "90ed2092-4f2a-5459-a2d8-eb699815f270",
+        "position": 7,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "今夜的江滩公园没有烟花跨年",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://www.bilibili.com/video/BV1a5411x7V1/?spm_id_from=333.337.search-card.all.click",
+        "kind": "other"
+      }
+    ]
+  }
+}

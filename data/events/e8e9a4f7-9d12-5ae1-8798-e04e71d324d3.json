@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "e8e9a4f7-9d12-5ae1-8798-e04e71d324d3",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2014-05-14|中南财大|社团巡礼闭幕式",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "社团巡礼闭幕式",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "commercial_gala",
+    "originalType": "社团巡礼闭幕式",
+    "status": "unknown",
+    "time": {
+      "date": "2014-05-14",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "湖北",
+      "city": "武汉",
+      "venue": null,
+      "address": "中南财大",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "4ab683b4-983b-5bce-bd29-3a5dc32cce5d",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "爱的箴言",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": []
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "id": "5cb2e760-1af9-500c-84f8-7383763e4512",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2017-09-09|贵阳|一专秋酿巡演",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "一专秋酿巡演",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "concert",
+    "originalType": "一专秋酿巡演",
+    "status": "unknown",
+    "time": {
+      "date": "2017-09-09",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "贵州",
+      "city": "贵阳",
+      "venue": null,
+      "address": "贵阳",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "3c5c2f90-e066-5777-9926-26792345f23c",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "所以来吧",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "889adae1-9f21-528d-90a1-1c62b835d973",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "简情歌",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "2d26a891-15b9-5597-9fd0-161e5a3f3155",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "美好事物",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "c307fa6f-f566-56ac-96db-71c2278c0a10",
+        "position": 4,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "下一站茶山刘",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "7f96ce98-4f45-585e-86a0-2dd677018703",
+        "position": 5,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "秋酿",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://space.bilibili.com/11382690/video",
+        "kind": "other"
+      }
+    ]
+  }
+}

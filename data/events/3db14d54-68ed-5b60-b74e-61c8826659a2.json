@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "id": "3db14d54-68ed-5b60-b74e-61c8826659a2",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2019-11-16|沈阳|集体演唱会",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "集体演唱会",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "commercial_gala",
+    "originalType": "集体演唱会",
+    "status": "unknown",
+    "time": {
+      "date": "2019-11-16",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "辽宁",
+      "city": "沈阳",
+      "venue": null,
+      "address": "沈阳",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "e9b69906-d4ea-5a04-bdb3-6f1cebca0049",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "火车开过破晓",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "2d79a807-ab55-5133-8a7c-2d1a4703383a",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "独一",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "72fd08ca-8304-52a8-9b2a-75aa127baeb0",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "秋酿",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "2fc7b960-466c-5289-bc7f-31b97de00d57",
+        "position": 4,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "远去的飞鸟",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "8380016e-c2af-5ce6-9145-058834c60f8b",
+        "position": 5,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "至此",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "6d03fc2f-cba6-5fbd-933e-7921911cd5d1",
+        "position": 6,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "愿你有故乡",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "59e742f9-9573-53dd-b4a3-6a20c20bb905",
+        "position": 7,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "美好事物",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "286c7007-5c83-5a69-b40a-c0c23353d5df",
+        "position": 8,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "下一站茶山刘",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "08cb704b-ab9a-5e8f-aaba-bb90bc838166",
+        "position": 9,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "云烟成雨",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://www.bilibili.com/video/BV1oJ411U72F/?spm_id_from=333.788.videocard.19",
+        "kind": "other"
+      }
+    ]
+  }
+}

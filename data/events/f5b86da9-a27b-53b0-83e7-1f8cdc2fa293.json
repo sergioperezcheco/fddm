@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "id": "f5b86da9-a27b-53b0-83e7-1f8cdc2fa293",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2026-11-19|北京|十三周年生日会",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "十三周年生日会",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "concert",
+    "originalType": "十三周年生日会",
+    "status": "unknown",
+    "time": {
+      "date": "2026-11-19",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "北京",
+      "city": "北京",
+      "venue": null,
+      "address": "北京",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "e7a98653-947d-5bf2-8f80-c5ae6f231d23",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "New Boy",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "6c7c4c10-b395-583d-b00d-b62a6c021715",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "不擅生长的树",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "7384fcb7-726b-5a63-b13b-4cb2c719b5da",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "请对我讲",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "def971ed-e968-5117-8f3c-1df2b2b7698f",
+        "position": 4,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "独一",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "e8e7bc36-66dd-58ce-93c2-a03c1c5e2849",
+        "position": 5,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "给遥远的你",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "603ad79e-1482-549e-9177-02cc8ff3f85e",
+        "position": 6,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "我们拥有一扇门吗",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "f1cbd803-b292-5359-aa66-87a4a1b06744",
+        "position": 7,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "房东的猫",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "cbb57c4c-f54e-5f4b-bd5f-5e8dfe3b6d0c",
+        "position": 8,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "Emily，生命是件神奇的事",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "9ee63cc4-a239-558e-b923-b1b286a34e78",
+        "position": 9,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "下一站茶山刘+南方姑娘+米店",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "7a6c5989-e760-5076-9549-ed1c9c2420b9",
+        "position": 10,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "至此",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://www.bilibili.com/video/BV1LPsv69EDk/?spm_id_from=333.788.recommend_more_video.-1&trackid=web_related_0.router-related-2479604-5lvcw.1795143715736.913&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "kind": "other"
+      },
+      {
+        "label": "来源链接",
+        "url": "https://www.bilibili.com/video/BV11Ase6vEkm/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "kind": "other"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "28dda205-d1df-598d-a869-59b4656970e4",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2018-04-20|宁波|二专巡演",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "二专巡演",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "concert",
+    "originalType": "二专巡演",
+    "status": "unknown",
+    "time": {
+      "date": "2018-04-20",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "浙江",
+      "city": "宁波",
+      "venue": null,
+      "address": "宁波",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "unknown",
+    "setlist": [],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://space.bilibili.com/11396204/video",
+        "kind": "other"
+      }
+    ]
+  }
+}

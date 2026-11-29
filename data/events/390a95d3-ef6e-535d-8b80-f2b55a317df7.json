@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "390a95d3-ef6e-535d-8b80-f2b55a317df7",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2014-05-19|中南财大|十佳歌手大赛",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "十佳歌手大赛",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "commercial_gala",
+    "originalType": "十佳歌手大赛",
+    "status": "unknown",
+    "time": {
+      "date": "2014-05-19",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "湖北",
+      "city": "武汉",
+      "venue": null,
+      "address": "中南财大",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "445aa2ae-5584-5ffa-a4fa-b2f65c542ef9",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "鸽子",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": []
+  }
+}

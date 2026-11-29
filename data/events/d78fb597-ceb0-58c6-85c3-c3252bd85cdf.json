@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "d78fb597-ceb0-58c6-85c3-c3252bd85cdf",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2013-12-20|中南财大|中南微声音决赛",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "中南微声音决赛",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "commercial_gala",
+    "originalType": "中南微声音决赛",
+    "status": "unknown",
+    "time": {
+      "date": "2013-12-20",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "湖北",
+      "city": "武汉",
+      "venue": null,
+      "address": "中南财大",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "6b28902c-75af-5be7-87f7-c2d0e4df4b0b",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "南方姑娘",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "e423d749-14c3-591c-a00e-fb78fe567c97",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "孤鸟的歌",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "39fe5dc5-3ceb-5a03-8541-87cc9dec8843",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "冬",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://www.bilibili.com/video/BV1pd4y1m7Wg/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "kind": "other"
+      },
+      {
+        "label": "来源链接",
+        "url": "https://www.bilibili.com/video/BV1nT4y1L71y/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "kind": "other"
+      }
+    ]
+  }
+}

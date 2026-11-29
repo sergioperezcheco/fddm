@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "6b77e198-7166-52ff-bab0-3ccbef5b6f1f",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2026-04-11|澳门|微博文化交流之夜",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "微博文化交流之夜",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "commercial_gala",
+    "originalType": "微博文化交流之夜",
+    "status": "unknown",
+    "time": {
+      "date": "2026-04-11",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "澳门",
+      "city": "澳门",
+      "venue": null,
+      "address": "澳门",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "6884a702-0266-59a0-a05a-8a125cfb6f80",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "日暮里",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://www.bilibili.com/video/BV16dDyBnExr?spm_id_from=333.788.videopod.sections&vd_source=1bf4ec9100ad145d8bda4444308e0281&p=2",
+        "kind": "other"
+      }
+    ]
+  }
+}

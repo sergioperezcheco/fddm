@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "3ead9395-6ca8-5ea8-a7a0-a9df6d8e873d",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2016-12-08|中南财大|法学院新生才艺大赛",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "法学院新生才艺大赛",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "commercial_gala",
+    "originalType": "法学院新生才艺大赛",
+    "status": "unknown",
+    "time": {
+      "date": "2016-12-08",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "湖北",
+      "city": "武汉",
+      "venue": null,
+      "address": "中南财大",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "766f8a2e-cff6-5209-a8c3-32b244645f2f",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "爱你就像爱生命",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "ab8ba219-70c1-528f-894e-36b3ae1c8738",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "八月十五",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://www.bilibili.com/video/BV12x411z7tu/?buvid=Y146CC1C245D63EB4A419FFA6F6872BDF851&from_spmid=main.my-history.0.0&is_story_h5=false&mid=IQgca6kP1FdpnCxLrfTxkg%3D%3D&p=1&plat_id=122&share_from=ugc&share_medium=iphone&share_plat=ios&share_session_id=8334FAF9-2A4A-4429-896E-02EE72A121FB&share_source=WEIXIN&share_tag=s_i&spmid=united.player-video-detail.0.0&timestamp=1698142153&unique_k=ItP0RfW&up_id=4268312&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "kind": "other"
+      }
+    ]
+  }
+}

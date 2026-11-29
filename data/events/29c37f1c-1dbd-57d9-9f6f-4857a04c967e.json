@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "29c37f1c-1dbd-57d9-9f6f-4857a04c967e",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2013-12-11|中南财大|吉他协会晚会",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "吉他协会晚会",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "commercial_gala",
+    "originalType": "吉他协会晚会",
+    "status": "unknown",
+    "time": {
+      "date": "2013-12-11",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "湖北",
+      "city": "武汉",
+      "venue": null,
+      "address": "中南财大",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "700371f2-1d41-5c59-9e4c-7d5d4442e7cc",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "关于郑州的记忆",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "7084bc3e-3f9e-5790-a031-fd74d67f987b",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "连衣裙",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "ff9e7e33-690d-5e89-a798-6e73b1a22d76",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "米店",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "17253f77-7c10-570b-a111-9dd0a85e149c",
+        "position": 4,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "梦醒了",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://v.youku.com/v_show/id_XMzkyMjkyMjk5Ng==.html?playMode=pugv&frommaciku=1",
+        "kind": "other"
+      }
+    ]
+  }
+}

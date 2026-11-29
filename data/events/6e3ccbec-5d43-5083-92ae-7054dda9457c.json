@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "6e3ccbec-5d43-5083-92ae-7054dda9457c",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2017-05-03|珠海|一专热夏巡演",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "一专热夏巡演",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "concert",
+    "originalType": "一专热夏巡演",
+    "status": "unknown",
+    "time": {
+      "date": "2017-05-03",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "广东",
+      "city": "珠海",
+      "venue": null,
+      "address": "珠海",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "unknown",
+    "setlist": [],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://www.youku.com/profile/index/?spm=a2h0c.8166622.PhoneSokuUgc_19.1&uid=UMzYyMjA4OTk2",
+        "kind": "other"
+      }
+    ]
+  }
+}

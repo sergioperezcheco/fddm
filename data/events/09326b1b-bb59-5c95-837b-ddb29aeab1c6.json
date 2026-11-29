@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "09326b1b-bb59-5c95-837b-ddb29aeab1c6",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2016-06-11|中南财大|182校园演唱会",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "182校园演唱会",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "concert",
+    "originalType": "182校园演唱会",
+    "status": "unknown",
+    "time": {
+      "date": "2016-06-11",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "湖北",
+      "city": "武汉",
+      "venue": null,
+      "address": "中南财大",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "f66b1dc2-b6d4-5350-9000-599b768e2151",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "荒岛",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "5ac7f643-683d-5f6f-bf0b-9ec621718090",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "你是我最愚蠢的一次浪漫",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "6d704e2f-f829-5b81-b551-6b244188f09b",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "南方姑娘",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://v.youku.com/v_show/id_XMTcwMDQ2ODM0NA==.html?spm=a2hcb.profile.app.5~5!2~5~5!3~5!2~5~5!17~A!2&playMode=pugv",
+        "kind": "other"
+      },
+      {
+        "label": "来源链接",
+        "url": "https://v.youku.com/v_show/id_XMTY3NDE1Njg0OA==.html?playMode=pugv",
+        "kind": "other"
+      }
+    ]
+  }
+}

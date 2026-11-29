@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "60e50032-b312-5947-94c2-e6e94aa4f50c",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2017-10-04|上海|音乐节",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "音乐节",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "festival",
+    "originalType": "音乐节",
+    "status": "unknown",
+    "time": {
+      "date": "2017-10-04",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "上海",
+      "city": "上海",
+      "venue": null,
+      "address": "上海",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "unknown",
+    "setlist": [],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://music.163.com/#/video?id=26C08AC0EB3568BF0E54580A64B093D4",
+        "kind": "other"
+      }
+    ]
+  }
+}

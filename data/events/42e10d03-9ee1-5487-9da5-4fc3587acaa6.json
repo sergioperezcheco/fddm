@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "42e10d03-9ee1-5487-9da5-4fc3587acaa6",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2017-09-07|凯里|一专秋酿巡演",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "一专秋酿巡演",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "concert",
+    "originalType": "一专秋酿巡演",
+    "status": "unknown",
+    "time": {
+      "date": "2017-09-07",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "贵州",
+      "city": "凯里",
+      "venue": null,
+      "address": "凯里",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "unknown",
+    "setlist": [],
+    "links": []
+  }
+}

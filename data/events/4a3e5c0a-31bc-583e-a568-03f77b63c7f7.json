@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "4a3e5c0a-31bc-583e-a568-03f77b63c7f7",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2017-05-13|青岛|一专热夏巡演",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "一专热夏巡演",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "concert",
+    "originalType": "一专热夏巡演",
+    "status": "unknown",
+    "time": {
+      "date": "2017-05-13",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "山东",
+      "city": "青岛",
+      "venue": null,
+      "address": "青岛",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "unknown",
+    "setlist": [],
+    "links": []
+  }
+}

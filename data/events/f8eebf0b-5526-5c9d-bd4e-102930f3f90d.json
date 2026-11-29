@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "f8eebf0b-5526-5c9d-bd4e-102930f3f90d",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2018-04-13|苏州|二专巡演",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "二专巡演",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "concert",
+    "originalType": "二专巡演",
+    "status": "unknown",
+    "time": {
+      "date": "2018-04-13",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "江苏",
+      "city": "苏州",
+      "venue": null,
+      "address": "苏州",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "unknown",
+    "setlist": [],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://space.bilibili.com/10469156",
+        "kind": "other"
+      }
+    ]
+  }
+}

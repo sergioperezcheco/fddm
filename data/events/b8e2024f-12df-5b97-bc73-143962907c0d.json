@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 1,
+  "id": "b8e2024f-12df-5b97-bc73-143962907c0d",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2016-08-12|成都|小酒馆演出",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "小酒馆演出",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "commercial_gala",
+    "originalType": "小酒馆演出",
+    "status": "unknown",
+    "time": {
+      "date": "2016-08-12",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "四川",
+      "city": "成都",
+      "venue": null,
+      "address": "成都",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "18465ab6-4238-5112-a55d-1355001aebc6",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "所以来吧",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "f9f1f805-9ba3-512c-85dc-95729a602d43",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "秋酿",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "6d0089f0-5817-50b1-828e-57cc045ce56e",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "简情歌",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "3cc817ab-745e-5506-aa4f-0e361c78691f",
+        "position": 4,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "野百合也有春天",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "3ccc8018-3880-5843-a496-3aa7a72b9051",
+        "position": 5,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "宠爱+倔强+他夏了夏天+青春修炼手册",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "3575e077-da8a-59b2-b224-97a72521c49b",
+        "position": 6,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "成都",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "52d6a5da-2e80-5e70-ac07-96b50b8302a1",
+        "position": 7,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "少年锦时",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "841849fa-bb14-532d-8951-ae86c542c9c1",
+        "position": 8,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "美好事物",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "5a988a90-9b21-517c-a0fe-aed725710ed0",
+        "position": 9,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "爱你就像爱生命",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "a24e363d-2f7f-59ae-9ea8-ee2714abdc7c",
+        "position": 10,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "连衣裙",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "9793e239-3e9b-5383-9ff6-860ec47a05c3",
+        "position": 11,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "斑马斑马",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://www.youku.com/profile/index/?spm=a2h0c.8166622.PhoneSokuUgc_17.1&uid=UMzY2MjAyNjMyMA==",
+        "kind": "other"
+      }
+    ]
+  }
+}

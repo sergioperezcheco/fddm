@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "0997fdf8-5a2a-5bb3-b73f-3da9663091f8",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2020-09-26|北京|北京国际车展",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "北京国际车展",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "commercial_gala",
+    "originalType": "北京国际车展",
+    "status": "unknown",
+    "time": {
+      "date": "2020-09-26",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "北京",
+      "city": "北京",
+      "venue": null,
+      "address": "北京",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "07ce4796-7060-548c-aaeb-c65bf98c5024",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "初恋的朦胧诗",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://weibo.com/tv/show/1034:4553367091871752?from=old_pc_videoshow",
+        "kind": "other"
+      }
+    ]
+  }
+}

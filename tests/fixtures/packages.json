@@ -1,0 +1,116 @@
+[
+  {
+    "format": "nexttime.package",
+    "containerVersion": 2,
+    "contentSchemaVersion": 1,
+    "packageId": "32a65109-70f4-5d4b-9f31-3ad2a8115de7",
+    "createdAt": "2026-11-29T12:00:00Z",
+    "generator": {
+      "name": "NextTime protocol fixture",
+      "version": "1.0"
+    },
+    "scope": "full_event",
+    "rootEventIds": [
+      "c887e20d-8b7f-5820-a483-1dda879bccd2"
+    ],
+    "contentSha256": "697d3b70a764046ba2dee13f817352597c6a7b45e3bb619ed1e5f581d23f3011",
+    "content": {
+      "format": "nexttime.content",
+      "schemaVersion": 1,
+      "authors": [
+        {
+          "id": "af078437-4427-555c-8b0f-e574dfdd043d",
+          "displayName": "示例作者"
+        }
+      ],
+      "events": [
+        {
+          "id": "c887e20d-8b7f-5820-a483-1dda879bccd2",
+          "authorId": "af078437-4427-555c-8b0f-e574dfdd043d",
+          "revisionId": "097de173-381a-5c95-971d-24fa77743934",
+          "createdAt": "2026-11-29T12:00:00Z",
+          "updatedAt": "2026-11-29T12:00:00Z",
+          "publicRef": null,
+          "fields": {
+            "title": "协议演示场次（非真实演出）",
+            "artistNames": [
+              "示例乐队"
+            ],
+            "performanceType": "concert",
+            "originalType": null,
+            "status": "completed",
+            "time": {
+              "date": "2026-11-28",
+              "startsAt": null,
+              "timeZone": "Asia/Shanghai"
+            },
+            "location": {
+              "mode": "physical",
+              "countryCode": "CN",
+              "region": "上海市",
+              "city": "上海市",
+              "venue": null,
+              "address": null,
+              "coordinates": null,
+              "mapUrl": null
+            },
+            "setlistStatus": "unknown",
+            "setlist": [],
+            "links": []
+          },
+          "coverAssetId": null,
+          "publicMedia": []
+        }
+      ],
+      "memories": [
+        {
+          "id": "5d43a52d-4024-5cce-bf25-07f862b7fd2b",
+          "authorId": "af078437-4427-555c-8b0f-e574dfdd043d",
+          "eventId": "c887e20d-8b7f-5820-a483-1dda879bccd2",
+          "revisionId": "f724b5ab-e386-5a9e-a57f-260c1195dec0",
+          "createdAt": "2026-11-29T12:00:00Z",
+          "updatedAt": "2026-11-29T12:00:00Z",
+          "extent": "full",
+          "derivedFromRevisionId": null,
+          "personalTitle": null,
+          "flags": {
+            "offline": true,
+            "online": false,
+            "wish": false,
+            "organized": true
+          },
+          "note": "仅用于说明文件格式。",
+          "coverAssetId": null,
+          "fragments": [
+            {
+              "id": "9440aed5-1347-5c96-89b2-6c2225e96b87",
+              "revisionId": "1aafafae-0b1d-5205-bc1a-6ca8dbbe64e5",
+              "createdAt": "2026-11-29T12:00:00Z",
+              "updatedAt": "2026-11-29T12:00:00Z",
+              "title": "开场的灯光",
+              "text": "这是一段自创的协议演示文字。",
+              "stage": "show",
+              "occurredAt": {
+                "precision": "date",
+                "value": "2026-11-28",
+                "timeZone": "Asia/Shanghai"
+              },
+              "place": "示例场馆",
+              "links": [],
+              "media": [],
+              "coverAssetId": null,
+              "attribution": []
+            }
+          ],
+          "pendingMedia": [],
+          "attribution": []
+        }
+      ],
+      "assets": [],
+      "publicSnapshots": [],
+      "overrides": [],
+      "eventBindings": []
+    },
+    "entries": []
+  }
+]

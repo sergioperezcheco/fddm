@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "4c2a61e2-97dc-5a69-b9d6-464f150d3f8b",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2024-01-22|大理|微博旅游之夜",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "微博旅游之夜",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "commercial_gala",
+    "originalType": "微博旅游之夜",
+    "status": "unknown",
+    "time": {
+      "date": "2024-01-22",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "云南",
+      "city": "大理",
+      "venue": null,
+      "address": "大理",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "31046a26-e6e9-5477-aa12-ab0e52a1b41c",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "美好事物",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://www.bilibili.com/video/BV1ZW4y1F7dA?p=3&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "kind": "other"
+      }
+    ]
+  }
+}

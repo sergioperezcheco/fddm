@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "13eeda8a-7a0c-58ee-8752-3f5ff228a96b",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2025-11-29|澳门|摇滚美食节",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "摇滚美食节",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "festival",
+    "originalType": "摇滚美食节",
+    "status": "unknown",
+    "time": {
+      "date": "2025-11-29",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "澳门",
+      "city": "澳门",
+      "venue": null,
+      "address": "澳门",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "1314164a-8d94-57e6-b4a2-d774596ee959",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "所念皆星河",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "997b8fa7-8b34-5b97-bfde-2e42fdeb2480",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "日暮里",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "a671326d-9e52-5c6e-bd08-6152f2ad00f1",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "和宇宙的温柔关联",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "2e0d7292-8a8c-527c-966d-2ab558b2ec3c",
+        "position": 4,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "云烟成雨",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://www.douyin.com/user/MS4wLjABAAAAxx3ICJvnk7nU1Vlc8gDu-EyvkA1TAhKxBjyrnCJUisc/search/%E6%88%BF%E4%B8%9C%E7%9A%84%E7%8C%AB%20%E7%BE%8E%E9%A3%9F%E8%8A%82?aid=6d1872b6-f7fa-462f-ad15-a3fe4b9eaae2&modal_id=7578153239813512357&type=general",
+        "kind": "other"
+      }
+    ]
+  }
+}

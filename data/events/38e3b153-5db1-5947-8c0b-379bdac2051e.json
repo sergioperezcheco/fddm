@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "38e3b153-5db1-5947-8c0b-379bdac2051e",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2026-11-08|厦门|金鸡百花时尚之夜",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "金鸡百花时尚之夜",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "commercial_gala",
+    "originalType": "金鸡百花时尚之夜",
+    "status": "unknown",
+    "time": {
+      "date": "2026-11-08",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "福建",
+      "city": "厦门",
+      "venue": null,
+      "address": "厦门",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "eba8e939-e97b-53e8-a1c8-5c4d27b449cb",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "河与流",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "c9252d9a-4047-5487-8100-ca997f056967",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "云烟成雨",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://www.xiaohongshu.com/explore/6af130b7000000002c019a72",
+        "kind": "other"
+      }
+    ]
+  }
+}

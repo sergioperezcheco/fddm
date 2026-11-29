@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "a2b9ef14-8472-5dee-9d8f-ef2360ff6408",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2014-06-15|中南财大|小黑出国前演出",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "小黑出国前演出",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "commercial_gala",
+    "originalType": "小黑出国前演出",
+    "status": "unknown",
+    "time": {
+      "date": "2014-06-15",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "湖北",
+      "city": "武汉",
+      "venue": null,
+      "address": "中南财大",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "unknown",
+    "setlist": [],
+    "links": []
+  }
+}

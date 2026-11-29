@@ -1,0 +1,9 @@
+{
+  "reportSha256": "8c54d124187598c41cef68a40b33a66c20b89571e24e4b1973a765fa1ab8fba5",
+  "approved": true,
+  "reviewer": "仓库维护者（会话授权）",
+  "rightsBasis": "维护者明确指示将已核对的公开演出事实、歌单题名和来源链接采纳到本地 data；保留来源及第三方权利声明，不主张对原始在线文档、歌词正文或媒体重新许可。",
+  "notes": "2026-11-30 会话指令确认：地区城市按照 PWA 修改候选，修正线上活动，沿用 PWA 已修复链接，并直接合并到 data。593 场与 PWA 对照；另外 2 场保留已核对在线候选。保留在线更完整链接，移除小红书分享参数。",
+  "approvalScope": "local-data-adoption",
+  "thirdPartyLicenseStatus": "No additional third-party license is asserted by this local adoption."
+}

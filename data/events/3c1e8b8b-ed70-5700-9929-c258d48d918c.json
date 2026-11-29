@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "3c1e8b8b-ed70-5700-9929-c258d48d918c",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2017-11-03|太原|好乐队对决",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "好乐队对决",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "commercial_gala",
+    "originalType": "好乐队对决",
+    "status": "unknown",
+    "time": {
+      "date": "2017-11-03",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "山西",
+      "city": "太原",
+      "venue": null,
+      "address": "太原",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "31647059-a24f-53b5-97f6-87f924549fb3",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "不知归期的故人",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "2f86682e-1af3-5063-bb51-29114ecb162f",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "所以来吧",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "eb580dbb-0305-5c5d-9ee5-fd6351fee0b2",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "你是我最愚蠢的一次浪漫",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "d2fc1702-2bfd-5376-89cc-c0de3c4d310e",
+        "position": 4,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "秋酿",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "00bdd69f-797f-5c6c-993d-b14e8ef71df4",
+        "position": 5,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "云烟成雨",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://space.bilibili.com/11838899?spm_id_from=333.337.search-card.all.click",
+        "kind": "other"
+      },
+      {
+        "label": "来源链接",
+        "url": "https://www.youku.com/profile/index/?spm=a2hcb.profile.app.5~5!2~5~5!3~5!2~5~DL!4~DD~H4~A&uid=UMzYyNTMzMjAzMg==",
+        "kind": "other"
+      }
+    ]
+  }
+}

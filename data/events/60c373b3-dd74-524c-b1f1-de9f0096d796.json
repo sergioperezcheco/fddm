@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "60c373b3-dd74-524c-b1f1-de9f0096d796",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2017-08-13|泉州|星越音乐季",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "星越音乐季",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "commercial_gala",
+    "originalType": "星越音乐季",
+    "status": "unknown",
+    "time": {
+      "date": "2017-08-13",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "福建",
+      "city": "泉州",
+      "venue": null,
+      "address": "泉州",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "unknown",
+    "setlist": [],
+    "links": []
+  }
+}

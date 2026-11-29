@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "cbc6b765-1655-55c2-9bf1-c49019b866d8",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2024-10-17|杭州|浙传歌会",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "浙传歌会",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "commercial_gala",
+    "originalType": "浙传歌会",
+    "status": "unknown",
+    "time": {
+      "date": "2024-10-17",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "浙江",
+      "city": "杭州",
+      "venue": null,
+      "address": "杭州",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "2e41444c-66bf-5b69-8189-cf4f2aa85e18",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "秋酿",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "b005b6c9-8089-5520-9bab-9c34cca48ae0",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "下一站茶山刘",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "d928a917-1c5e-53a0-a2c0-857e565315bd",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "云烟成雨",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://www.xiaohongshu.com/explore/671140a7000000001b012c0d?app_platform=android&ignoreEngage=true&app_version=8.56.0&share_from_user_hidden=true&type=video&author_share=1&xhsshare=CopyLink&shareRedId=N0o2MDM1RUs2NzUyOTgwNjc0OTlFNkk6&apptime=1729231240&share_id=d66997d90eff4adfa408b8b90b8ec7b2",
+        "kind": "other"
+      }
+    ]
+  }
+}

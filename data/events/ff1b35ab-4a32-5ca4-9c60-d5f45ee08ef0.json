@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 1,
+  "id": "ff1b35ab-4a32-5ca4-9c60-d5f45ee08ef0",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2016-06-19|中南财大|毕业演出",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "毕业演出",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "commercial_gala",
+    "originalType": "毕业演出",
+    "status": "unknown",
+    "time": {
+      "date": "2016-06-19",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "湖北",
+      "city": "武汉",
+      "venue": null,
+      "address": "中南财大",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "4242441d-7ced-5be9-b482-018686dac2b7",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "唱不了一首欢乐的歌",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "65c9995f-6592-5c57-a445-264c08a8e2bd",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "荒岛",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "61cf5c75-4477-5a53-b476-886e6be9088c",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "远乡（愿你有故乡）",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "1db0ff43-256d-501c-bffa-0a1801bded14",
+        "position": 4,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "一颗会开花的树",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "bf595d50-b78d-500d-b860-6d3ba2c7f3c5",
+        "position": 5,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "秋酿",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "574b8233-ae6d-529a-b4c3-21d42a245ca4",
+        "position": 6,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "于是我不再唱歌",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "e7d25502-e420-53ff-9a15-a81ffb28bc6c",
+        "position": 7,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "你是我最愚蠢的一次浪漫",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "9a1784aa-2dd8-5637-a10e-df35cb6a1fa2",
+        "position": 8,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "所以来吧",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "b7f624d9-e741-5dd5-a235-2a411e93e12a",
+        "position": 9,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "七里香",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "4c9888fc-9411-56a7-b9ae-9899798e8aab",
+        "position": 10,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "美好事物",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "f7bfe452-c4b6-5745-b364-ae1afa48633a",
+        "position": 11,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "成都",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "dff4bc9a-0827-53e0-9d2f-5c9bc073d40e",
+        "position": 12,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "关于郑州的记忆",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "894b5b41-7932-50b2-88e4-456a86dbbb36",
+        "position": 13,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "二十岁的某一天",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "2dda3e24-af53-5e0e-81f9-65bcdd936ca2",
+        "position": 14,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "少年锦时",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "73d54ee9-e697-50d5-a21a-3650344444d7",
+        "position": 15,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "小幸运",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "b6ebf8e7-6cc3-5f1b-8b2d-71d7ab21e3ed",
+        "position": 16,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "简情歌",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "2e708961-64ea-59c3-a8ac-a0fca49edb32",
+        "position": 17,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "不再让你孤单",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "9a4ee47b-6738-5227-a5b1-a9343d3eab4c",
+        "position": 18,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "斑马斑马",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "b4594790-ef3d-5e7c-9490-dbbaca46a8e9",
+        "position": 19,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "一个人的北京",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "7e51ca8c-6990-5030-a5b3-194c01580211",
+        "position": 20,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "当",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://www.youku.com/profile/index/?spm=a2h0c.8166622.PhoneSokuUgc_35.1&uid=UMzcyMTY4MDAw",
+        "kind": "other"
+      },
+      {
+        "label": "来源链接",
+        "url": "https://www.bilibili.com/video/BV1yb41187Bz/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "kind": "other"
+      }
+    ]
+  }
+}

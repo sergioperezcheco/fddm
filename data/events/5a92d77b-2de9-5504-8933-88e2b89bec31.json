@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "5a92d77b-2de9-5504-8933-88e2b89bec31",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2013-11-15|中南财大|文澜小剧场演出",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "文澜小剧场演出",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "commercial_gala",
+    "originalType": "文澜小剧场演出",
+    "status": "unknown",
+    "time": {
+      "date": "2013-11-15",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "湖北",
+      "city": "武汉",
+      "venue": null,
+      "address": "中南财大",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "215601a3-8dfa-56b1-9810-e51451f6f3c2",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "安河桥",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "9cf02b7b-2ece-52c1-bdfa-cf3842eb7bd3",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "时光机",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "995dd909-1b1e-5e2a-9420-e99c349e084a",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "南方姑娘",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "58412dd6-a3a5-544a-851c-a418054ed37b",
+        "position": 4,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "一个人的北京",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://v.youku.com/v_show/id_XNjM1MzQwNDI4.html?sharefrom=iphone&x",
+        "kind": "other"
+      }
+    ]
+  }
+}

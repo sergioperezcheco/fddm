@@ -1,0 +1,791 @@
+{
+  "sourceUrl": "https://docs.qq.com/sheet/DQ3JmbHROUWVvSUVo",
+  "sheetId": "000001",
+  "sheetName": "演出现场记录",
+  "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+  "artistId": "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78",
+  "artistName": "房东的猫",
+  "title": "房东的猫演出现场记录等资料全集",
+  "typeRules": [
+    {
+      "pattern": "音乐节",
+      "value": "festival"
+    },
+    {
+      "pattern": "^(?:音乐祭|青春电音节|摇滚美食节)$",
+      "value": "festival"
+    },
+    {
+      "pattern": "^(?:182校园演唱会|一专知寒预演|一专知寒巡演|一专春酒巡演|一专热夏巡演|一专秋酿巡演|二专巡演|二专巡演特别场|EP巡演|世界/青年巡演|“生活”巡演|“生活”巡演特别场|北美巡演|浮光咖啡圣诞专场|专场音乐会|不枉少年演唱会|七周年演唱会|十周年特别场|“树说”专场|十三周年生日会|四专首唱会|风花雪月音乐会|演唱会|VR演唱会)$",
+      "value": "concert"
+    },
+    {
+      "pattern": ".*",
+      "value": "commercial_gala"
+    }
+  ],
+  "locationMap": {
+    "亳州": {
+      "region": "安徽",
+      "city": "亳州",
+      "mode": "physical"
+    },
+    "六安": {
+      "region": "安徽",
+      "city": "六安",
+      "mode": "physical"
+    },
+    "合肥": {
+      "region": "安徽",
+      "city": "合肥",
+      "mode": "physical"
+    },
+    "滁州": {
+      "region": "安徽",
+      "city": "滁州",
+      "mode": "physical"
+    },
+    "芜湖": {
+      "region": "安徽",
+      "city": "芜湖",
+      "mode": "physical"
+    },
+    "阜阳": {
+      "region": "安徽",
+      "city": "阜阳",
+      "mode": "physical"
+    },
+    "黄山": {
+      "region": "安徽",
+      "city": "黄山",
+      "mode": "physical"
+    },
+    "澳门": {
+      "region": "澳门",
+      "city": "澳门",
+      "mode": "physical"
+    },
+    "北京": {
+      "region": "北京",
+      "city": "北京",
+      "mode": "physical"
+    },
+    "南平": {
+      "region": "福建",
+      "city": "南平",
+      "mode": "physical"
+    },
+    "厦门": {
+      "region": "福建",
+      "city": "厦门",
+      "mode": "physical"
+    },
+    "泉州": {
+      "region": "福建",
+      "city": "泉州",
+      "mode": "physical"
+    },
+    "福州": {
+      "region": "福建",
+      "city": "福州",
+      "mode": "physical"
+    },
+    "兰州": {
+      "region": "甘肃",
+      "city": "兰州",
+      "mode": "physical"
+    },
+    "东莞": {
+      "region": "广东",
+      "city": "东莞",
+      "mode": "physical"
+    },
+    "佛山": {
+      "region": "广东",
+      "city": "佛山",
+      "mode": "physical"
+    },
+    "广州": {
+      "region": "广东",
+      "city": "广州",
+      "mode": "physical"
+    },
+    "惠州": {
+      "region": "广东",
+      "city": "惠州",
+      "mode": "physical"
+    },
+    "汕头": {
+      "region": "广东",
+      "city": "汕头",
+      "mode": "physical"
+    },
+    "河源": {
+      "region": "广东",
+      "city": "河源",
+      "mode": "physical"
+    },
+    "深圳": {
+      "region": "广东",
+      "city": "深圳",
+      "mode": "physical"
+    },
+    "珠海": {
+      "region": "广东",
+      "city": "珠海",
+      "mode": "physical"
+    },
+    "茂名": {
+      "region": "广东",
+      "city": "茂名",
+      "mode": "physical"
+    },
+    "顺德": {
+      "region": "广东",
+      "city": "顺德",
+      "mode": "physical"
+    },
+    "南宁": {
+      "region": "广西",
+      "city": "南宁",
+      "mode": "physical"
+    },
+    "柳州": {
+      "region": "广西",
+      "city": "柳州",
+      "mode": "physical"
+    },
+    "桂林": {
+      "region": "广西",
+      "city": "桂林",
+      "mode": "physical"
+    },
+    "河池": {
+      "region": "广西",
+      "city": "河池",
+      "mode": "physical"
+    },
+    "百色": {
+      "region": "广西",
+      "city": "百色",
+      "mode": "physical"
+    },
+    "凯里": {
+      "region": "贵州",
+      "city": "凯里",
+      "mode": "physical"
+    },
+    "安顺": {
+      "region": "贵州",
+      "city": "安顺",
+      "mode": "physical"
+    },
+    "贵阳": {
+      "region": "贵州",
+      "city": "贵阳",
+      "mode": "physical"
+    },
+    "万宁": {
+      "region": "海南",
+      "city": "万宁",
+      "mode": "physical"
+    },
+    "三亚": {
+      "region": "海南",
+      "city": "三亚",
+      "mode": "physical"
+    },
+    "海口": {
+      "region": "海南",
+      "city": "海口",
+      "mode": "physical"
+    },
+    "保定": {
+      "region": "河北",
+      "city": "保定",
+      "mode": "physical"
+    },
+    "唐山": {
+      "region": "河北",
+      "city": "唐山",
+      "mode": "physical"
+    },
+    "张家口": {
+      "region": "河北",
+      "city": "张家口",
+      "mode": "physical"
+    },
+    "涿州": {
+      "region": "河北",
+      "city": "涿州",
+      "mode": "physical"
+    },
+    "石家庄": {
+      "region": "河北",
+      "city": "石家庄",
+      "mode": "physical"
+    },
+    "秦皇岛": {
+      "region": "河北",
+      "city": "秦皇岛",
+      "mode": "physical"
+    },
+    "邯郸": {
+      "region": "河北",
+      "city": "邯郸",
+      "mode": "physical"
+    },
+    "新乡": {
+      "region": "河南",
+      "city": "新乡",
+      "mode": "physical"
+    },
+    "洛阳": {
+      "region": "河南",
+      "city": "洛阳",
+      "mode": "physical"
+    },
+    "焦作": {
+      "region": "河南",
+      "city": "焦作",
+      "mode": "physical"
+    },
+    "郑州": {
+      "region": "河南",
+      "city": "郑州",
+      "mode": "physical"
+    },
+    "哈尔滨": {
+      "region": "黑龙江",
+      "city": "哈尔滨",
+      "mode": "physical"
+    },
+    "中南财大": {
+      "region": "湖北",
+      "city": "武汉",
+      "mode": "physical"
+    },
+    "宜昌": {
+      "region": "湖北",
+      "city": "宜昌",
+      "mode": "physical"
+    },
+    "武汉": {
+      "region": "湖北",
+      "city": "武汉",
+      "mode": "physical"
+    },
+    "鄂州": {
+      "region": "湖北",
+      "city": "鄂州",
+      "mode": "physical"
+    },
+    "张家界": {
+      "region": "湖南",
+      "city": "张家界",
+      "mode": "physical"
+    },
+    "湘潭": {
+      "region": "湖南",
+      "city": "湘潭",
+      "mode": "physical"
+    },
+    "衡阳": {
+      "region": "湖南",
+      "city": "衡阳",
+      "mode": "physical"
+    },
+    "长沙": {
+      "region": "湖南",
+      "city": "长沙",
+      "mode": "physical"
+    },
+    "长春": {
+      "region": "吉林",
+      "city": "长春",
+      "mode": "physical"
+    },
+    "东台": {
+      "region": "江苏",
+      "city": "东台",
+      "mode": "physical"
+    },
+    "南京": {
+      "region": "江苏",
+      "city": "南京",
+      "mode": "physical"
+    },
+    "南通": {
+      "region": "江苏",
+      "city": "南通",
+      "mode": "physical"
+    },
+    "宿迁": {
+      "region": "江苏",
+      "city": "宿迁",
+      "mode": "physical"
+    },
+    "常州": {
+      "region": "江苏",
+      "city": "常州",
+      "mode": "physical"
+    },
+    "徐州": {
+      "region": "江苏",
+      "city": "徐州",
+      "mode": "physical"
+    },
+    "扬州": {
+      "region": "江苏",
+      "city": "扬州",
+      "mode": "physical"
+    },
+    "无锡": {
+      "region": "江苏",
+      "city": "无锡",
+      "mode": "physical"
+    },
+    "泰州": {
+      "region": "江苏",
+      "city": "泰州",
+      "mode": "physical"
+    },
+    "淮安": {
+      "region": "江苏",
+      "city": "淮安",
+      "mode": "physical"
+    },
+    "溧阳": {
+      "region": "江苏",
+      "city": "溧阳",
+      "mode": "physical"
+    },
+    "盐城": {
+      "region": "江苏",
+      "city": "盐城",
+      "mode": "physical"
+    },
+    "苏州": {
+      "region": "江苏",
+      "city": "苏州",
+      "mode": "physical"
+    },
+    "连云港": {
+      "region": "江苏",
+      "city": "连云港",
+      "mode": "physical"
+    },
+    "上饶": {
+      "region": "江西",
+      "city": "上饶",
+      "mode": "physical"
+    },
+    "南昌": {
+      "region": "江西",
+      "city": "南昌",
+      "mode": "physical"
+    },
+    "宜春": {
+      "region": "江西",
+      "city": "宜春",
+      "mode": "physical"
+    },
+    "新余": {
+      "region": "江西",
+      "city": "新余",
+      "mode": "physical"
+    },
+    "萍乡": {
+      "region": "江西",
+      "city": "萍乡",
+      "mode": "physical"
+    },
+    "大连": {
+      "region": "辽宁",
+      "city": "大连",
+      "mode": "physical"
+    },
+    "沈阳": {
+      "region": "辽宁",
+      "city": "沈阳",
+      "mode": "physical"
+    },
+    "包头": {
+      "region": "内蒙古",
+      "city": "包头",
+      "mode": "physical"
+    },
+    "呼和浩特": {
+      "region": "内蒙古",
+      "city": "呼和浩特",
+      "mode": "physical"
+    },
+    "赤峰": {
+      "region": "内蒙古",
+      "city": "赤峰",
+      "mode": "physical"
+    },
+    "通辽": {
+      "region": "内蒙古",
+      "city": "通辽",
+      "mode": "physical"
+    },
+    "阿拉善": {
+      "region": "内蒙古",
+      "city": "阿拉善",
+      "mode": "physical"
+    },
+    "石嘴山": {
+      "region": "宁夏",
+      "city": "石嘴山",
+      "mode": "physical"
+    },
+    "银川": {
+      "region": "宁夏",
+      "city": "银川",
+      "mode": "physical"
+    },
+    "西宁": {
+      "region": "青海",
+      "city": "西宁",
+      "mode": "physical"
+    },
+    "临沂": {
+      "region": "山东",
+      "city": "临沂",
+      "mode": "physical"
+    },
+    "德州": {
+      "region": "山东",
+      "city": "德州",
+      "mode": "physical"
+    },
+    "日照": {
+      "region": "山东",
+      "city": "日照",
+      "mode": "physical"
+    },
+    "枣庄": {
+      "region": "山东",
+      "city": "枣庄",
+      "mode": "physical"
+    },
+    "泰安": {
+      "region": "山东",
+      "city": "泰安",
+      "mode": "physical"
+    },
+    "济南": {
+      "region": "山东",
+      "city": "济南",
+      "mode": "physical"
+    },
+    "济宁": {
+      "region": "山东",
+      "city": "济宁",
+      "mode": "physical"
+    },
+    "滨州": {
+      "region": "山东",
+      "city": "滨州",
+      "mode": "physical"
+    },
+    "潍坊": {
+      "region": "山东",
+      "city": "潍坊",
+      "mode": "physical"
+    },
+    "聊城": {
+      "region": "山东",
+      "city": "聊城",
+      "mode": "physical"
+    },
+    "青岛": {
+      "region": "山东",
+      "city": "青岛",
+      "mode": "physical"
+    },
+    "大同": {
+      "region": "山西",
+      "city": "大同",
+      "mode": "physical"
+    },
+    "太原": {
+      "region": "山西",
+      "city": "太原",
+      "mode": "physical"
+    },
+    "晋中": {
+      "region": "山西",
+      "city": "晋中",
+      "mode": "physical"
+    },
+    "晋城": {
+      "region": "山西",
+      "city": "晋城",
+      "mode": "physical"
+    },
+    "长治": {
+      "region": "山西",
+      "city": "长治",
+      "mode": "physical"
+    },
+    "宝鸡": {
+      "region": "陕西",
+      "city": "宝鸡",
+      "mode": "physical"
+    },
+    "延安": {
+      "region": "陕西",
+      "city": "延安",
+      "mode": "physical"
+    },
+    "榆林": {
+      "region": "陕西",
+      "city": "榆林",
+      "mode": "physical"
+    },
+    "西安": {
+      "region": "陕西",
+      "city": "西安",
+      "mode": "physical"
+    },
+    "上海": {
+      "region": "上海",
+      "city": "上海",
+      "mode": "physical"
+    },
+    "九寨沟": {
+      "region": "四川",
+      "city": "九寨沟",
+      "mode": "physical"
+    },
+    "宜宾": {
+      "region": "四川",
+      "city": "宜宾",
+      "mode": "physical"
+    },
+    "成都": {
+      "region": "四川",
+      "city": "成都",
+      "mode": "physical"
+    },
+    "泸州": {
+      "region": "四川",
+      "city": "泸州",
+      "mode": "physical"
+    },
+    "眉山": {
+      "region": "四川",
+      "city": "眉山",
+      "mode": "physical"
+    },
+    "绵阳": {
+      "region": "四川",
+      "city": "绵阳",
+      "mode": "physical"
+    },
+    "遂宁": {
+      "region": "四川",
+      "city": "遂宁",
+      "mode": "physical"
+    },
+    "台北": {
+      "region": "台湾",
+      "city": "台北",
+      "mode": "physical"
+    },
+    "台湾嘉义": {
+      "region": "台湾",
+      "city": "台湾嘉义",
+      "mode": "physical"
+    },
+    "天津": {
+      "region": "天津",
+      "city": "天津",
+      "mode": "physical"
+    },
+    "香港": {
+      "region": "香港",
+      "city": "香港",
+      "mode": "physical"
+    },
+    "乌鲁木齐": {
+      "region": "新疆",
+      "city": "乌鲁木齐",
+      "mode": "physical"
+    },
+    "阿克苏": {
+      "region": "新疆",
+      "city": "阿克苏",
+      "mode": "physical"
+    },
+    "大理": {
+      "region": "云南",
+      "city": "大理",
+      "mode": "physical"
+    },
+    "弥勒": {
+      "region": "云南",
+      "city": "弥勒",
+      "mode": "physical"
+    },
+    "昆明": {
+      "region": "云南",
+      "city": "昆明",
+      "mode": "physical"
+    },
+    "楚雄": {
+      "region": "云南",
+      "city": "楚雄",
+      "mode": "physical"
+    },
+    "玉溪": {
+      "region": "云南",
+      "city": "玉溪",
+      "mode": "physical"
+    },
+    "丽水": {
+      "region": "浙江",
+      "city": "丽水",
+      "mode": "physical"
+    },
+    "台州": {
+      "region": "浙江",
+      "city": "台州",
+      "mode": "physical"
+    },
+    "嘉兴": {
+      "region": "浙江",
+      "city": "嘉兴",
+      "mode": "physical"
+    },
+    "宁波": {
+      "region": "浙江",
+      "city": "宁波",
+      "mode": "physical"
+    },
+    "常山": {
+      "region": "浙江",
+      "city": "常山",
+      "mode": "physical"
+    },
+    "德清": {
+      "region": "浙江",
+      "city": "德清",
+      "mode": "physical"
+    },
+    "杭州": {
+      "region": "浙江",
+      "city": "杭州",
+      "mode": "physical"
+    },
+    "海宁": {
+      "region": "浙江",
+      "city": "海宁",
+      "mode": "physical"
+    },
+    "温州": {
+      "region": "浙江",
+      "city": "温州",
+      "mode": "physical"
+    },
+    "湖州": {
+      "region": "浙江",
+      "city": "湖州",
+      "mode": "physical"
+    },
+    "绍兴": {
+      "region": "浙江",
+      "city": "绍兴",
+      "mode": "physical"
+    },
+    "舟山": {
+      "region": "浙江",
+      "city": "舟山",
+      "mode": "physical"
+    },
+    "衢州": {
+      "region": "浙江",
+      "city": "衢州",
+      "mode": "physical"
+    },
+    "诸暨": {
+      "region": "浙江",
+      "city": "诸暨",
+      "mode": "physical"
+    },
+    "金华": {
+      "region": "浙江",
+      "city": "金华",
+      "mode": "physical"
+    },
+    "重庆": {
+      "region": "重庆",
+      "city": "重庆",
+      "mode": "physical"
+    },
+    "墨尔本": {
+      "region": "澳大利亚",
+      "city": "墨尔本",
+      "mode": "physical"
+    },
+    "悉尼": {
+      "region": "澳大利亚",
+      "city": "悉尼",
+      "mode": "physical"
+    },
+    "多伦多": {
+      "region": "加拿大",
+      "city": "多伦多",
+      "mode": "physical"
+    },
+    "吉隆坡": {
+      "region": "马来西亚",
+      "city": "吉隆坡",
+      "mode": "physical"
+    },
+    "华盛顿": {
+      "region": "美国",
+      "city": "华盛顿",
+      "mode": "physical"
+    },
+    "旧金山": {
+      "region": "美国",
+      "city": "旧金山",
+      "mode": "physical"
+    },
+    "波士顿": {
+      "region": "美国",
+      "city": "波士顿",
+      "mode": "physical"
+    },
+    "洛杉矶": {
+      "region": "美国",
+      "city": "洛杉矶",
+      "mode": "physical"
+    },
+    "纽约": {
+      "region": "美国",
+      "city": "纽约",
+      "mode": "physical"
+    },
+    "线上": {
+      "region": "线上",
+      "city": null,
+      "mode": "online"
+    }
+  },
+  "linkRepairs": [
+    {
+      "key": "2019-07-13|黄山|音乐节",
+      "original": "【西递音乐节，房东的猫-哔哩哔哩】%20https:/b23.tv/nD9VBF8",
+      "replacement": "https://b23.tv/nD9VBF8"
+    },
+    {
+      "key": "2019-07-13|黄山|音乐节",
+      "original": "【西递音乐节，房东的猫-哔哩哔哩】 https://b23.tv/nD9VBF8",
+      "replacement": "https://b23.tv/nD9VBF8"
+    }
+  ]
+}

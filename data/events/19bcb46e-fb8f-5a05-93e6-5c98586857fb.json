@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "id": "19bcb46e-fb8f-5a05-93e6-5c98586857fb",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2013-11-22|中南财大|浮光咖啡厅演出",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "浮光咖啡厅演出",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "commercial_gala",
+    "originalType": "浮光咖啡厅演出",
+    "status": "unknown",
+    "time": {
+      "date": "2013-11-22",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "湖北",
+      "city": "武汉",
+      "venue": null,
+      "address": "中南财大",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "5bfacb5b-b09e-54a0-88d5-123b97b3747f",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "董小姐",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "5a862ea9-00f0-55eb-a2f0-628a2642f419",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "安河桥",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "cb09a4c1-3ab8-5ac2-bf53-a6babda3f793",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "南山南",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "9fe81163-d29c-5e8f-92d5-e29ad12333b1",
+        "position": 4,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "时光机",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "c79b720d-72fe-531f-a9b5-cb1e53e22d0a",
+        "position": 5,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "一个人的北京",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "6d710b9f-e90e-5b21-acca-ab91a21bbb08",
+        "position": 6,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "斑马斑马",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "3c066488-f33f-5015-9233-9e5fb293ff77",
+        "position": 7,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "香格里拉",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "dfeb26ce-204e-596e-a6c1-12b16f3b4a18",
+        "position": 8,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "南方姑娘",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "5c7767e3-10a1-5ffe-bbbf-032a6947907d",
+        "position": 9,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "December Night",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "a955839c-a8d8-57c4-a2c7-1931aa22e274",
+        "position": 10,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "儿歌",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "05aa9836-9888-5b7f-846d-936eaffd81ff",
+        "position": 11,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "宝贝",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "9801e92a-5a52-5dc0-abbb-93d8b588524a",
+        "position": 12,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "知足",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "61b250b7-4a6a-5512-a6ef-890b9c15b2c2",
+        "position": 13,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "表面的和平",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "d801c7fc-cda0-5b54-9a29-dcd3f1d988aa",
+        "position": 14,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "鸽子",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://www.youku.com/profile/index/?spm=a2h0c.8166622.PhoneSokuUgc_34.1&uid=UNTY2ODExMjMy",
+        "kind": "other"
+      }
+    ]
+  }
+}

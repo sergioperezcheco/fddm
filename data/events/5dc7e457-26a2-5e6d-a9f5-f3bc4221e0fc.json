@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "5dc7e457-26a2-5e6d-a9f5-f3bc4221e0fc",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2023-09-20|北京|百度嘉年华",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "百度嘉年华",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "commercial_gala",
+    "originalType": "百度嘉年华",
+    "status": "unknown",
+    "time": {
+      "date": "2023-09-20",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "北京",
+      "city": "北京",
+      "venue": null,
+      "address": "北京",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "635345ee-bbad-5856-8a8d-002855a1c4ef",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "没有你就没有远方",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "90e85b3c-7ac2-52ec-a232-92c8fa239e28",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "云烟成雨",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "26e43b0d-5558-5bbb-9764-e788846748e9",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "所念皆星河",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://www.xiaohongshu.com/explore/650b011e0000000016032026?app_platform=android&app_version=8.6.0&author_share=2&ignoreEngage=true&share_from_user_hidden=true&type=video&xhsshare=WeixinSession&appuid=5d4000ab000000001102a1c1&apptime=1695223012",
+        "kind": "other"
+      }
+    ]
+  }
+}

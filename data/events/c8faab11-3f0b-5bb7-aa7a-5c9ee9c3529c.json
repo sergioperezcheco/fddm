@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "c8faab11-3f0b-5bb7-aa7a-5c9ee9c3529c",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2025-01-15|涿州|婚庆喜事",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "婚庆喜事",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "commercial_gala",
+    "originalType": "婚庆喜事",
+    "status": "unknown",
+    "time": {
+      "date": "2025-01-15",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "河北",
+      "city": "涿州",
+      "venue": null,
+      "address": "涿州",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "b6f60f30-ac2c-5a8e-addc-4bd8905d9086",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "第一次",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "b6a6bd93-e754-5e6f-90ba-aabd263f1c5d",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "我可以",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "38813381-4d26-5614-905b-bd08534ddb10",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "所念皆星河",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://www.douyin.com/video/7460018605246238009",
+        "kind": "other"
+      }
+    ]
+  }
+}

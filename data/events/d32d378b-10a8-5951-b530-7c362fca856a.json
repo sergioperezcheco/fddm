@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "d32d378b-10a8-5951-b530-7c362fca856a",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2025-08-08|赤峰|时兴大地艺术季",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "时兴大地艺术季",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "commercial_gala",
+    "originalType": "时兴大地艺术季",
+    "status": "unknown",
+    "time": {
+      "date": "2025-08-08",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "内蒙古",
+      "city": "赤峰",
+      "venue": null,
+      "address": "赤峰",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "f0a1e995-a074-51ac-bead-4e8becd367e4",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "秋酿",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": [
+      {
+        "label": "来源链接",
+        "url": "https://weibo.com/tv/show/1034:5197508348150106?from=old_pc_videoshow",
+        "kind": "other"
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+// SPDX-License-Identifier: Apache-2.0
+import {parseJson} from './lib/json.mjs';
+import {readFileSync,mkdirSync,writeFileSync,existsSync} from 'node:fs';
+import {join,resolve} from 'node:path';
+import {readOnline,normalizeRows} from './lib/tencent.mjs';
+import {planImport} from './lib/importer.mjs';
+import {loadRecords,writeRecords,stateHash,hash,jcs} from './lib/catalog.mjs';
+import {args,main} from './lib/cli.mjs';
+await main(async()=>{
+  const a=args(['config','source-url','input','mapping','aliases','data','out','now']);
+  const config=parseJson(readFileSync(a.config??'config/tencent-source.json','utf8'));
+  if(a['source-url'])config.sourceUrl=a['source-url'];
+  const out=resolve(a.out??`review/tencent-${new Date().toISOString().replace(/[:.]/g,'-')}`);
+  if(existsSync(out))throw new Error('Review output already exists; choose a new directory');
+  if(!out.startsWith(resolve('review')+'/'))throw new Error('Review output must be inside ignored review/');
+  const now=a.now??new Date().toISOString();
+  const table=a.input?parseJson(readFileSync(a.input,'utf8')):await readOnline(config.sourceUrl,config);
+  const rows=normalizeRows(table),current=loadRecords(a.data??'data');
+  const defaultMapping='imports/tencent-map.json';
+  const mapping=a.mapping?parseJson(readFileSync(a.mapping,'utf8')):existsSync(defaultMapping)?parseJson(readFileSync(defaultMapping,'utf8')):undefined;
+  const aliases=a.aliases?parseJson(readFileSync(a.aliases,'utf8')):{};
+  const result=planImport(rows,{config,now,current,mapping,aliases});
+  const mapBytes=JSON.stringify(result.mapping,null,2)+'\n';
+  const report={mappingSha256:hash(mapBytes),format:'fddm-review',version:1,createdAt:now,sourceUrl:config.sourceUrl,sourceRevision:table.revision??null,coverage:{rows:table.height??table.rows.length,columns:table.width??table.rows[0].length,events:rows.length,complete:table.complete},normalizedSourceSha256:hash(jcs(rows)),baseStateSha256:stateHash(current),changes:result.changes,conflicts:result.conflicts,warnings:result.warnings,missing:result.missing};
+  mkdirSync(out,{recursive:true});writeRecords(join(out,'data'),result.records);
+  for(const [file,value] of Object.entries({'report.json':report,'mapping.next.json':result.mapping}))writeFileSync(join(out,file),JSON.stringify(value,null,2)+'\n');
+  writeFileSync(join(out,'proposed-changes.ndjson'),result.changes.map(c=>jcs(c.record)).join('\n')+(result.changes.length?'\n':''));
+  writeFileSync(join(out,'review-decision.example.json'),JSON.stringify({reportSha256:hash(readFileSync(join(out,'report.json'))),approved:false,reviewer:'',rightsBasis:'',notes:'核对身份、类型、地点、链接、来源授权及警告后再批准。此文件不是公共发布 manifest。'},null,2)+'\n');
+  console.log(JSON.stringify({out,events:rows.length,changes:result.changes.length,conflicts:result.conflicts.length,warnings:result.warnings.length,missing:result.missing.length},null,2));
+});

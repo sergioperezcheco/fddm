@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "id": "1a0bf77c-f099-55c6-93fb-33da0cc45183",
+  "kind": "event",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001; key=2013-12-25|中南财大|浮光咖啡圣诞专场",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "title": "浮光咖啡圣诞专场",
+    "artistIds": [
+      "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+    ],
+    "performanceType": "concert",
+    "originalType": "浮光咖啡圣诞专场",
+    "status": "unknown",
+    "time": {
+      "date": "2013-12-25",
+      "startsAt": null,
+      "timeZone": null
+    },
+    "location": {
+      "mode": "physical",
+      "countryCode": null,
+      "region": "湖北",
+      "city": "武汉",
+      "venue": null,
+      "address": "中南财大",
+      "coordinates": null,
+      "mapUrl": null
+    },
+    "setlistStatus": "partial",
+    "setlist": [
+      {
+        "id": "a6942d78-d7de-58da-b0dc-1713b6049dd4",
+        "position": 1,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "这一切没有想象的那么糟",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "f8de8437-489e-504e-9669-e662aa50a3b6",
+        "position": 2,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "梦一场",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "96011793-3749-57b4-9b5f-a7b9c789402b",
+        "position": 3,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "连衣裙",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "74e0fd0d-eaf9-50c5-b3a3-dbf29c384099",
+        "position": 4,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "听不到",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "96634fa7-01de-5552-94f1-9e3c9cc59cca",
+        "position": 5,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "鸟语",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "63230749-2674-5b3c-ba4a-5a0bec1e0f8d",
+        "position": 6,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "孤鸟的歌",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "6ec41ae9-ac9e-5c53-a941-77394716f07b",
+        "position": 7,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "好久不见",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "17b4758b-9b98-57cc-8317-bbd639adc8a6",
+        "position": 8,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "风从海面吹过来",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "8833cb51-c97f-5462-b016-53d60f0be8c3",
+        "position": 9,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "冬",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "817402a6-d020-587d-bf9a-0895af66bb11",
+        "position": 10,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "问",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "da9742d0-cb7c-561a-903e-b8aaf591fa23",
+        "position": 11,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "我到外地去看你",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "id": "6bdc7c48-139f-5e61-9c74-421eef20fa0b",
+        "position": 12,
+        "section": "main",
+        "performerIds": [
+          "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
+        ],
+        "parts": [
+          {
+            "songId": null,
+            "title": "笑忘歌",
+            "recordingId": null
+          }
+        ],
+        "note": null
+      }
+    ],
+    "links": []
+  }
+}

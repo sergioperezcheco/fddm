@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78",
+  "kind": "artist",
+  "revision": 1,
+  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "sources": [
+    {
+      "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
+      "locator": "sheet=000001",
+      "fields": [
+        "/data"
+      ]
+    }
+  ],
+  "data": {
+    "name": "房东的猫",
+    "aliases": [],
+    "artistType": "group",
+    "links": []
+  }
+}
