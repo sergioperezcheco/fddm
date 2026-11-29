@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:nexttime:schema:public-media-cache:v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "schemaVersion",
+    "datasetId",
+    "mediaRecordId",
+    "mediaRevision",
+    "releaseVersion",
+    "file",
+    "state",
+    "receivedBytes",
+    "blobKey",
+    "updatedAt",
+    "verifiedAt",
+    "lastError"
+  ],
+  "properties": {
+    "format": {
+      "const": "nexttime.public-media-cache"
+    },
+    "schemaVersion": {
+      "const": 1
+    },
+    "datasetId": {
+      "const": "fddm"
+    },
+    "mediaRecordId": {
+      "$ref": "urn:fddm:schema:v2:record#/$defs/uuid"
+    },
+    "mediaRevision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "releaseVersion": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "file": {
+      "$ref": "urn:fddm:schema:v2:record#/$defs/mediaFile"
+    },
+    "state": {
+      "enum": [
+        "absent",
+        "downloading",
+        "ready",
+        "failed"
+      ]
+    },
+    "receivedBytes": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 20971520
+    },
+    "blobKey": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^public/fddm/sha256/[0-9a-f]{64}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "updatedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "verifiedAt": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date-time"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "lastError": {
+      "anyOf": [
+        {
+          "enum": [
+            "network",
+            "integrity",
+            "unsupported_image",
+            "storage",
+            "withdrawn"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "const": "ready"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "blobKey": {
+            "type": "string"
+          },
+          "verifiedAt": {
+            "type": "string"
+          },
+          "lastError": {
+            "type": "null"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "blobKey": {
+            "type": "null"
+          },
+          "verifiedAt": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  ]
+}

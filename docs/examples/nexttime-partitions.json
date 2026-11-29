@@ -1,0 +1,309 @@
+{
+  "format": "nexttime.package",
+  "containerVersion": 2,
+  "contentSchemaVersion": 3,
+  "packageId": "b10a7a65-e32f-4e7b-a3ae-fafec989c262",
+  "createdAt": "2026-11-29T17:49:11.332Z",
+  "generator": {
+    "name": "fddm-nexttime",
+    "version": "1.0.0"
+  },
+  "scope": "combined",
+  "partitionsSha256": {
+    "public": "b8e2090ebc5ca0dd25232a1c47cad98ce30e771c072798f1f16f604679a8570f",
+    "private": "cc0c813de9db122a7743b8ee1c8f2e8a5bd6216e3138c645845b20e70346d4d8"
+  },
+  "contentSha256": "460cebacf0a6725f271d8e22200e488ce65766208a7d783091d0efe9bb8f44ba",
+  "content": {
+    "format": "nexttime.content",
+    "schemaVersion": 3,
+    "public": {
+      "format": "nexttime.public-partition",
+      "schemaVersion": 1,
+      "datasetId": "fddm",
+      "coverage": "full",
+      "recordSetSha256": "7cfa6e36d7bd69429883942738aa44c4758b3e75e014d793b1af7050919a6c5c",
+      "records": [
+        {
+          "schemaVersion": 1,
+          "id": "11111111-1111-4111-8111-111111111111",
+          "kind": "artist",
+          "revision": 1,
+          "updatedAt": "2026-11-29T00:00:00Z",
+          "sources": [
+            {
+              "sourceId": "22222222-2222-4222-8222-222222222222",
+              "locator": "自创测试",
+              "fields": [
+                "/data"
+              ]
+            }
+          ],
+          "data": {
+            "name": "自创测试乐队",
+            "aliases": [],
+            "artistType": "group",
+            "links": []
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "id": "22222222-2222-4222-8222-222222222222",
+          "kind": "source",
+          "revision": 1,
+          "updatedAt": "2026-11-29T00:00:00Z",
+          "sources": [],
+          "data": {
+            "title": "自创测试来源",
+            "sourceType": "web",
+            "url": "https://example.com",
+            "retrievedAt": "2026-11-29T00:00:00Z",
+            "contentAsOf": null,
+            "licenseNotice": "CC BY 4.0 — synthetic fixture",
+            "artifactSha256": null
+          }
+        },
+        {
+          "schemaVersion": 2,
+          "id": "33333333-3333-4333-8333-333333333333",
+          "kind": "event",
+          "revision": 1,
+          "updatedAt": "2026-11-29T00:00:00Z",
+          "sources": [
+            {
+              "sourceId": "22222222-2222-4222-8222-222222222222",
+              "locator": "自创测试",
+              "fields": [
+                "/data"
+              ]
+            }
+          ],
+          "data": {
+            "title": "自创测试演出",
+            "artistIds": [
+              "11111111-1111-4111-8111-111111111111"
+            ],
+            "performanceType": "concert",
+            "originalType": null,
+            "status": "unknown",
+            "time": {
+              "date": "2026-01-01",
+              "startsAt": null,
+              "timeZone": null
+            },
+            "location": {
+              "mode": "physical",
+              "countryCode": null,
+              "region": null,
+              "city": null,
+              "venue": "测试场地",
+              "address": null,
+              "coordinates": null,
+              "mapUrl": null
+            },
+            "setlistStatus": "unknown",
+            "setlist": [],
+            "links": [],
+            "coverMediaId": "44444444-4444-4444-8444-444444444444",
+            "media": [
+              {
+                "mediaId": "44444444-4444-4444-8444-444444444444",
+                "role": "poster",
+                "caption": "自创封面"
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 2,
+          "id": "44444444-4444-4444-8444-444444444444",
+          "kind": "media",
+          "revision": 1,
+          "updatedAt": "2026-11-29T00:00:00Z",
+          "sources": [
+            {
+              "sourceId": "22222222-2222-4222-8222-222222222222",
+              "locator": "自创测试图片",
+              "fields": [
+                "/data"
+              ]
+            }
+          ],
+          "data": {
+            "title": "自创测试封面",
+            "description": null,
+            "availability": "hosted",
+            "sourceUrl": "https://example.com/synthetic-image",
+            "rights": {
+              "status": "licensed",
+              "license": "CC-BY-4.0",
+              "attribution": "自创测试作者",
+              "evidenceUrl": "https://example.com/synthetic-license",
+              "allowRedistribution": true,
+              "allowDerivatives": true
+            },
+            "files": [
+              {
+                "role": "display",
+                "path": "media/sha256/b1/b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640.png",
+                "mimeType": "image/png",
+                "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+                "bytes": 69,
+                "width": 1,
+                "height": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "private": {
+      "format": "nexttime.private-partition",
+      "schemaVersion": 1,
+      "scope": "full_event",
+      "rootEventIds": [
+        "c887e20d-8b7f-5820-a483-1dda879bccd2"
+      ],
+      "content": {
+        "format": "nexttime.content",
+        "schemaVersion": 2,
+        "authors": [
+          {
+            "id": "af078437-4427-555c-8b0f-e574dfdd043d",
+            "displayName": "示例作者"
+          }
+        ],
+        "events": [
+          {
+            "id": "c887e20d-8b7f-5820-a483-1dda879bccd2",
+            "authorId": "af078437-4427-555c-8b0f-e574dfdd043d",
+            "revisionId": "097de173-381a-5c95-971d-24fa77743934",
+            "createdAt": "2026-11-29T12:00:00Z",
+            "updatedAt": "2026-11-29T12:00:00Z",
+            "publicRef": null,
+            "fields": {
+              "title": "协议演示场次（非真实演出）",
+              "artistNames": [
+                "示例乐队"
+              ],
+              "performanceType": "concert",
+              "originalType": null,
+              "status": "completed",
+              "time": {
+                "date": "2026-11-28",
+                "startsAt": null,
+                "timeZone": "Asia/Shanghai"
+              },
+              "location": {
+                "mode": "physical",
+                "countryCode": "CN",
+                "region": "上海市",
+                "city": "上海市",
+                "venue": null,
+                "address": null,
+                "coordinates": null,
+                "mapUrl": null
+              },
+              "setlistStatus": "unknown",
+              "setlist": [],
+              "links": []
+            },
+            "coverAssetId": null,
+            "publicMedia": []
+          }
+        ],
+        "memories": [
+          {
+            "id": "5d43a52d-4024-5cce-bf25-07f862b7fd2b",
+            "authorId": "af078437-4427-555c-8b0f-e574dfdd043d",
+            "eventId": "c887e20d-8b7f-5820-a483-1dda879bccd2",
+            "revisionId": "f724b5ab-e386-5a9e-a57f-260c1195dec0",
+            "createdAt": "2026-11-29T12:00:00Z",
+            "updatedAt": "2026-11-29T12:00:00Z",
+            "extent": "full",
+            "derivedFromRevisionId": null,
+            "personalTitle": null,
+            "flags": {
+              "offline": true,
+              "online": false,
+              "wish": false,
+              "organized": true
+            },
+            "note": "PRIVATE_SENTINEL_DO_NOT_PUBLISH",
+            "coverAssetId": null,
+            "fragments": [
+              {
+                "id": "9440aed5-1347-5c96-89b2-6c2225e96b87",
+                "revisionId": "1aafafae-0b1d-5205-bc1a-6ca8dbbe64e5",
+                "createdAt": "2026-11-29T12:00:00Z",
+                "updatedAt": "2026-11-29T12:00:00Z",
+                "title": "开场的灯光",
+                "text": "这是一段自创的协议演示文字。",
+                "stage": "show",
+                "occurredAt": {
+                  "precision": "date",
+                  "value": "2026-11-28",
+                  "timeZone": "Asia/Shanghai"
+                },
+                "place": "示例场馆",
+                "links": [],
+                "media": [],
+                "coverAssetId": null,
+                "attribution": []
+              }
+            ],
+            "pendingMedia": [
+              {
+                "id": "99999999-9999-4999-8999-999999999999",
+                "assetId": "8ff36fc8-5c09-571b-84d3-2c70c6ddbe95",
+                "caption": "私人图片"
+              }
+            ],
+            "attribution": []
+          }
+        ],
+        "assets": [
+          {
+            "id": "8ff36fc8-5c09-571b-84d3-2c70c6ddbe95",
+            "authorId": "af078437-4427-555c-8b0f-e574dfdd043d",
+            "revisionId": "5bce4c91-6bcc-50e5-9651-428a88dcea00",
+            "createdAt": null,
+            "updatedAt": null,
+            "name": "PRIVATE_PHOTO_SENTINEL",
+            "kind": "photo",
+            "mimeType": "image/png",
+            "blobSha256": "c47dd9465c00e9a0c8b85e9ea58d3034a0d23b9cf926113602f3460752a4eb96",
+            "bytes": 69,
+            "width": 1,
+            "height": 1,
+            "durationMs": null,
+            "occurredAt": {
+              "precision": "unknown",
+              "value": null,
+              "timeZone": null
+            },
+            "attribution": [],
+            "publicSource": null
+          }
+        ],
+        "publicSnapshots": [],
+        "overrides": [],
+        "eventBindings": []
+      }
+    }
+  },
+  "entries": [
+    {
+      "partition": "private",
+      "sha256": "c47dd9465c00e9a0c8b85e9ea58d3034a0d23b9cf926113602f3460752a4eb96",
+      "bytes": 69,
+      "mimeType": "image/png"
+    },
+    {
+      "partition": "public",
+      "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+      "bytes": 69,
+      "mimeType": "image/png"
+    }
+  ]
+}

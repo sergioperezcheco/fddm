@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:nexttime:schema:public-partition:v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "schemaVersion",
+    "datasetId",
+    "coverage",
+    "recordSetSha256",
+    "records"
+  ],
+  "properties": {
+    "format": {
+      "const": "nexttime.public-partition"
+    },
+    "schemaVersion": {
+      "const": 1
+    },
+    "datasetId": {
+      "const": "fddm"
+    },
+    "coverage": {
+      "const": "full"
+    },
+    "recordSetSha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "records": {
+      "type": "array",
+      "maxItems": 100000,
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "urn:fddm:schema:v1:record"
+          },
+          {
+            "$ref": "urn:fddm:schema:v2:record"
+          }
+        ]
+      }
+    }
+  }
+}

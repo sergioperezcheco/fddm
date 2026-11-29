@@ -10,6 +10,12 @@
 
 提交代码/Schema 表示你有权按 Apache-2.0 贡献；提交原创文档或可授权编排表示你有权按 CC BY 4.0 贡献。第三方资料必须注明其真实许可，不得代替权利人授权。贡献者不需转让著作权，不能用一份贡献声明覆盖所有来源。
 
-从用户本地覆盖层提出的修正仅含被选中的公共字段；私人存储数据不随贡献上传。公共贡献包 Schema 位于 `schemas/v1/protocol.schema.json`，App 自动建 PR 的服务端入口目前尚未实现。
+从用户本地覆盖层提出的修正仅含被选中的公共字段；私人存储数据不随贡献上传。公共贡献包 Schema 位于 `schemas/v1/protocol.schema.json`（原协议）和 `schemas/v2/protocol.schema.json`（含图片的新协议），App 自动建 PR 的服务端入口目前尚未实现。
 
 维护者应在 GitHub 配置保护 `main`、强制 PR 审核和 CI 检查。仓库中的模板与 CODEOWNERS 只是配置文件，不等同于已开启远端保护。
+
+## 公共图片
+
+按 [公共图片模型](docs/public-media.md) 准备 media 记录、来源和可公开的许可依据；公开资料与私人照片始终分开。只提交 JSON，不把图片、临时包或媒体暂存目录加进 Git。新增关联时升级对应 event/album/artist 至 schemaVersion=2 并增加 revision；维护者同时核对待发布文件摘要。图片/关联必须联合验证，撤回时联合移除使用关系。Schema/工具升级应先合并，再提出使用 v2 的数据 PR。
+
+发布协议 v3 用于正式公共资料包，贡献请求仍使用 v1/v2，不能把整份私人 `.nexttime` 上传为贡献。维护配置及单维护者管理例外见 [GitHub 设置](docs/github-setup.md)。

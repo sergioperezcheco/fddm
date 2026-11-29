@@ -1,0 +1,1310 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:nexttime:schema:content:v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "schemaVersion",
+    "authors",
+    "events",
+    "memories",
+    "assets",
+    "publicSnapshots",
+    "overrides",
+    "eventBindings"
+  ],
+  "properties": {
+    "format": {
+      "const": "nexttime.content"
+    },
+    "schemaVersion": {
+      "const": 2
+    },
+    "authors": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/author"
+      },
+      "minItems": 0
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/event"
+      },
+      "minItems": 1
+    },
+    "memories": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/memory"
+      },
+      "minItems": 0
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/asset"
+      },
+      "minItems": 0
+    },
+    "publicSnapshots": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/publicSnapshot"
+      },
+      "minItems": 0
+    },
+    "overrides": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/override"
+      },
+      "minItems": 0
+    },
+    "eventBindings": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/eventBinding"
+      }
+    }
+  },
+  "$defs": {
+    "uuid": {
+      "type": "string",
+      "format": "uuid",
+      "pattern": "^[0-9a-f-]{36}$"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "link": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "url"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://",
+          "maxLength": 4096
+        }
+      }
+    },
+    "occurrence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "precision",
+        "value",
+        "timeZone"
+      ],
+      "properties": {
+        "precision": {
+          "enum": [
+            "instant",
+            "date",
+            "unknown"
+          ]
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 64
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "timeZone": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 300
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "precision": {
+                "const": "instant"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "string",
+                "format": "date-time"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "precision": {
+                "const": "date"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "string",
+                "format": "date"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "precision": {
+                "const": "unknown"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              },
+              "timeZone": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "publicRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "datasetId",
+        "recordId",
+        "revision",
+        "releaseVersion",
+        "recordSha256"
+      ],
+      "properties": {
+        "datasetId": {
+          "const": "fddm"
+        },
+        "recordId": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^[0-9a-f-]{36}$"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "releaseVersion": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "recordSha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "attribution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "authorId",
+        "objectId",
+        "revisionId",
+        "description",
+        "url"
+      ],
+      "properties": {
+        "authorId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "uuid",
+              "pattern": "^[0-9a-f-]{36}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "objectId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "uuid",
+              "pattern": "^[0-9a-f-]{36}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "revisionId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "uuid",
+              "pattern": "^[0-9a-f-]{36}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "url": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://",
+              "maxLength": 4096
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "mediaRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "assetId",
+        "caption"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^[0-9a-f-]{36}$"
+        },
+        "assetId": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^[0-9a-f-]{36}$"
+        },
+        "caption": {
+          "type": "string",
+          "maxLength": 2000
+        }
+      }
+    },
+    "setPart": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "songId",
+        "title",
+        "recordingId"
+      ],
+      "properties": {
+        "songId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "uuid",
+              "pattern": "^[0-9a-f-]{36}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "recordingId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "uuid",
+              "pattern": "^[0-9a-f-]{36}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "setEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "position",
+        "section",
+        "performerNames",
+        "parts",
+        "note"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^[0-9a-f-]{36}$"
+        },
+        "position": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "section": {
+          "enum": [
+            "main",
+            "encore",
+            "other"
+          ]
+        },
+        "performerNames": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 300
+          },
+          "minItems": 0
+        },
+        "parts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/setPart"
+          },
+          "minItems": 1
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 2000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "eventFields": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "artistNames",
+        "performanceType",
+        "originalType",
+        "status",
+        "time",
+        "location",
+        "setlistStatus",
+        "setlist",
+        "links"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "artistNames": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 300
+          },
+          "minItems": 0
+        },
+        "performanceType": {
+          "anyOf": [
+            {
+              "enum": [
+                "concert",
+                "festival",
+                "commercial_gala"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "originalType": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 2000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status": {
+          "enum": [
+            "scheduled",
+            "completed",
+            "postponed",
+            "cancelled",
+            "unknown"
+          ]
+        },
+        "time": {
+          "$ref": "urn:fddm:schema:v1:record#/$defs/eventTime"
+        },
+        "location": {
+          "$ref": "urn:fddm:schema:v1:record#/$defs/location"
+        },
+        "setlistStatus": {
+          "enum": [
+            "unknown",
+            "partial",
+            "complete"
+          ]
+        },
+        "setlist": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/setEntry"
+          },
+          "minItems": 0
+        },
+        "links": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/link"
+          },
+          "minItems": 0
+        }
+      }
+    },
+    "author": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "displayName"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^[0-9a-f-]{36}$"
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        }
+      }
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "authorId",
+        "revisionId",
+        "createdAt",
+        "updatedAt",
+        "publicRef",
+        "fields",
+        "coverAssetId",
+        "publicMedia"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^[0-9a-f-]{36}$"
+        },
+        "authorId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "uuid",
+              "pattern": "^[0-9a-f-]{36}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "revisionId": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^[0-9a-f-]{36}$"
+        },
+        "createdAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "updatedAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "publicRef": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/publicRef"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "fields": {
+          "$ref": "#/$defs/eventFields"
+        },
+        "coverAssetId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "uuid",
+              "pattern": "^[0-9a-f-]{36}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "publicMedia": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/mediaRef"
+          },
+          "minItems": 0
+        }
+      }
+    },
+    "asset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "authorId",
+        "revisionId",
+        "createdAt",
+        "updatedAt",
+        "name",
+        "kind",
+        "mimeType",
+        "blobSha256",
+        "bytes",
+        "width",
+        "height",
+        "durationMs",
+        "occurredAt",
+        "attribution",
+        "publicSource"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^[0-9a-f-]{36}$"
+        },
+        "authorId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "uuid",
+              "pattern": "^[0-9a-f-]{36}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "revisionId": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^[0-9a-f-]{36}$"
+        },
+        "createdAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "updatedAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "kind": {
+          "enum": [
+            "photo",
+            "video"
+          ]
+        },
+        "mimeType": {
+          "enum": [
+            "image/jpeg",
+            "image/png",
+            "image/webp",
+            "image/heic",
+            "image/heif",
+            "image/avif",
+            "video/mp4",
+            "video/webm",
+            "video/quicktime"
+          ]
+        },
+        "blobSha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "width": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "height": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "durationMs": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "occurredAt": {
+          "$ref": "#/$defs/occurrence"
+        },
+        "attribution": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/attribution"
+          },
+          "minItems": 0
+        },
+        "publicSource": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "reference",
+                "variant"
+              ],
+              "properties": {
+                "reference": {
+                  "$ref": "#/$defs/publicRef"
+                },
+                "variant": {
+                  "enum": [
+                    "display",
+                    "thumbnail",
+                    "original"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "fragment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revisionId",
+        "createdAt",
+        "updatedAt",
+        "title",
+        "text",
+        "stage",
+        "occurredAt",
+        "place",
+        "links",
+        "media",
+        "coverAssetId",
+        "attribution"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^[0-9a-f-]{36}$"
+        },
+        "revisionId": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^[0-9a-f-]{36}$"
+        },
+        "createdAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "updatedAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "text": {
+          "type": "string",
+          "maxLength": 100000
+        },
+        "stage": {
+          "enum": [
+            "plan",
+            "travel",
+            "show",
+            "after",
+            "other"
+          ]
+        },
+        "occurredAt": {
+          "$ref": "#/$defs/occurrence"
+        },
+        "place": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "links": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/link"
+          },
+          "minItems": 0
+        },
+        "media": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/mediaRef"
+          },
+          "minItems": 0
+        },
+        "coverAssetId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "uuid",
+              "pattern": "^[0-9a-f-]{36}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "attribution": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/attribution"
+          },
+          "minItems": 0
+        }
+      }
+    },
+    "flags": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "offline",
+        "online",
+        "wish",
+        "organized"
+      ],
+      "properties": {
+        "offline": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "online": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "wish": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "organized": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "memory": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "authorId",
+        "eventId",
+        "revisionId",
+        "createdAt",
+        "updatedAt",
+        "extent",
+        "derivedFromRevisionId",
+        "personalTitle",
+        "flags",
+        "note",
+        "coverAssetId",
+        "fragments",
+        "pendingMedia",
+        "attribution"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^[0-9a-f-]{36}$"
+        },
+        "authorId": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^[0-9a-f-]{36}$"
+        },
+        "eventId": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^[0-9a-f-]{36}$"
+        },
+        "revisionId": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^[0-9a-f-]{36}$"
+        },
+        "createdAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "updatedAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "extent": {
+          "enum": [
+            "full",
+            "fragments"
+          ]
+        },
+        "derivedFromRevisionId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "uuid",
+              "pattern": "^[0-9a-f-]{36}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "personalTitle": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 300
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "flags": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/flags"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 100000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "coverAssetId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "uuid",
+              "pattern": "^[0-9a-f-]{36}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "fragments": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/fragment"
+          },
+          "minItems": 0
+        },
+        "pendingMedia": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/mediaRef"
+          },
+          "minItems": 0
+        },
+        "attribution": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/attribution"
+          },
+          "minItems": 0
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "extent": {
+                "const": "full"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "derivedFromRevisionId": {
+                "type": "null"
+              },
+              "flags": {
+                "$ref": "#/$defs/flags"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "extent": {
+                "const": "fragments"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "derivedFromRevisionId": {
+                "type": "string",
+                "format": "uuid",
+                "pattern": "^[0-9a-f-]{36}$"
+              },
+              "personalTitle": {
+                "type": "null"
+              },
+              "flags": {
+                "type": "null"
+              },
+              "note": {
+                "type": "null"
+              },
+              "coverAssetId": {
+                "type": "null"
+              },
+              "pendingMedia": {
+                "maxItems": 0
+              },
+              "fragments": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "publicSnapshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "reference",
+        "record"
+      ],
+      "properties": {
+        "reference": {
+          "$ref": "#/$defs/publicRef"
+        },
+        "record": {
+          "allOf": [
+            {
+              "oneOf": [
+                {
+                  "$ref": "urn:fddm:schema:v1:record"
+                },
+                {
+                  "$ref": "urn:fddm:schema:v2:record"
+                }
+              ]
+            },
+            {
+              "properties": {
+                "kind": {
+                  "enum": [
+                    "artist",
+                    "source",
+                    "song",
+                    "recording",
+                    "album",
+                    "event",
+                    "lyrics",
+                    "media"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "override": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "authorId",
+        "revisionId",
+        "createdAt",
+        "updatedAt",
+        "target",
+        "changes"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^[0-9a-f-]{36}$"
+        },
+        "authorId": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^[0-9a-f-]{36}$"
+        },
+        "revisionId": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^[0-9a-f-]{36}$"
+        },
+        "createdAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "updatedAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "target": {
+          "$ref": "#/$defs/publicRef"
+        },
+        "changes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "pointer",
+              "value"
+            ],
+            "properties": {
+              "pointer": {
+                "type": "string",
+                "pattern": "^/data(/([^~/]|~[01])*)*$"
+              },
+              "value": {}
+            }
+          },
+          "minItems": 1
+        }
+      }
+    },
+    "eventBinding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "authorId",
+        "memoryId",
+        "eventId"
+      ],
+      "properties": {
+        "authorId": {
+          "$ref": "#/$defs/uuid"
+        },
+        "memoryId": {
+          "$ref": "#/$defs/uuid"
+        },
+        "eventId": {
+          "$ref": "#/$defs/uuid"
+        }
+      }
+    }
+  }
+}

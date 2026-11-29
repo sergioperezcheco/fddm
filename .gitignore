@@ -1,6 +1,7 @@
 node_modules/
 dist/
 review/
+media-staging/
 private-export/
 artifacts/
 *.nexttime

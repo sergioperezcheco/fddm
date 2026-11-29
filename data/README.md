@@ -1,7 +1,9 @@
 # 已审核公共基线
 
-目录包括 artists、sources、songs、recordings、albums、events、lyrics、tombstones。一条公共记录一个 `<uuid>.json` 文件。
+目录包括 artists、sources、songs、recordings、albums、events、lyrics、media、tombstones。一条公共记录一个 `<uuid>.json` 文件。
 
 2026-11-30 按维护者明确指示采纳首批本地基线：595 场演出、1 条艺人、1 条来源，共 597 条记录。地区、城市及分类与 PWA 初始资料对齐；7 场线上活动以 online 表示，保留 577 条经过规范化的来源链接。来源映射和采纳记录保存在 imports/。
 
 历史候选及比对报告保存在本地忽略目录 review/；后续导入仍先生成候选，经审核采纳后更新此目录。自创测试样例在 tests/fixtures/，不作为实际乐队资料发布。第三方来源保留自己的权利声明。此目录保存经审核的公共基线源文件；正式下载版本还需构建快照与增量包，并另行发布 GitHub Release。
+
+media/ 只存 v2 图片元数据；图片字节放在独立公共文件存储，不提交 Git。当前没有获准入库的真实图片；现有 597 条 v1 记录保持原样。图片使用及迁移规则见 [公共图片模型](../docs/public-media.md)。

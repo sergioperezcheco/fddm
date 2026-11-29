@@ -3,7 +3,7 @@ import {lstatSync,readFileSync} from 'node:fs';
 import {resolve,join} from 'node:path';
 export function checkFiles(root,files) {
   for(const name of files) {
-    if(name.split('/').includes('..') || /(^|\/)(review|private|private-export|node_modules|dist|testdata|artifacts|\.env(?:\..*)?|\.DS_Store)(\/|$)/i.test(name) || /\.(nexttime|xlsx?|sqlite(?:3)?|db|html?|har|pem|p12|key|mp4|mov|mp3|jpg|jpeg|png|heic|zip)$/i.test(name))throw new Error(`Forbidden public file: ${name}`);
+    if(name.split('/').includes('..') || /(^|\/)(review|media-staging|private|private-export|node_modules|dist|testdata|artifacts|\.env(?:\..*)?|\.DS_Store)(\/|$)/i.test(name) || /\.(nexttime|xlsx?|sqlite(?:3)?|db|html?|har|pem|p12|key|mp4|mov|mp3|jpg|jpeg|png|webp|avif|heic|heif|gif|svg|zip)$/i.test(name))throw new Error(`Forbidden public file: ${name}`);
     const file=join(resolve(root),name),stat=lstatSync(file);if(stat.isSymbolicLink())throw new Error(`Forbidden symlink: ${name}`);
     const limit=name==='imports/tencent-map.json'?16*1024*1024:2*1024*1024;
     if(!stat.isFile() || stat.size>limit)throw new Error(`Forbidden oversized/non-file: ${name}`);

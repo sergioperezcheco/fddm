@@ -1,0 +1,261 @@
+{
+  "format": "nexttime.package",
+  "containerVersion": 2,
+  "contentSchemaVersion": 2,
+  "packageId": "32a65109-70f4-5d4b-9f31-3ad2a8115de7",
+  "createdAt": "2026-11-29T12:00:00Z",
+  "generator": {
+    "name": "NextTime protocol fixture",
+    "version": "2.0"
+  },
+  "scope": "public_event",
+  "rootEventIds": [
+    "c887e20d-8b7f-5820-a483-1dda879bccd2"
+  ],
+  "contentSha256": "276815a280aa3d541477795f8635a4f6241a5eb825a488c25b5c133a999f12a6",
+  "content": {
+    "format": "nexttime.content",
+    "schemaVersion": 2,
+    "authors": [],
+    "events": [
+      {
+        "id": "c887e20d-8b7f-5820-a483-1dda879bccd2",
+        "authorId": null,
+        "revisionId": "097de173-381a-5c95-971d-24fa77743934",
+        "createdAt": null,
+        "updatedAt": null,
+        "publicRef": {
+          "datasetId": "fddm",
+          "recordId": "33333333-3333-4333-8333-333333333333",
+          "revision": 1,
+          "releaseVersion": 1,
+          "recordSha256": "4696ac3b41b512a83d72f19e950590a86eb7260680b6bbd94472253fe9891299"
+        },
+        "fields": {
+          "title": "自创测试演出",
+          "performanceType": "concert",
+          "originalType": null,
+          "status": "unknown",
+          "time": {
+            "date": "2026-01-01",
+            "startsAt": null,
+            "timeZone": null
+          },
+          "location": {
+            "mode": "physical",
+            "countryCode": null,
+            "region": null,
+            "city": null,
+            "venue": "测试场地",
+            "address": null,
+            "coordinates": null,
+            "mapUrl": null
+          },
+          "setlistStatus": "unknown",
+          "setlist": [],
+          "links": [],
+          "artistNames": [
+            "自创测试乐队"
+          ]
+        },
+        "coverAssetId": "8ff36fc8-5c09-571b-84d3-2c70c6ddbe95",
+        "publicMedia": [
+          {
+            "id": "d92d16c3-d70b-5ffb-855c-3bcb72fe05e4",
+            "assetId": "8ff36fc8-5c09-571b-84d3-2c70c6ddbe95",
+            "caption": "自创封面"
+          }
+        ]
+      }
+    ],
+    "memories": [],
+    "assets": [
+      {
+        "id": "8ff36fc8-5c09-571b-84d3-2c70c6ddbe95",
+        "authorId": null,
+        "revisionId": "5bce4c91-6bcc-50e5-9651-428a88dcea00",
+        "createdAt": null,
+        "updatedAt": null,
+        "name": "自创测试封面",
+        "kind": "photo",
+        "mimeType": "image/png",
+        "blobSha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+        "bytes": 69,
+        "width": 1,
+        "height": 1,
+        "durationMs": null,
+        "occurredAt": {
+          "precision": "unknown",
+          "value": null,
+          "timeZone": null
+        },
+        "attribution": [
+          {
+            "authorId": null,
+            "objectId": "44444444-4444-4444-8444-444444444444",
+            "revisionId": null,
+            "description": "自创测试作者",
+            "url": "https://example.com/synthetic-image"
+          }
+        ],
+        "publicSource": {
+          "reference": {
+            "datasetId": "fddm",
+            "recordId": "44444444-4444-4444-8444-444444444444",
+            "revision": 1,
+            "releaseVersion": 1,
+            "recordSha256": "7a149b1d022d1ea92896e7bb19a3b3873d969bfaa1e9f9850d31524c0f9781c7"
+          },
+          "variant": "display"
+        }
+      }
+    ],
+    "publicSnapshots": [
+      {
+        "reference": {
+          "datasetId": "fddm",
+          "recordId": "22222222-2222-4222-8222-222222222222",
+          "revision": 1,
+          "releaseVersion": 1,
+          "recordSha256": "8631c2d2713718777ae7c4012946fe4eeab5b2dee5afbfa316af355c1df39b59"
+        },
+        "record": {
+          "schemaVersion": 1,
+          "id": "22222222-2222-4222-8222-222222222222",
+          "kind": "source",
+          "revision": 1,
+          "updatedAt": "2026-11-29T00:00:00Z",
+          "sources": [],
+          "data": {
+            "title": "自创测试来源",
+            "sourceType": "web",
+            "url": "https://example.com",
+            "retrievedAt": "2026-11-29T00:00:00Z",
+            "contentAsOf": null,
+            "licenseNotice": "CC BY 4.0 — synthetic fixture",
+            "artifactSha256": null
+          }
+        }
+      },
+      {
+        "reference": {
+          "datasetId": "fddm",
+          "recordId": "33333333-3333-4333-8333-333333333333",
+          "revision": 1,
+          "releaseVersion": 1,
+          "recordSha256": "4696ac3b41b512a83d72f19e950590a86eb7260680b6bbd94472253fe9891299"
+        },
+        "record": {
+          "schemaVersion": 2,
+          "id": "33333333-3333-4333-8333-333333333333",
+          "kind": "event",
+          "revision": 1,
+          "updatedAt": "2026-11-29T00:00:00Z",
+          "sources": [
+            {
+              "sourceId": "22222222-2222-4222-8222-222222222222",
+              "locator": "自创测试",
+              "fields": [
+                "/data"
+              ]
+            }
+          ],
+          "data": {
+            "title": "自创测试演出",
+            "artistIds": [
+              "11111111-1111-4111-8111-111111111111"
+            ],
+            "performanceType": "concert",
+            "originalType": null,
+            "status": "unknown",
+            "time": {
+              "date": "2026-01-01",
+              "startsAt": null,
+              "timeZone": null
+            },
+            "location": {
+              "mode": "physical",
+              "countryCode": null,
+              "region": null,
+              "city": null,
+              "venue": "测试场地",
+              "address": null,
+              "coordinates": null,
+              "mapUrl": null
+            },
+            "setlistStatus": "unknown",
+            "setlist": [],
+            "links": [],
+            "coverMediaId": "44444444-4444-4444-8444-444444444444",
+            "media": [
+              {
+                "mediaId": "44444444-4444-4444-8444-444444444444",
+                "role": "poster",
+                "caption": "自创封面"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "reference": {
+          "datasetId": "fddm",
+          "recordId": "44444444-4444-4444-8444-444444444444",
+          "revision": 1,
+          "releaseVersion": 1,
+          "recordSha256": "7a149b1d022d1ea92896e7bb19a3b3873d969bfaa1e9f9850d31524c0f9781c7"
+        },
+        "record": {
+          "schemaVersion": 2,
+          "id": "44444444-4444-4444-8444-444444444444",
+          "kind": "media",
+          "revision": 1,
+          "updatedAt": "2026-11-29T00:00:00Z",
+          "sources": [
+            {
+              "sourceId": "22222222-2222-4222-8222-222222222222",
+              "locator": "自创测试图片",
+              "fields": [
+                "/data"
+              ]
+            }
+          ],
+          "data": {
+            "title": "自创测试封面",
+            "description": null,
+            "availability": "hosted",
+            "sourceUrl": "https://example.com/synthetic-image",
+            "rights": {
+              "status": "licensed",
+              "license": "CC-BY-4.0",
+              "attribution": "自创测试作者",
+              "evidenceUrl": "https://example.com/synthetic-license",
+              "allowRedistribution": true,
+              "allowDerivatives": true
+            },
+            "files": [
+              {
+                "role": "display",
+                "path": "media/sha256/b1/b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640.png",
+                "mimeType": "image/png",
+                "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+                "bytes": 69,
+                "width": 1,
+                "height": 1
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "overrides": [],
+    "eventBindings": []
+  },
+  "entries": [
+    {
+      "sha256": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+      "bytes": 69,
+      "mimeType": "image/png"
+    }
+  ]
+}

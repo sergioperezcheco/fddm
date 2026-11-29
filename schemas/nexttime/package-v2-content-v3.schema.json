@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:nexttime:schema:package:v2:content:v3",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "containerVersion",
+    "contentSchemaVersion",
+    "packageId",
+    "createdAt",
+    "generator",
+    "scope",
+    "partitionsSha256",
+    "contentSha256",
+    "content",
+    "entries"
+  ],
+  "properties": {
+    "format": {
+      "const": "nexttime.package"
+    },
+    "containerVersion": {
+      "const": 2
+    },
+    "contentSchemaVersion": {
+      "const": 3
+    },
+    "packageId": {
+      "$ref": "urn:fddm:schema:v1:record#/$defs/uuid"
+    },
+    "createdAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "generator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "version"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        }
+      }
+    },
+    "scope": {
+      "enum": [
+        "public_catalog",
+        "private_content",
+        "combined"
+      ]
+    },
+    "partitionsSha256": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "public",
+        "private"
+      ],
+      "properties": {
+        "public": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "private": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "contentSha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "content": {
+      "$ref": "urn:nexttime:schema:content:v3"
+    },
+    "entries": {
+      "type": "array",
+      "maxItems": 20000,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "partition",
+          "sha256",
+          "bytes",
+          "mimeType"
+        ],
+        "properties": {
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "bytes": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 2147483648
+          },
+          "mimeType": {
+            "enum": [
+              "image/jpeg",
+              "image/png",
+              "image/webp",
+              "image/heic",
+              "image/heif",
+              "image/avif",
+              "video/mp4",
+              "video/webm",
+              "video/quicktime"
+            ]
+          },
+          "partition": {
+            "enum": [
+              "public",
+              "private"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

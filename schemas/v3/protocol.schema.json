@@ -1,0 +1,285 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:fddm:schema:v3:protocol",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/channel"
+    },
+    {
+      "$ref": "#/$defs/manifest"
+    }
+  ],
+  "$defs": {
+    "file": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "bytes",
+        "sha256"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "pattern": "^releases/[1-9][0-9]*/(manifest\\.json|snapshot\\.ndjson\\.gz|delta-from-[1-9][0-9]*\\.ndjson\\.gz)$"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "packedFile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "bytes",
+        "sha256",
+        "uncompressedBytes"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "pattern": "^releases/[1-9][0-9]*/(snapshot\\.ndjson\\.gz|delta-from-[1-9][0-9]*\\.ndjson\\.gz)$"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "uncompressedBytes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        }
+      }
+    },
+    "deltaDescriptor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fromVersion",
+        "fromStateSha256",
+        "changedRecordCount",
+        "file"
+      ],
+      "properties": {
+        "fromVersion": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "fromStateSha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "changedRecordCount": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "file": {
+          "$ref": "#/$defs/packedFile"
+        }
+      }
+    },
+    "channel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "documentType",
+        "protocolVersion",
+        "datasetId",
+        "releaseVersion",
+        "manifest"
+      ],
+      "properties": {
+        "documentType": {
+          "const": "channel"
+        },
+        "protocolVersion": {
+          "const": 3
+        },
+        "datasetId": {
+          "const": "fddm"
+        },
+        "releaseVersion": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "manifest": {
+          "$ref": "#/$defs/file"
+        }
+      }
+    },
+    "manifest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "documentType",
+        "protocolVersion",
+        "recordSchemaVersion",
+        "datasetId",
+        "releaseVersion",
+        "previousReleaseVersion",
+        "sourceCommit",
+        "publishedAt",
+        "summary",
+        "stateSha256",
+        "recordCount",
+        "activeRecordCount",
+        "snapshot",
+        "deltas",
+        "media",
+        "publicPackage"
+      ],
+      "properties": {
+        "documentType": {
+          "const": "manifest"
+        },
+        "protocolVersion": {
+          "const": 3
+        },
+        "recordSchemaVersion": {
+          "enum": [
+            1,
+            2
+          ]
+        },
+        "datasetId": {
+          "const": "fddm"
+        },
+        "releaseVersion": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "previousReleaseVersion": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sourceCommit": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "publishedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "stateSha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "recordCount": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "activeRecordCount": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "snapshot": {
+          "$ref": "#/$defs/packedFile"
+        },
+        "deltas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/deltaDescriptor"
+          },
+          "minItems": 0,
+          "maxItems": 30
+        },
+        "media": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "fileCount",
+            "totalBytes"
+          ],
+          "properties": {
+            "fileCount": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100000
+            },
+            "totalBytes": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            }
+          }
+        },
+        "publicPackage": {
+          "$ref": "#/$defs/publicPackage"
+        }
+      }
+    },
+    "publicPackage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "bytes",
+        "sha256",
+        "containerVersion",
+        "contentSchemaVersion",
+        "scope",
+        "recordSetSha256"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "pattern": "^releases/[1-9][0-9]*/fddm-public\\.nexttime$"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2147483647
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "containerVersion": {
+          "const": 2
+        },
+        "contentSchemaVersion": {
+          "const": 3
+        },
+        "scope": {
+          "const": "public_catalog"
+        },
+        "recordSetSha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    }
+  }
+}

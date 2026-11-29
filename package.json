@@ -11,15 +11,23 @@
     "validate": "node scripts/validate.mjs",
     "build": "node scripts/build-release.mjs",
     "verify": "node scripts/verify-release.mjs",
+    "stage:media": "node scripts/stage-media.mjs",
     "import:tencent": "node scripts/import-tencent.mjs",
     "check:repository": "node scripts/check-repository.mjs",
-    "apply:review": "node scripts/apply-review.mjs"
+    "apply:review": "node scripts/apply-review.mjs",
+    "nexttime:pack": "node scripts/nexttime.mjs --action pack",
+    "nexttime:verify": "node scripts/nexttime.mjs --action verify",
+    "nexttime:unpack": "node scripts/nexttime.mjs --action unpack",
+    "nexttime:public": "node scripts/nexttime.mjs --action public",
+    "nexttime:migrate": "node scripts/nexttime.mjs --action migrate",
+    "release:github": "node scripts/github-release.mjs"
   },
   "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
     "ajv": "8.20.0",
     "ajv-formats": "3.0.1",
     "canonicalize": "5.1.0",
+    "image-size": "2.2.0",
     "parse5": "8.1.1"
   }
 }

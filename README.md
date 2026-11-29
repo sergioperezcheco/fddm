@@ -1,8 +1,18 @@
 # fddm
 
-房东的猫公共资料目录：现场演出、歌曲、录音版本、专辑、歌单和有明确分发依据的歌词。资料经审核后进入公共基线，客户端可下载全量快照或增量。个人到场状态、笔记、回忆、照片及 `.nexttime` 文件不存入本仓库。
+房东的猫公共资料目录：现场演出、歌曲、录音版本、专辑、歌单和有明确分发依据的歌词。资料经审核后进入公共基线，客户端可下载全量快照或增量。个人到场状态、笔记、回忆及私人照片不进入公共资料。Git 源码不存 `.nexttime` 二进制；经过校验的公共包发布在 GitHub Release 附件中。
 
-当前交付包含数据 Schema、公开腾讯文档只读导入器、待审差异与三方合并、公共记录校验、快照/增量构建及验证。2026-11-30 按维护者指示采纳首批本地基线：595 场演出、1 条艺人、1 条来源。地区、城市及分类与 PWA 初始资料对齐，7 场线上活动和已知畸形链接已修正。来源及第三方权利声明保留；本地采纳不构成对原始文档或媒体的重新许可。尚未发布线上资料版本，也未实现 NextTime 客户端接入或 GitHub App 贡献入口。
+当前交付包含数据 Schema、公开腾讯文档只读导入器、待审差异与三方合并、公共记录校验、快照/增量构建及验证，以及 NextTime 双分区打包、校验、解包、公共提取和旧 NTIME002 迁移。2026-11-30 按维护者指示采纳首批本地基线：595 场演出、1 条艺人、1 条来源。地区、城市及分类与 PWA 初始资料对齐，7 场线上活动和已知畸形链接已修正。来源及第三方权利声明保留；本地采纳不构成对原始文档或媒体的重新许可。正式发布采用 `catalog-r<版本号>` 标签、发布协议 v3、公共 `.nexttime` 包和快照/增量。NextTime 客户端自动订阅、Cloudflare 镜像和 GitHub App 贡献入口尚未接入。
+
+## 下载公共资料
+
+- [最新正式版本和发布说明](https://github.com/solar-42/fddm/releases/latest)
+- [下载完整公共资料包](https://github.com/solar-42/fddm/releases/latest/download/fddm-public.nexttime)
+- [固定订阅入口 latest.json](https://github.com/solar-42/fddm/releases/latest/download/latest.json)
+
+完整包使用 NTIME002 / content v3，包含全部公共记录、墓碑和当前可分发图片，私人分区为 null。首次版本为 597 条记录，无实际图片、歌曲/专辑实体和歌词正文；歌单仍随演出记录保存。需支持新版格式的客户端或本仓库 CLI 才能读取，现有 PWA/Swift 界面尚未适配。
+
+订阅方读取 latest，再按具体版本取得 manifest；核对摘要后下载快照或匹配本地基线的增量。不得用朋友分享包自报的版本号作为可信基线。详见 [发布与下载](docs/releases.md)。
 
 ## 一级目录
 
@@ -13,13 +23,13 @@ data/                 已审核公共基线；一条记录一个 UUID 文件
 docs/                 仓库设计、操作说明与验证记录
 imports/              审核后采纳的来源身份映射与审核记录
 LICENSES/             完整许可证文本
-protocols/nexttime/    私人内容及导入导出包格式说明（仅规范）
+protocols/nexttime/    双分区包、私人内容及转换命令说明
 schemas/              公共记录/发布/贡献协议及私人内容/包的 JSON Schema
-scripts/              导入、审核应用、校验、发布和验证工具
+scripts/              导入、审核应用、校验、发布及 NextTime 转换工具
 tests/                自创测试数据与自动测试
 ```
 
-`review/` 和 `dist/` 是命令生成的本地忽略目录，不提交 Git。项目根目录中的 NextTime 代码、原始工作簿及私人资料不属于此仓库。
+`review/`、`media-staging/` 和 `dist/` 是命令生成的本地忽略目录，不提交 Git。项目根目录中的 NextTime 代码、原始工作簿及私人资料不属于此仓库。
 
 ## 本地使用
 
@@ -47,13 +57,38 @@ npm run build -- --version 2 --out dist --previous dist/releases/1/manifest.json
 npm run verify -- --manifest dist/releases/2/manifest.json --previous dist/releases/1/manifest.json
 ```
 
-空目录不会生成正式快照。`--previous` 可接受逗号分隔的多个旧 manifest，最多 30 个。工具不执行 Git push、不发布 GitHub Release、不更新远端频道。哈希验证用于发现损坏，并非作者签名；客户端还必须固定可信下载源。
+`build` 生成发布协议 v3、公共包和快照/增量；上述命令只写本地产物。`--previous` 支持最多 30 个旧 manifest。空基线、无变化、缺少图片、私有分区或完整性错误都会阻止发布。哈希不是作者签名，客户端仍需固定可信下载源。
+
+## 维护者发布
+
+审核改动并合入 main，确认 CI 通过后，在 Actions → **Publish public catalog** → Run workflow 中选择 main，输入新版本整数与更新说明。流水线会测试、恢复历史基线、构建、创建草稿、上传、下载回验，然后发布为 Latest。首次输入 `1`；后续使用更大的未公开版本号，无变化不发布。
+
+本地可先演练（要求工作树干净且 HEAD 等于远端 main）：
+
+```sh
+npm run release:github -- --version 2 --summary '修正演出资料' --mode prepare
+# 确认已审核且需要正式发布时：
+npm run release:github -- --version 2 --summary '修正演出资料' --mode publish
+```
+
+新图片需在本地以 `--media-root media-staging` 提供获准字节；GitHub 托管运行器只能复用上次发布已有图片，缺图会停止。日常优先使用串行工作流；不要同时在本地与 Actions 发布。失败草稿按同一提交和说明重跑，脚本仅补齐缺失附件并验证已有附件，绝不覆盖。完整流程及仓库保护配置见 [发布指南](docs/releases.md) 和 [GitHub 设置](docs/github-setup.md)。
+
+## NextTime 公共包
+
+```sh
+npm run nexttime:pack -- --data data --out dist/fddm-public.nexttime
+npm run nexttime:verify -- --file dist/fddm-public.nexttime
+npm run nexttime:unpack -- --file dist/fddm-public.nexttime --out review/nexttime-import
+```
+
+有公共图片时需提供 `--public-media-root`，并包含全部变体字节；缺失时不会生成不完整包。组合包、私人包及公共提取见 [操作说明](protocols/nexttime/README.md)。解包只写全新目录，审核后才能合入正式 data。
 
 ## 资料与协议
 
 - [公共资料仓库设计](docs/公共资料仓库设计.md)：目录、记录、审核、同步、私人存储和包格式的完整目标规范。
 - [发布和增量](docs/releases.md)：版本、摘要、墓碑、构建与下载流程。
-- [NextTime 包格式](protocols/nexttime/README.md)：NTIME002 字节格式、四种分享范围和私人数据边界。
+- [公共图片模型](docs/public-media.md)：封面、现场照片、暂存、发布验证、增量和 NextTime 映射。
+- [NextTime 包格式](protocols/nexttime/README.md)：NTIME002 双分区、无损转换命令、旧版迁移和私人数据边界。
 - [资料政策](DATA_POLICY.md)：歌词、第三方素材、来源署名及撤回。
 
 ## 许可证

@@ -6,16 +6,17 @@ import { createHash } from 'node:crypto';
 import Ajv from 'ajv/dist/2020.js';
 import addFormats from 'ajv-formats';
 import canonicalize from 'canonicalize';
+import {validateMediaMetadata} from './media.mjs';
 
-export const directories = {artist:'artists',source:'sources',song:'songs',recording:'recordings',album:'albums',event:'events',lyrics:'lyrics',tombstone:'tombstones'};
+export const directories = {artist:'artists',source:'sources',song:'songs',recording:'recordings',album:'albums',event:'events',lyrics:'lyrics',media:'media',tombstone:'tombstones'};
 export const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 export const jcs = value => canonicalize(value);
 export const recordHash = record => hash(jcs(record));
 export const sorted = records => [...records].sort((a,b)=>a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
 export const stateHash = records => hash(sorted(records).map(r=>`${r.id}\t${recordHash(r)}\n`).join(''));
 const ajv=new Ajv({allErrors:true,strict:false});addFormats(ajv);
-for(const file of ['v1/record','v1/protocol','nexttime/content-v1','nexttime/package-v2']) ajv.addSchema(parseJson(readFileSync(new URL(`../../schemas/${file}.schema.json`,import.meta.url))));
-export function validateSchema(value,id='urn:fddm:schema:v1:record') {
+for(const file of ['v1/record','v1/protocol','v2/record','v2/protocol','v3/protocol','nexttime/content-v1','nexttime/package-v2','nexttime/content-v2','nexttime/package-v2-content-v2','nexttime/public-partition-v1','nexttime/private-partition-v1','nexttime/content-v3','nexttime/package-v2-content-v3','client/public-media-cache-v1']) ajv.addSchema(parseJson(readFileSync(new URL(`../../schemas/${file}.schema.json`,import.meta.url))));
+export function validateSchema(value,id=`urn:fddm:schema:v${value?.schemaVersion}:record`) {
   const validate=ajv.getSchema(id); if(!validate) throw new Error(`Unknown schema ${id}`);
   if(!validate(value)) throw new Error(`Schema validation failed: ${ajv.errorsText(validate.errors,{separator:'; '})}`);
 }
@@ -111,11 +112,13 @@ export function validateRecords(records,{previousRecords,allowLaterNewRevision=f
     }
     if(r.kind==='tombstone' && d.replacedBy) {ref(d.replacedBy,[d.originalKind]);if(d.replacedBy===r.id)throw new Error('Self replacement');}
   }
+  validateMediaMetadata(records,byId);
   if(previousRecords) {
     const previous=new Map(previousRecords.map(r=>[r.id,r]));
     for(const old of previous.values()) {
       const next=byId.get(old.id);if(!next)throw new Error(`Missing ${old.id}; removal requires a tombstone`);
       if(recordHash(next)===recordHash(old))continue;
+      if(next.schemaVersion<old.schemaVersion)throw new Error('Record schema downgrade is not allowed');
       if(next.revision<=old.revision)throw new Error(`Changed record requires higher revision: ${old.id}`);
       if(Date.parse(next.updatedAt)<Date.parse(old.updatedAt))throw new Error('updatedAt moved backwards');
       if(old.kind==='tombstone' && next.kind!=='tombstone')throw new Error('Tombstone cannot be resurrected');

@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:nexttime:schema:content:v3",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "schemaVersion",
+    "public",
+    "private"
+  ],
+  "properties": {
+    "format": {
+      "const": "nexttime.content"
+    },
+    "schemaVersion": {
+      "const": 3
+    },
+    "public": {
+      "anyOf": [
+        {
+          "$ref": "urn:nexttime:schema:public-partition:v1"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "private": {
+      "anyOf": [
+        {
+          "$ref": "urn:nexttime:schema:private-partition:v1"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "anyOf": [
+    {
+      "properties": {
+        "public": {
+          "type": "object"
+        }
+      }
+    },
+    {
+      "properties": {
+        "private": {
+          "type": "object"
+        }
+      }
+    }
+  ]
+}
