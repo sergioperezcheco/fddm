@@ -1,5 +1,8 @@
 // SPDX-License-Identifier: Apache-2.0
 import {join} from 'node:path';
+import {mkdirSync} from 'node:fs';
+import {execFileSync} from 'node:child_process';
+import {loadRecords} from './catalog.mjs';
 import {collectMediaFiles} from './media.mjs';
 import {fileIntegrity} from './file-integrity.mjs';
 
@@ -10,6 +13,21 @@ export function releaseTag(version) {
 export function releaseVersion(tag) {
  if(!/^catalog-r[1-9][0-9]*$/.test(tag))throw new Error('Invalid catalog release tag');
  const version=Number(tag.slice(9));releaseTag(version);return version;
+}
+export function findRelease(releases,tag) {
+ releaseVersion(tag);
+ const matches=releases.filter(r=>r.tag_name===tag);
+ if(matches.length>1)throw new Error('Duplicate release tag in release list');
+ return matches[0]??null;
+}
+export function restoreDraftRecords(repository,commit,target) {
+ if(!/^[0-9a-f]{40}$/.test(commit))throw new Error('Invalid reserved source commit');
+ const options={cwd:repository,stdio:['pipe','pipe','pipe'],maxBuffer:64*1024*1024};
+ execFileSync('git',['merge-base','--is-ancestor',commit,'HEAD'],options);
+ const archive=execFileSync('git',['archive','--format=tar',commit,'data'],options);
+ mkdirSync(target,{recursive:false});
+ execFileSync('tar',['-xf','-','-C',target],{...options,input:archive});
+ return loadRecords(join(target,'data'));
 }
 export function assetName(path,version) {
  releaseTag(version);

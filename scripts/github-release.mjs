@@ -9,7 +9,7 @@ import {collectMediaFiles} from './lib/media.mjs';
 import {buildPublicRelease} from './lib/distribution.mjs';
 import {verifyRelease} from './lib/release.mjs';
 import {fileIntegrity} from './lib/file-integrity.mjs';
-import {releaseTag,releaseVersion,selectBases,assetName,planAssets} from './lib/github-distribution.mjs';
+import {releaseTag,releaseVersion,selectBases,assetName,planAssets,findRelease,restoreDraftRecords} from './lib/github-distribution.mjs';
 
 const repo='solar-42/fddm';
 const command=(name,argv)=>execFileSync(name,argv,{encoding:'utf8',maxBuffer:16*1024*1024,stdio:['ignore','pipe','pipe']}).trim();
@@ -19,6 +19,8 @@ function optional(path) {
  try{return api(path);}catch(error){if(/\(HTTP 404\)/.test(String(error.stderr)))return null;throw error;}
 }
 const paged=path=>JSON.parse(gh('api',`repos/${repo}/${path}`,'--paginate','--slurp')).flat();
+// The tag endpoint does not expose draft releases; the authenticated list does.
+const releaseByTag=tag=>findRelease(paged('releases?per_page=100'),tag);
 function download(tag,names,dir) {
  mkdirSync(dir,{recursive:true});
  gh('release','download',tag,'--repo',repo,'--dir',dir,...names.flatMap(name=>['--pattern',name]));
@@ -30,7 +32,7 @@ function readManifest(root,version) {
  return {file,manifest:m};
 }
 function verifyRemoteAssets(tag,assets,root) {
- const remote=optional(`releases/tags/${tag}`);if(!remote)throw new Error('Missing remote release');
+ const remote=releaseByTag(tag);if(!remote)throw new Error('Missing remote release');
  const rows=paged(`releases/${remote.id}/assets?per_page=100`);
  if(rows.length!==assets.length || rows.some(a=>!assets.some(x=>x.name===a.name && x.bytes===a.size)))throw new Error('Remote asset set/size differs from the validated release');
  const flat=join(root,'download');download(tag,assets.map(a=>a.name),flat);
@@ -48,18 +50,25 @@ await main(async()=>{
  const version=Number(a.version),tag=releaseTag(version),mode=a.mode??'prepare';
  if(!['prepare','publish'].includes(mode))throw new Error('--mode must be prepare or publish');
  if(command('git',['status','--porcelain']))throw new Error('Commit all reviewed changes before building an official release');
- const sourceCommit=command('git',['rev-parse','HEAD']);
- if(api('git/ref/heads/main').object.sha!==sourceCommit)throw new Error('Release must run at the current pushed main commit');
+ const toolCommit=command('git',['rev-parse','HEAD']);
+ let sourceCommit=toolCommit;
+ if(api('git/ref/heads/main').object.sha!==toolCommit)throw new Error('Release must run at the current pushed main commit');
  if(process.env.GITHUB_ACTIONS==='true' && (process.env.GITHUB_REPOSITORY!==repo || process.env.GITHUB_REF!=='refs/heads/main'))throw new Error('Release workflow must run on the upstream main branch');
  const latest=optional('releases/latest');
  const currentVersion=latest?releaseVersion(latest.tag_name):null;
  if(currentVersion!==null && version<=currentVersion)throw new Error('Published versions cannot be reused or downgraded');
  if(currentVersion===null && version!==1)throw new Error('First public release must use version 1');
- const existing=optional(`releases/tags/${tag}`);
+ const existing=releaseByTag(tag);
  if(existing && !existing.draft)throw new Error('Published release is immutable; create a higher version');
  const ref=optional(`git/ref/tags/${tag}`);
- if(ref && (ref.object.type!=='commit' || ref.object.sha!==sourceCommit))throw new Error('Existing release tag belongs to different source content');
+ if(ref && ref.object.type!=='commit')throw new Error('Reserved release tag must directly identify its source commit');
  if(ref && !existing)throw new Error('Release tag is already reserved without a draft; inspect prior publication before recovery');
+ if(existing && !ref)throw new Error('Draft source tag is missing; inspect prior publication before recovery');
+ if(existing) {
+  sourceCommit=ref.object.sha;
+  command('git',['merge-base','--is-ancestor',sourceCommit,toolCommit]);
+  console.log(`Resuming draft from reserved source ${sourceCommit}; tools at ${toolCommit}`);
+ }
  // The commit timestamp fixes all artifact bytes across reruns. GitHub records actual publication time separately.
  const publishedAt=new Date(command('git',['show','-s','--format=%cI',sourceCommit])).toISOString();
  mkdirSync('dist',{recursive:true});
@@ -90,7 +99,7 @@ await main(async()=>{
   download(latest.tag_name,['latest.json'],out);
   verifyRelease(previous[0],{channel:join(out,'latest.json'),requireBases:false,verifyMedia:false,verifyPublicPackage:false});
  }
- const records=loadRecords('data');
+ const records=existing?restoreDraftRecords(process.cwd(),sourceCommit,join(out,'reserved-source')):loadRecords('data');
  for(const f of collectMediaFiles(records)) {
   if(a['media-root'] && existsSync(join(a['media-root'],f.path)))continue;
   if(!baseRecords.has(f.path))throw new Error(`New image requires a local --media-root: ${f.path}`);
@@ -108,7 +117,8 @@ await main(async()=>{
  if(!ref)api('git/refs','--method','POST','-f',`ref=refs/tags/${tag}`,'-f',`sha=${sourceCommit}`);
  if(!existing)gh('release','create',tag,'--repo',repo,'--verify-tag','--draft','--title',`公共资料 r${version}`,'--notes-file',notes);
  else if(existing.body!==body.trim() && existing.body!==body)throw new Error('Draft notes differ; rerun with the original summary and source commit');
- const draft=api(`releases/tags/${tag}`),uploaded=paged(`releases/${draft.id}/assets?per_page=100`);
+ const draft=releaseByTag(tag);if(!draft)throw new Error('Created draft is not visible in the authenticated release list');
+ const uploaded=paged(`releases/${draft.id}/assets?per_page=100`);
  if(uploaded.some(a=>!assets.some(x=>x.name===a.name)))throw new Error('Draft has unexpected assets; refusing to publish');
  const resume=join(out,'resume-download');
  for(const asset of uploaded) {

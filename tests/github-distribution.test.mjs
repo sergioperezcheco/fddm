@@ -1,10 +1,11 @@
 // SPDX-License-Identifier: Apache-2.0
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {mkdtempSync,rmSync,writeFileSync,symlinkSync} from 'node:fs';
+import {mkdtempSync,rmSync,writeFileSync,symlinkSync,mkdirSync} from 'node:fs';
+import {execFileSync} from 'node:child_process';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
-import {assetName,releaseTag,releaseVersion,planAssets,selectBases} from '../scripts/lib/github-distribution.mjs';
+import {assetName,releaseTag,releaseVersion,planAssets,selectBases,findRelease,restoreDraftRecords} from '../scripts/lib/github-distribution.mjs';
 import {fileIntegrity} from '../scripts/lib/file-integrity.mjs';
 import {buildPublicRelease} from '../scripts/lib/distribution.mjs';
 import {source,artist,now} from './fixtures/factory.mjs';
@@ -21,6 +22,23 @@ test('incremental bases contain only published stable catalog versions up to the
  const rows=[{tag_name:'catalog-r1',draft:false,prerelease:false},{tag_name:'catalog-r3',draft:false,prerelease:false},{tag_name:'catalog-r2',draft:true,prerelease:false},{tag_name:'catalog-r4',draft:false,prerelease:false},{tag_name:'catalog-r5',draft:false,prerelease:true},{tag_name:'other',draft:false,prerelease:false}];
  assert.deepEqual(selectBases(rows,3).map(r=>r.tag_name),['catalog-r3','catalog-r1']);
  assert.throws(()=>selectBases(rows,2),/latest/i);
+});
+test('draft recovery locates an exact draft from the authenticated release list',()=>{
+ const draft={id:123,tag_name:'catalog-r1',draft:true};
+ assert.equal(findRelease([draft,{id:124,tag_name:'catalog-r2',draft:false}],'catalog-r1'),draft);
+ assert.equal(findRelease([draft],'catalog-r3'),null);
+ assert.throws(()=>findRelease([draft,{...draft,id:125}],'catalog-r1'),/duplicate/i);
+});
+test('draft recovery rebuilds the reserved ancestor data, not newer main data',t=>{
+ const root=mkdtempSync(join(tmpdir(),'fddm-draft-source-'));t.after(()=>rmSync(root,{recursive:true,force:true}));
+ const git=(...args)=>execFileSync('git',args,{cwd:root,encoding:'utf8',stdio:['ignore','pipe','pipe']}).trim();
+ git('init');git('config','user.name','Fixture');git('config','user.email','fixture@example.com');
+ mkdirSync(join(root,'data/sources'),{recursive:true});const file=join(root,`data/sources/${source().id}.json`);writeFileSync(file,JSON.stringify(source()));
+ git('add','.');git('commit','-m','original');const old=git('rev-parse','HEAD');
+ const changed=source();changed.data.title='new unreserved contents';changed.revision=2;writeFileSync(file,JSON.stringify(changed));git('add','.');git('commit','-m','new data');
+ const rows=restoreDraftRecords(root,old,join(root,'recovery'));
+ assert.equal(rows.length,1);assert.equal(rows[0].data.title,'自创测试来源');assert.equal(rows[0].revision,1);
+ assert.throws(()=>restoreDraftRecords(root,'../HEAD',join(root,'unsafe')),/commit/i);
 });
 test('asset planning includes the public package and no arbitrary local files',async t=>{
  const out=mkdtempSync(join(tmpdir(),'fddm-assets-'));t.after(()=>rmSync(out,{recursive:true,force:true}));
