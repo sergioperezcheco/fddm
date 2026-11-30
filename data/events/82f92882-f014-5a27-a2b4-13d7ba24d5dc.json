@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "82f92882-f014-5a27-a2b4-13d7ba24d5dc",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2025-08-25 / 上海 / 东方风云榜",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B00155QXTH；POI 名称：梅赛德斯-奔驰文化中心",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "东方风云榜",
+    "title": "星聚会·第32届《东方风云榜》音乐盛典",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "上海",
       "city": "上海",
-      "venue": null,
-      "address": "上海",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "上海梅赛德斯-奔驰文化中心",
+      "address": "谷亚路1379号靠近金龙鱼大厦",
+      "coordinates": {
+        "latitude": 31.188847,
+        "longitude": 121.493397,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2eKPgmjwx3wA"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -57,8 +79,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1qbeozbEZX/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "2025.8.25东方风云榜年底原创音乐人房东的猫",
+        "url": "https://www.bilibili.com/video/BV1qbeozbEZX/",
         "kind": "other"
       }
     ]

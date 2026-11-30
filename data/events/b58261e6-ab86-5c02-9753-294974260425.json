@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "b58261e6-ab86-5c02-9753-294974260425",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 2,
+  "updatedAt": "2026-11-30T14:18:01.022Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2018-09-09 / 西安 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B001D0ZYYD；POI 名称：大明宫国家遗址公园",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "炫西安2018潮代汽车文化音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "陕西",
       "city": "西安",
-      "venue": null,
-      "address": "西安",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "大明宫国家遗址公园",
+      "address": "自强东路585号",
+      "coordinates": {
+        "latitude": 34.292586,
+        "longitude": 108.96353,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2eVE8isii5zs"
     },
     "setlistStatus": "partial",
     "setlist": [

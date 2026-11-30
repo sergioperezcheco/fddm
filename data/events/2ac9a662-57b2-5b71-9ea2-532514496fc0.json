@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "2ac9a662-57b2-5b71-9ea2-532514496fc0",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2024-12-15 / 广州 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5924b9ed-136f-5979-8312-0abddc064de8",
+      "locator": "活动名称、活动日期范围、场馆",
+      "fields": [
+        "/data/title",
+        "/data/location/venue",
+        "/data/links/1/url"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2024年“湾区音乐汇”系列活动·首届琶洲音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,7 +48,7 @@
       "countryCode": null,
       "region": "广东",
       "city": "广州",
-      "venue": null,
+      "venue": "广交会展馆A区北广场",
       "address": "广州",
       "coordinates": null,
       "mapUrl": null
@@ -185,8 +202,23 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1tBBcYnE33/?buvid=XY124111E43D08D4025704DF7BA4397E634BD&from_spmid=im.chat-single.0.0&is_story_h5=false&mid=3jlpOE4GTlVN8kyC1Xng4Q%3D%3D&plat_id=116&share_from=ugc&share_medium=android&share_plat=android&share_session_id=2b6ee43d-832a-45d5-acac-df02e2f748ce&share_source=WEIXIN&share_tag=s_i&spmid=united.player-video-detail.0.0&timestamp=1734284427&unique_k=Bh6gAl7&up_id=394183994&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】广州琶洲音乐节全程录像20241215",
+        "url": "https://www.bilibili.com/video/BV1tBBcYnE33/",
+        "kind": "other"
+      },
+      {
+        "label": "演出资料核实来源",
+        "url": "https://www.gz.gov.cn/zt/zzyyzq/gqdt/content/post_10037041.html",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】下一次-2024广州琶洲音乐节",
+        "url": "https://www.bilibili.com/video/BV1KBBcYnEyB",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】提词-2024广州琶洲音乐节",
+        "url": "https://www.bilibili.com/video/BV1o9qfYhEim",
         "kind": "other"
       }
     ]

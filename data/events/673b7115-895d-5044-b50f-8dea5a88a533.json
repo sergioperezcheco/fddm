@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "673b7115-895d-5044-b50f-8dea5a88a533",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2023-03-24 / 南京 / 好朋友演唱会",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFFA22H5；POI 名称：太阳宫剧场(太阳宫广场店)",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "好朋友演唱会",
+    "title": "好朋友演唱会（南京站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "江苏",
       "city": "南京",
-      "venue": null,
-      "address": "南京",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "南京太阳宫剧场",
+      "address": "阳光路3号(岗子村地铁站3号口步行290米)",
+      "coordinates": {
+        "latitude": 32.064588,
+        "longitude": 118.812921,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fSoQHUCQ3ej"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -201,8 +223,48 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1bx4y1A74e/?spm_id_from=333.337.search-card.all.click",
+        "label": "【房东的猫】20230324好朋友演唱会-南京站",
+        "url": "https://www.bilibili.com/video/BV1bx4y1A74e/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】一切像清晨迷雾般散去-帆船（4K HDR）南京 2023好朋友",
+        "url": "https://www.bilibili.com/video/BV1rX4y1R7TT",
+        "kind": "other"
+      },
+      {
+        "label": "【焦迈奇】我欢喜喜欢你（4K HDR）南京 2023好朋友",
+        "url": "https://www.bilibili.com/video/BV1LY4y1S7pc",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】我们不去赶浪，我们不去远方-在无常中抛下一个锚点 完整版（4K HDR）南京 2023好朋友",
+        "url": "https://www.bilibili.com/video/BV1C84y1u7Gi",
+        "kind": "other"
+      },
+      {
+        "label": "【霓虹花园】只有一个你的世界：头一回观众坐着的演出（4K HDR）南京 2023好朋友",
+        "url": "https://www.bilibili.com/video/BV1gk4y147RD",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】我多想再见你，哪怕匆匆一眼就别离（4K HDR）南京 2023好朋友",
+        "url": "https://www.bilibili.com/video/BV1tk4y147gt",
+        "kind": "other"
+      },
+      {
+        "label": "朋友喜欢的乐手（南京2023好朋友）",
+        "url": "https://www.bilibili.com/video/BV1No4y1x7WW",
+        "kind": "other"
+      },
+      {
+        "label": "【焦迈奇】哗啦啦少年再见（4K HDR）南京 2023好朋友",
+        "url": "https://www.bilibili.com/video/BV1dk4y1x7n2",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】美好事物-你去过烟花三月的江南（4K HDR）南京 2023好朋友",
+        "url": "https://www.bilibili.com/video/BV1wo4y1x7RU",
         "kind": "other"
       }
     ]

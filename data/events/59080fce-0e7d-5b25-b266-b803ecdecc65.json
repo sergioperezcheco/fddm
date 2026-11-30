@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "59080fce-0e7d-5b25-b266-b803ecdecc65",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2023-11-18 / 武汉 / 世界/青年巡演",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B001B0ABWZ；POI 名称：武汉体育中心体育馆",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "世界/青年巡演",
+    "title": "房东的猫“世界/青年”巡回演唱会（武汉站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "湖北",
       "city": "武汉",
-      "venue": null,
-      "address": "武汉",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "武汉体育中心体育馆",
+      "address": "武汉经济技术开发区车城北路58号",
+      "coordinates": {
+        "latitude": 30.501688,
+        "longitude": 114.174438,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2eBdZeTM9cZq"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -441,13 +463,143 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV18Q4y147yB/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】「世界/青年」11.18 武汉站全场记录",
+        "url": "https://www.bilibili.com/video/BV18Q4y147yB/",
         "kind": "other"
       },
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1hw411H7s8/?spm_id_from=333.788.recommend_more_video.-1&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "房东的猫 『世界/青年』演唱会武汉站11.18",
+        "url": "https://www.bilibili.com/video/BV1hw411H7s8/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】云烟成雨-公主抱的终场-（4K HDR10）2023世界青年武汉站",
+        "url": "https://www.bilibili.com/video/BV1594y1g7GE",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】和宇宙的温柔关联-（4K HDR真彩）2023世界青年武汉站",
+        "url": "https://www.bilibili.com/video/BV1VN4y1s7yJ",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】少年锦时-（4K HDR10）2023世界青年武汉站",
+        "url": "https://www.bilibili.com/video/BV1n94y1g7Kz",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】时间简史-你将星球亮起 引来生命潮汐-（4K HDR真彩）2023世界青年武汉站",
+        "url": "https://www.bilibili.com/video/BV1DQ4y1773W",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】美好事物-把漫长的故事 变成短暂-（4K HDR真彩）2023世界青年武汉站",
+        "url": "https://www.bilibili.com/video/BV1ui4y1r79t",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】此刻是不会再拥有的此刻了-让海浪静静淹没你的眼 让时间温柔凝固成碎片-（4K HDR10）2023世界青年武汉站",
+        "url": "https://www.bilibili.com/video/BV1P5411z7q8",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】纵情年代-让我变成灿烂的星斗 也惹人崇拜-（4K HDR10）2023世界青年武汉站",
+        "url": "https://www.bilibili.com/video/BV1De411q7zG",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】银河迪厅-破碎的心给了谁-（4K HDR10）2023世界青年武汉站",
+        "url": "https://www.bilibili.com/video/BV18C4y1T7hM",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】南山南-嘉宾：马頔-（4K HDR10）2023世界青年武汉站",
+        "url": "https://www.bilibili.com/video/BV16w411G7hh",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】你是我最愚蠢的一次浪漫-全新live版本-（4K HDR真彩）2023世界青年武汉站",
+        "url": "https://www.bilibili.com/video/BV1eC4y1q7uS",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】Rainy night-独一-柔软-海-房东的猫-今天是星期几-（4K HDR真彩）2023世界青年武汉站",
+        "url": "https://www.bilibili.com/video/BV1m94y1F7VJ",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】慢游Talking-生命中另一个很重要的部分-（4K HDR真彩）2023世界青年武汉站",
+        "url": "https://www.bilibili.com/video/BV1Mj411n7ig",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】短叹-珍重来去人海 我只与你风声笑谈-（4K HDR真彩）2023世界青年武汉站",
+        "url": "https://www.bilibili.com/video/BV1rN4y147wG",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】慢游-亲爱的一起走吧 去跨越山海的距离-（4K HDR真彩）2023世界青年武汉站",
+        "url": "https://www.bilibili.com/video/BV13a4y167FF",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】光的房子-我们约好要走到世界边缘 看最茂盛的森林和茫茫白雪-（4K HDR真彩）2023世界青年武汉站",
+        "url": "https://www.bilibili.com/video/BV11C4y1X7cE",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】是永不止息的海浪-燃尽所有星光才不惧景象蛮荒-（4K HDR真彩）2023世界青年武汉站",
+        "url": "https://www.bilibili.com/video/BV1Ci4y1v7oJ",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】浅的堆叠-而你 覆盖着每一天-（4K HDR真彩）2023世界青年武汉站",
+        "url": "https://www.bilibili.com/video/BV1fH4y1r7AD",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】简情歌-但你的笑像最温暖的阳光 给我力量-（4K HDR真彩）2023世界青年武汉站",
+        "url": "https://www.bilibili.com/video/BV1MN4y1a7qb",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】爱你就像爱生命-当我跨过沉沦的一切 向着永恒开战的时候-（4K HDR10）2023世界青年武汉站",
+        "url": "https://www.bilibili.com/video/BV1DG411v7Lm",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】城市动物园-谁又不是一只孤独的动物-（4K HDR真彩）2023世界青年武汉站",
+        "url": "https://www.bilibili.com/video/BV1PQ4y1x7zh",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】边界-我们在等待着谁去跨越边界-（4K HDR10）2023世界青年武汉站",
+        "url": "https://www.bilibili.com/video/BV1h64y177Rg",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】不来也不去-是远是近 是爱或恨 往事随意-（4K HDR真彩）2023世界青年武汉站",
+        "url": "https://www.bilibili.com/video/BV1Xw411H7cx",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】往往-如常-八月十五-100days-（4K HDR真彩）2023世界青年武汉站",
+        "url": "https://www.bilibili.com/video/BV1Cj411E7FA",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】所念皆星河-你是最亮那颗-（4K HDR10）2023世界青年武汉站",
+        "url": "https://www.bilibili.com/video/BV1hu4y1L7AZ",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】今夜的江滩公园没有烟花跨年-转个圈 十年就这样过去了（4K HDR真彩）2023世界青年武汉站",
+        "url": "https://www.bilibili.com/video/BV1hu4y1L7q6",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】下一站茶山刘-如果世界真么大 我就从这里出发-（4K HDR真彩）2023世界青年武汉站",
+        "url": "https://www.bilibili.com/video/BV13g4y1X7jd",
         "kind": "other"
       }
     ]

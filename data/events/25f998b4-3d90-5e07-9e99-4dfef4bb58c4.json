@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "25f998b4-3d90-5e07-9e99-4dfef4bb58c4",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,18 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2024-08-10 / 潍坊 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2024潍坊·新青年音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,7 +39,7 @@
       "countryCode": null,
       "region": "山东",
       "city": "潍坊",
-      "venue": null,
+      "venue": "潍坊浮烟山国际风筝放飞场",
       "address": "潍坊",
       "coordinates": null,
       "mapUrl": null
@@ -169,8 +177,18 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1T3Y7eKEGp/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "真空+和宇宙的温柔关联+云烟成雨  房东的猫潍坊新青年音乐节",
+        "url": "https://www.bilibili.com/video/BV1T3Y7eKEGp/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】真空-2024潍坊新青年音乐节",
+        "url": "https://www.bilibili.com/video/BV1BtY7eWEm3",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】是永不止息的海浪-2024潍坊新青年音乐节",
+        "url": "https://www.bilibili.com/video/BV1cwYEecEbk",
         "kind": "other"
       }
     ]

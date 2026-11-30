@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "a001d935-a799-58c7-b691-1b867fe2d2fe",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T14:55:10.368Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2024-07-27 / 大同 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0IAX72LYR；POI 名称：大同南六庄机场",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "如梦·云SKY大同音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "山西",
       "city": "大同",
-      "venue": null,
-      "address": "大同",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "大同市南六庄机场（通用航空产业园区）",
+      "address": "014县道",
+      "coordinates": {
+        "latitude": 39.93968,
+        "longitude": 113.409492,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fCSqQaSs3sn"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -169,8 +191,18 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1dS421X7n8/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "现场视频链接",
+        "url": "https://www.bilibili.com/video/BV1dS421X7n8/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】时间简史-2024大同如梦云SKY音乐节",
+        "url": "https://www.bilibili.com/video/BV1gb42177x8",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】下一站茶山刘-2024大同如梦云SKY音乐节",
+        "url": "https://www.bilibili.com/video/BV1Zb421E7tx",
         "kind": "other"
       }
     ]

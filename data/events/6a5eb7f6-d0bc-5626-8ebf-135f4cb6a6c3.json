@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "6a5eb7f6-d0bc-5626-8ebf-135f4cb6a6c3",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,17 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2023-03-23 / 杭州 / 王欣宇张钰巡演嘉宾",
+      "fields": [
+        "/data/title"
+      ]
     }
   ],
   "data": {
-    "title": "王欣宇张钰巡演嘉宾",
+    "title": "王欣宇 × 张钰「如同密友般的我们」2023联合巡演（杭州站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -73,8 +80,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1es4y1E7as/?spm_id_from=333.337.search-card.all.click",
+        "label": "【20230323 如同密友般的我们｜杭州场】《你是我最愚蠢的一次浪漫》房东的猫/王欣宇/张钰",
+        "url": "https://www.bilibili.com/video/BV1es4y1E7as/",
         "kind": "other"
       }
     ]

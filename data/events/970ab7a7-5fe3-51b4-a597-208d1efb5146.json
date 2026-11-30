@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "970ab7a7-5fe3-51b4-a597-208d1efb5146",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2024-01-06 / 深圳 / 民谣歌会",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B02F3028FE；POI 名称：宝安区体育馆",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "民谣歌会",
+    "title": "「吾城吾歌」新时代中国城市民谣歌汇新年献唱音乐会",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "广东",
       "city": "深圳",
-      "venue": null,
-      "address": "深圳",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "深圳宝安体育馆",
+      "address": "新湖路2112号(宝体地铁站B口步行410米)",
+      "coordinates": {
+        "latitude": 22.560881,
+        "longitude": 113.88474,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fCQ3Z4Kc6dd"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -121,8 +143,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1E64y1K7sx/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】深圳「吾城吾歌」民谣歌会-2024-01-06",
+        "url": "https://www.bilibili.com/video/BV1E64y1K7sx/",
         "kind": "other"
       }
     ]

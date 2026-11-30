@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "aa3b00cb-7e01-5a23-8e08-df0af906f204",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2018-05-19 / 杭州 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFHJTKKP；POI 名称：钱江世纪公园",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2018京东氧气音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "浙江",
       "city": "杭州",
-      "venue": null,
-      "address": "杭州",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "钱江世纪公园",
+      "address": "秋韵路a7-2号",
+      "coordinates": {
+        "latitude": 30.244685,
+        "longitude": 120.237194,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2eVAxUJA8gED"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -185,8 +207,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1Rs411V7pa/?spm_id_from=333.788.recommend_more_video.0&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "房东的猫 京东氧气音乐节  完了完了我的小黑和佩岭要藏不住了",
+        "url": "https://www.bilibili.com/video/BV1Rs411V7pa/",
         "kind": "other"
       }
     ]

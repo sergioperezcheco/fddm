@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "2b0e562f-02b1-5e07-a1d1-01c39632067c",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,18 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2023-10-17 / 西安 / 西安交大招聘会",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
     }
   ],
   "data": {
-    "title": "西安交大招聘会",
+    "title": "西安交通大学创新港招聘会",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,7 +39,7 @@
       "countryCode": null,
       "region": "陕西",
       "city": "西安",
-      "venue": null,
+      "venue": "中国西部科技创新港",
       "address": "西安",
       "coordinates": null,
       "mapUrl": null
@@ -73,8 +81,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1iw41167iP/?spm_id_from=333.788.recommend_more_video.-1&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "房东的猫-创新港-4k超高清！",
+        "url": "https://www.bilibili.com/video/BV1iw41167iP/",
         "kind": "other"
       }
     ]

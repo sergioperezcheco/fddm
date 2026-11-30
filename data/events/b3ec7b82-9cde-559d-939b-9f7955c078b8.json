@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "b3ec7b82-9cde-559d-939b-9f7955c078b8",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,18 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2017-10-15 / 呼和浩特 / 一专秋酿巡演",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
     }
   ],
   "data": {
-    "title": "一专秋酿巡演",
+    "title": "房东的猫2017“四季”巡演·秋酿篇（呼和浩特站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,7 +39,7 @@
       "countryCode": null,
       "region": "内蒙古",
       "city": "呼和浩特",
-      "venue": null,
+      "venue": "往事LiveHouse",
       "address": "呼和浩特",
       "coordinates": null,
       "mapUrl": null
@@ -281,12 +289,12 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1zx411g7Ph/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【民谣】【房东的猫】2017四季巡演“秋酿”篇  呼和浩特站  现场歌曲录制",
+        "url": "https://www.bilibili.com/video/BV1zx411g7Ph/",
         "kind": "other"
       },
       {
-        "label": "来源链接",
+        "label": "考古｜2017房东的猫一巡｜秋酿最后一场呼和浩特站",
         "url": "https://www.bilibili.com/video/BV1WN4y1d7QW?p=20&vd_source=1bf4ec9100ad145d8bda4444308e0281",
         "kind": "other"
       }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "17239fd4-ee0f-50e6-ac7a-3fca6cfa4d63",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,17 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2020-10-05 / 成都 / 音乐节",
+      "fields": [
+        "/data/title"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2020仙人掌音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -137,8 +144,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1Yv411t7vG/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "2020.10成都仙人掌  房东的猫&鬼卞篇",
+        "url": "https://www.bilibili.com/video/BV1Yv411t7vG/",
         "kind": "other"
       }
     ]

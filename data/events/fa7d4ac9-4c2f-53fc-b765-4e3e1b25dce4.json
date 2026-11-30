@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "fa7d4ac9-4c2f-53fc-b765-4e3e1b25dce4",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T14:55:10.368Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2023-09-23 / 广州 / 世界/青年巡演",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B001407723；POI 名称：广州体育馆",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "世界/青年巡演",
+    "title": "房东的猫“世界/青年”巡回演唱会（广州站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "广东",
       "city": "广州",
-      "venue": null,
-      "address": "广州",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "广州体育馆",
+      "address": "白云大道南783号(广州体育馆地铁站A口步行170米)",
+      "coordinates": {
+        "latitude": 23.18129,
+        "longitude": 113.276676,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2eQTSx22xgfm"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -441,8 +463,133 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1ch4y1Y7f1/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "现场视频链接",
+        "url": "https://www.bilibili.com/video/BV1ch4y1Y7f1/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】此刻是不会再拥有的此刻了-让时间温柔凝固成碎片-（4K HDR10）2023世界青年广州站",
+        "url": "https://www.bilibili.com/video/BV1f84y1Q75o",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】生日快乐-或者也可以不快乐-（4K HDR10）2023世界青年广州站",
+        "url": "https://www.bilibili.com/video/BV1iN411g7Q8",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】Rainy night-爱你就像爱生命-海-房东的猫-今天是星期几-（4K HDR真彩）2023世界青年广州站",
+        "url": "https://www.bilibili.com/video/BV1mw411p7T3",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】城市动物园-我们只是奔跑的猎物-（4K HDR10）2023世界青年广州站",
+        "url": "https://www.bilibili.com/video/BV1fG411D7Uc",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】简情歌-在时间尽头 拥有你的快乐悲伤-（4K HDR真彩）2023世界青年广州站",
+        "url": "https://www.bilibili.com/video/BV1HG411Q7ad",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】时间简史-你将星球亮起 引来生命潮汐-（4K HDR真彩）2023世界青年广州站",
+        "url": "https://www.bilibili.com/video/BV1cQ4y1W7aM",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】浅的堆叠-我是你 你是我的一面-（4K HDR真彩）2023世界青年广州站",
+        "url": "https://www.bilibili.com/video/BV1bC4y1d7ZF",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】光的房子-会不会有一座灯塔永远在那-（4K HDR真彩）2023世界青年广州站",
+        "url": "https://www.bilibili.com/video/BV1Vm4y1g7dN",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】潮-可是当我问出没有答案的问题-（4K HDR真彩）2023世界青年广州站",
+        "url": "https://www.bilibili.com/video/BV1nH4y1o7Hc",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】银河迪厅-破碎的心 全都给你-（4K HDR真彩）2023世界青年广州站",
+        "url": "https://www.bilibili.com/video/BV1894y1h7e3",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】纵情年代-让我变成灿烂的星斗 也惹人崇拜-（4K HDR真彩）2023世界青年广州站",
+        "url": "https://www.bilibili.com/video/BV17h4y167WD",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】下一站茶山刘-总有些遗憾要学会放下-（4K HDR真彩）2023世界青年广州站",
+        "url": "https://www.bilibili.com/video/BV1UC4y1o7qg",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】短叹-是的 都会凋零 或早或晚-（4K HDR10）2023世界青年广州站",
+        "url": "https://www.bilibili.com/video/BV1dF41117UK",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】云烟成雨-我多想再见你 哪怕匆匆一眼就别离-（4K HDR10）2023世界青年广州站",
+        "url": "https://www.bilibili.com/video/BV1Sp4y1F75F",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】如常-锋利中带着柔和 柔和里伴随冷落-（4K HDR真彩）2023世界青年广州站",
+        "url": "https://www.bilibili.com/video/BV14C4y1o7PE",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】秋酿-你说要穿红色的旗袍 点一盏不灭的烛光-（4K HDR10）2023世界青年广州站",
+        "url": "https://www.bilibili.com/video/BV1Ur4y1f7EY",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】边界-当你跨过边界 朝我走来那天-（4K HDR10）2023世界青年广州站",
+        "url": "https://www.bilibili.com/video/BV1NV411F7VE",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】如何-话不能说得太多 似乎你掩起了耳朵-（4K HDR10）2023世界青年广州站",
+        "url": "https://www.bilibili.com/video/BV1hu4y147vc",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】八月十五-妈妈最爱吃披萨-（4K HDR真彩）2023世界青年广州站",
+        "url": "https://www.bilibili.com/video/BV1sV411w7r3",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】和宇宙的温柔关联-（4K HDR真彩）2023世界青年广州站",
+        "url": "https://www.bilibili.com/video/BV1fj411t7Da",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】大家好！我们是，房东的猫，弹唱小组合-（4K HDR真彩）2023世界青年广州站",
+        "url": "https://www.bilibili.com/video/BV1wm4y1V7q2",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】美好事物-把起舞的今日写成诗篇（4K HDR真彩）2023世界青年广州站",
+        "url": "https://www.bilibili.com/video/BV1km4y1G77e",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】温暖的抱抱-（4K HDR真彩）2023世界青年广州站",
+        "url": "https://www.bilibili.com/video/BV1jr4y1f7cG",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】慢游-我出现过便不再离去-（4K HDR真彩）2023世界青年广州站",
+        "url": "https://www.bilibili.com/video/BV1nj41187Ap",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】所念皆星河-你是最亮那颗-（4K HDR真彩）2023世界青年广州站",
+        "url": "https://www.bilibili.com/video/BV1584y1D7Pv",
         "kind": "other"
       }
     ]

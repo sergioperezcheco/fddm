@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "a85ef78b-9a76-5601-ad50-666e0d301bbc",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 4,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -73,8 +73,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/av837599524/?vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】下一站茶山刘【20181202贰佰武汉演唱会嘉宾】",
+        "url": "https://www.bilibili.com/video/av837599524/",
         "kind": "other"
       }
     ]

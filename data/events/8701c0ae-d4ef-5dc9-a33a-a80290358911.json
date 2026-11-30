@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "8701c0ae-d4ef-5dc9-a33a-a80290358911",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 4,
+  "updatedAt": "2026-11-30T14:34:33.748Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2018-10-12 / 北京 / 二专巡演",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B000A8WV32；POI 名称：蜗牛小酒馆(交道口店)",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "二专巡演",
+    "title": "房东的猫“由于时间与地域的关系”年度巡演（北京站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "北京",
       "city": "北京",
-      "venue": null,
-      "address": "北京",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "蜗牛的家咖啡馆",
+      "address": "交道口南大兴胡同73号(近北新桥)",
+      "coordinates": {
+        "latitude": 39.93787,
+        "longitude": 116.409965,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fvCwvGqt9jm"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -249,8 +271,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV15b411F7Qe/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "现场视频链接",
+        "url": "https://www.bilibili.com/video/BV15b411F7Qe/",
         "kind": "other"
       }
     ]

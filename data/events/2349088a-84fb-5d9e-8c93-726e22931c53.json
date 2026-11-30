@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "2349088a-84fb-5d9e-8c93-726e22931c53",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2025-12-12 / 福州 / 夏企演出嘉宾",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFHOGMMA；POI 名称：海峡文化艺术中心歌剧院",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "夏企演出嘉宾",
+    "title": "夏日入侵企画「日夏二中小剧场」（福州站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "福建",
       "city": "福州",
-      "venue": null,
-      "address": "福州",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "福州海峡文化艺术中心歌剧院",
+      "address": "南江滨东大道与燕山一路交叉口东北180米",
+      "coordinates": {
+        "latitude": 25.997073,
+        "longitude": 119.417249,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2gityw6e1jgNz"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -89,8 +111,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1jnm2BGEuw/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】夏日入侵企画「日夏二中小剧场」福州站特别嘉宾全程收录20251212",
+        "url": "https://www.bilibili.com/video/BV1jnm2BGEuw/",
         "kind": "other"
       }
     ]

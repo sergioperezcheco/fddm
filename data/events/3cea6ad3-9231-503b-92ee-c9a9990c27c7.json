@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "3cea6ad3-9231-503b-92ee-c9a9990c27c7",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 2,
+  "updatedAt": "2026-11-30T14:18:01.022Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2023-07-07 / 嘉兴 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0G0TYE8IZ；POI 名称：喜力酿酒(浙江)有限公司",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "「手握梦想 乐动国开」2023年喜力啤酒音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "浙江",
       "city": "嘉兴",
-      "venue": null,
-      "address": "嘉兴",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "嘉善中荷产业园喜力啤酒工厂",
+      "address": "惠民街道新华路100号",
+      "coordinates": {
+        "latitude": 30.882809,
+        "longitude": 120.986631,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2gipD9EmMbm6"
     },
     "setlistStatus": "partial",
     "setlist": [

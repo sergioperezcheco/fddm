@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "6749b49a-ecfc-5b41-ac46-d2d91751fadf",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2024-02-14 / 太原 / 星空告白夜",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0HGACZR0M；POI 名称：太原方特东方神画(暂停开放)",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "星空告白夜",
+    "title": "太原方特东方神画情人节星空告白夜",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "山西",
       "city": "太原",
-      "venue": null,
-      "address": "太原",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "太原方特东方神画",
+      "address": "华强中路1号",
+      "coordinates": {
+        "latitude": 38.04557,
+        "longitude": 112.651439,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fw59nj4165EB"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -185,8 +207,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1Mp421d7Fy/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "20240214 大年初五——房东的猫 新年首演——太原方特东方神画 情人节星空告白夜压轴全程～九首连唱➕talking➕烟花秀➕下班挥手拜拜～",
+        "url": "https://www.bilibili.com/video/BV1Mp421d7Fy/",
         "kind": "other"
       }
     ]

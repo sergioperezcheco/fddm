@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+  "kind": "source",
+  "revision": 1,
+  "updatedAt": "2026-11-30T14:18:01.022Z",
+  "sources": [],
+  "data": {
+    "title": "高德地图地点分享",
+    "sourceType": "platform",
+    "url": "https://www.amap.com/",
+    "retrievedAt": "2026-11-30T13:09:54.274Z",
+    "contentAsOf": null,
+    "licenseNotice": "第三方地图服务；仅引用公开地点分享链接和地点事实，不附地图图像或原始响应。",
+    "artifactSha256": null
+  }
+}

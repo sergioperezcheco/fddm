@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "c9a2cc23-1896-577b-a139-c6dea824f788",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2023-05-27 / 河源 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B02FA01VHK；POI 名称：万绿湖风景区",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "万绿湖·星稻田音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "广东",
       "city": "河源",
-      "venue": null,
-      "address": "河源",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "河源万绿湖风景区",
+      "address": "新港镇港中路17号",
+      "coordinates": {
+        "latitude": 23.774255,
+        "longitude": 114.631793,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fur1Ltoi71t"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -169,8 +191,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1LL411q7Cb/?spm_id_from=333.788.recommend_more_video.1&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "终于见到房东的猫啦～",
+        "url": "https://www.bilibili.com/video/BV1LL411q7Cb/",
         "kind": "other"
       }
     ]

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "9f4452c9-b695-5d0f-87fb-9772b974e72b",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,18 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2025-03-22 / 鄂州 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2025鄂州临空·嗨春音乐嘉年华",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,7 +39,7 @@
       "countryCode": null,
       "region": "湖北",
       "city": "鄂州",
-      "venue": null,
+      "venue": "鄂州临空经济区燕矶镇马山村军田咀",
       "address": "鄂州",
       "coordinates": null,
       "mapUrl": null
@@ -185,8 +193,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV13HoWYKEZo/?spm_id_from=333.1387.homepage.video_card.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "房东的猫 所念皆星河 小黑神颜  鄂州 嗨春音乐节 20250322",
+        "url": "https://www.bilibili.com/video/BV13HoWYKEZo/",
         "kind": "other"
       }
     ]

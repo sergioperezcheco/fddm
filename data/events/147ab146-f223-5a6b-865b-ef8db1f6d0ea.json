@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "147ab146-f223-5a6b-865b-ef8db1f6d0ea",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,18 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2026-06-19 / 枣庄 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "台儿庄永恒之城音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,7 +39,7 @@
       "countryCode": null,
       "region": "山东",
       "city": "枣庄",
-      "venue": null,
+      "venue": "台儿庄古城南门",
       "address": "枣庄",
       "coordinates": null,
       "mapUrl": null
@@ -185,8 +193,13 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1Js7B6HEqq/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】2026.6.19台儿庄永恒之城音乐节全程",
+        "url": "https://www.bilibili.com/video/BV1Js7B6HEqq/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】下一次-2026台儿庄永恒之城音乐节",
+        "url": "https://www.bilibili.com/video/BV1Y9j66jEne",
         "kind": "other"
       }
     ]

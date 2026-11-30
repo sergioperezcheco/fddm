@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "f5b86da9-a27b-53b0-83e7-1f8cdc2fa293",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2026-11-19 / 北京 / 十三周年生日会",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0L3VRIZC3；POI 名称：北京LIVERSE音宇宙艺术中心",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "十三周年生日会",
+    "title": "房东的猫「十三」周年生日会",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "北京",
       "city": "北京",
-      "venue": null,
-      "address": "北京",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "北京LIVERSE音宇宙艺术中心",
+      "address": "台湖镇胡家垡村甲9号院3号楼",
+      "coordinates": {
+        "latitude": 39.830098,
+        "longitude": 116.617754,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2eR78VAm1sgH8"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -201,13 +223,63 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1LPsv69EDk/?spm_id_from=333.788.recommend_more_video.-1&trackid=web_related_0.router-related-2479604-5lvcw.1795143715736.913&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】「十三」周年生日会全程录像20261119",
+        "url": "https://www.bilibili.com/video/BV1LPsv69EDk/",
         "kind": "other"
       },
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV11Ase6vEkm/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】4K全程｜北京十三周年生日会全程 ｜20261119",
+        "url": "https://www.bilibili.com/video/BV11Ase6vEkm/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】至此-（4K HDR真彩）-2026北京「十三」周年生日会",
+        "url": "https://www.bilibili.com/video/BV1i91jzgEwJ",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】下一站茶山刘+南方姑娘+米店-（4K HDR真彩）-2026北京「十三」周年生日会",
+        "url": "https://www.bilibili.com/video/BV1L91jzgEib",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】Emily，生命是件神奇的事-（4K HDR真彩）-2026北京「十三」周年生日会",
+        "url": "https://www.bilibili.com/video/BV1CpyfzqEZp",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】房东的猫 同名儿歌-（4K HDR真彩）-2026北京「十三」周年生日会",
+        "url": "https://www.bilibili.com/video/BV1NpyfzBEJX",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】我们拥有一扇门吗-（4K HDR真彩）-2026北京「十三」周年生日会",
+        "url": "https://www.bilibili.com/video/BV1WsyfzTEyU",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】给遥远的你-（4K HDR真彩）-2026北京「十三」周年生日会",
+        "url": "https://www.bilibili.com/video/BV1y3yXzDEYG",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】请对我讲-（4K HDR真彩）-2026北京「十三」周年生日会",
+        "url": "https://www.bilibili.com/video/BV1vny5zcEDN",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】独一-（4K HDR真彩）-2026北京「十三」周年生日会",
+        "url": "https://www.bilibili.com/video/BV1dny5zcEEr",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】不擅生长的树-（4K HDR真彩）-2026北京「十三」周年生日会",
+        "url": "https://www.bilibili.com/video/BV1diy3zpEKJ",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】New Boy-（4K HDR真彩）-2026北京「十三」周年生日会",
+        "url": "https://www.bilibili.com/video/BV1Liy3zWE58",
         "kind": "other"
       }
     ]

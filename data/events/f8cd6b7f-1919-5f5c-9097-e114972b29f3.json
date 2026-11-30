@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "f8cd6b7f-1919-5f5c-9097-e114972b29f3",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2025-08-24 / 长沙 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFHH2XRZ；POI 名称：长沙国际会展中心",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2025汽水音乐露营派对（长沙站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "湖南",
       "city": "长沙",
-      "venue": null,
-      "address": "长沙",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "长沙国际会展中心",
+      "address": "国展路118号",
+      "coordinates": {
+        "latitude": 28.143239,
+        "longitude": 113.080547,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2ff1ji9QLgLT"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -185,8 +207,13 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1yQeEzFE6k/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】长沙汽水音乐节直播录像 | 20250824",
+        "url": "https://www.bilibili.com/video/BV1yQeEzFE6k/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】愿你有故乡-2025长沙汽水音乐露营派对",
+        "url": "https://www.bilibili.com/video/BV17AeJzQEAp",
         "kind": "other"
       }
     ]

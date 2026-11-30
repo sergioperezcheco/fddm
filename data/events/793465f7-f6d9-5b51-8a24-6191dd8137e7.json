@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "793465f7-f6d9-5b51-8a24-6191dd8137e7",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,18 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2023-11-25 / 华盛顿 / 北美巡演",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
     }
   ],
   "data": {
-    "title": "北美巡演",
+    "title": "房东的猫「世界/青年」北美巡演（华盛顿站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,7 +39,7 @@
       "countryCode": null,
       "region": "美国",
       "city": "华盛顿",
-      "venue": null,
+      "venue": "Union Stage",
       "address": "华盛顿",
       "coordinates": null,
       "mapUrl": null
@@ -366,8 +374,18 @@
         "kind": "other"
       },
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1jN41177wm/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "房东的猫 世界/青年 北美巡演 华盛顿DC站 11/25/2023",
+        "url": "https://www.bilibili.com/video/BV1jN41177wm/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】今夜的江滩公园没有烟花跨年-2023华盛顿",
+        "url": "https://www.bilibili.com/video/BV1WN4y127ht",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】八月十五-往往-100days-2023华盛顿专场",
+        "url": "https://www.bilibili.com/video/BV1Lc411Q7Ty",
         "kind": "other"
       }
     ]

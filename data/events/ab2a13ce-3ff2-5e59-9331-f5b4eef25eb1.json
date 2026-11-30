@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "ab2a13ce-3ff2-5e59-9331-f5b4eef25eb1",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2025-09-20 / 唐山 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0MG2KZIRI；POI 名称：唐山凤凰音乐节(暂停营业)",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2025唐山首届凤凰音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "河北",
       "city": "唐山",
-      "venue": null,
-      "address": "唐山",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "米粒王国西侧",
+      "address": "董稻路与唐海线交叉口西320米",
+      "coordinates": {
+        "latitude": 39.528825,
+        "longitude": 118.199675,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2gipyXvkPcMV"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -185,8 +207,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1N6p9zNEqS/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "是提词！【房东的猫2025.9.20唐山音乐节-《提词》】",
+        "url": "https://www.bilibili.com/video/BV1N6p9zNEqS/",
         "kind": "other"
       }
     ]

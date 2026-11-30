@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "771ba295-e3ab-570a-bf1d-c2762660d095",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 4,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -121,8 +121,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1nX4qzdEPP/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "泰科音乐节嘉宾——房东的猫",
+        "url": "https://www.bilibili.com/video/BV1nX4qzdEPP/",
         "kind": "other"
       }
     ]

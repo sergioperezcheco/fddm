@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "f608d504-2f91-503a-ab7f-926429e25e75",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2025-05-17 / 长沙 / 世界/青年巡演",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B02DB04BG9；POI 名称：湖南国际会展中心",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "世界/青年巡演",
+    "title": "房东的猫“世界/青年”巡回演唱会（长沙站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "湖南",
       "city": "长沙",
-      "venue": null,
-      "address": "长沙",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "湖南国际会展中心·芒果馆",
+      "address": "三一大道471号",
+      "coordinates": {
+        "latitude": 28.234352,
+        "longitude": 113.049571,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fSF9V1o3e0W"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -457,13 +479,18 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1TSJuzzEB5/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】「世界/青年」演唱会长沙站全程 | 20250517",
+        "url": "https://www.bilibili.com/video/BV1TSJuzzEB5/",
         "kind": "other"
       },
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV11bJKzxEEH/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】「世界/青年」巡演长沙站全程录像20250517",
+        "url": "https://www.bilibili.com/video/BV11bJKzxEEH/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】日暮里-（4K HDR真彩）-2025世界青年长沙站",
+        "url": "https://www.bilibili.com/video/BV1vjT1z9EAi",
         "kind": "other"
       }
     ]

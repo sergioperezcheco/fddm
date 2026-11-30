@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "7abd934c-58c4-5df2-ab85-b6d04c54c38c",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2019-11-02 / 郑州 / “生活”巡演",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B01730IRU8；POI 名称：河南省人民会堂",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "“生活”巡演",
+    "title": "房东的猫2019“生活”巡演（郑州站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "河南",
       "city": "郑州",
-      "venue": null,
-      "address": "郑州",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "河南省人民会堂",
+      "address": "花园路1号花园路与金水路交叉口",
+      "coordinates": {
+        "latitude": 34.764433,
+        "longitude": 113.683593,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fkm6Qfwc1DJ"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -441,8 +463,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1BE411q7hp/?spm_id_from=333.788.recommend_more_video.13&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "房东的猫 “生活” 郑州站 2019/11/02",
+        "url": "https://www.bilibili.com/video/BV1BE411q7hp/",
         "kind": "other"
       }
     ]

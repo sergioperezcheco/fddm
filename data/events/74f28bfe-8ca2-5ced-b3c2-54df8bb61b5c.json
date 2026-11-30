@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "74f28bfe-8ca2-5ced-b3c2-54df8bb61b5c",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2019-05-05 / 天津 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0IU5SWNOU；POI 名称：大麦66Live House(棉三创意街区店)",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "星巢Liveground：房东的猫、殷敏朱丞、铅笔、灵魂木偶",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "天津",
       "city": "天津",
-      "venue": null,
-      "address": "天津",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "66Livehouse（天津）",
+      "address": "海河东路棉3创意街区1921艺术中心",
+      "coordinates": {
+        "latitude": 39.091028,
+        "longitude": 117.245978,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fAXVP5oZe1v"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -185,8 +207,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1Sm4y1n7iD/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "房东的猫  天津星巢 2019.05.05",
+        "url": "https://www.bilibili.com/video/BV1Sm4y1n7iD/",
         "kind": "other"
       }
     ]

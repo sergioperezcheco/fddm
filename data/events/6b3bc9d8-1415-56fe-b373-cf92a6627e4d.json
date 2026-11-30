@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "6b3bc9d8-1415-56fe-b373-cf92a6627e4d",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 4,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -57,8 +57,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV11t41137o1/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "房东的猫翻唱李健老师的《向往》超好听",
+        "url": "https://www.bilibili.com/video/BV11t41137o1/",
         "kind": "other"
       }
     ]

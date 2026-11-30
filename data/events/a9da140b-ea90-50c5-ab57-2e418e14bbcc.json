@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "a9da140b-ea90-50c5-ab57-2e418e14bbcc",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2023-11-19 / 武汉 / 十周年特别场",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B001B0ABWZ；POI 名称：武汉体育中心体育馆",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "十周年特别场",
+    "title": "房东的猫「世界/青年」巡回演唱会·十周年特别场（武汉站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "湖北",
       "city": "武汉",
-      "venue": null,
-      "address": "武汉",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "武汉体育中心体育馆",
+      "address": "武汉经济技术开发区车城北路58号",
+      "coordinates": {
+        "latitude": 30.501688,
+        "longitude": 114.174438,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2eBdZeTM9cZq"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -473,18 +495,218 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1mC4y117mx/?spm_id_from=333.788.recommend_more_video.-1&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】11.19武汉十周年演唱会第一排视角 4K HDR全程",
+        "url": "https://www.bilibili.com/video/BV1mC4y117mx/",
         "kind": "other"
       },
       {
-        "label": "来源链接",
+        "label": "【房东的猫十周年生日场】相机全程录影 武汉 2023.11.19",
         "url": "https://www.bilibili.com/video/BV1rQ4y1b7mx?p=1",
         "kind": "other"
       },
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1Gb4y1u75z/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "2023.11.19房东的猫「世界/青年」巡回演唱会【十周年特别场】 武汉站",
+        "url": "https://www.bilibili.com/video/BV1Gb4y1u75z/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫｜十周年礼盒】生日快乐-HDR真彩-超清重制",
+        "url": "https://www.bilibili.com/video/BV19HRsYTEFg",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫｜十周年礼盒】由于时间与地域的关系-HDR真彩-超清重制",
+        "url": "https://www.bilibili.com/video/BV1RERsYuEtQ",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫｜十周年礼盒】短叹-HDR真彩-超清重制",
+        "url": "https://www.bilibili.com/video/BV1bu96YqEy5",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫｜十周年礼盒】慢游-HDR真彩-超清重制",
+        "url": "https://www.bilibili.com/video/BV1t396YKEKy",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫｜十周年礼盒】rainy night-独一-柔软-海-房东的猫-今天是星期几-HDR真彩-超清重制",
+        "url": "https://www.bilibili.com/video/BV1hwXRY1EQ8",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫｜十周年礼盒】纵情年代-HDR真彩-超清重制",
+        "url": "https://www.bilibili.com/video/BV1B8XRYxE4E",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫｜十周年礼盒】潮-HDR真彩-超清重制",
+        "url": "https://www.bilibili.com/video/BV1B5NfeKEf7",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫｜十周年礼盒】这是你想要的生活吗-HDR真彩-超清重制",
+        "url": "https://www.bilibili.com/video/BV1ruNfezEB5",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫｜十周年礼盒】边界-HDR真彩-超清重制",
+        "url": "https://www.bilibili.com/video/BV13nNae7EtT",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫｜十周年礼盒】所念皆星河-HDR真彩-超清重制",
+        "url": "https://www.bilibili.com/video/BV1k9NSemEFB",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫｜十周年礼盒】云烟成雨-HDR真彩-超清重制",
+        "url": "https://www.bilibili.com/video/BV1sbNDe9ENV",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫｜十周年礼盒】秋酿-HDR真彩-超清重制",
+        "url": "https://www.bilibili.com/video/BV1wuNLeDEo2",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫｜十周年礼盒】时间简史-HDR真彩-超清重制",
+        "url": "https://www.bilibili.com/video/BV13sFce1EV6",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫｜十周年礼盒】至此-HDR真彩-超清重制",
+        "url": "https://www.bilibili.com/video/BV1nNFcebEzQ",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫｜十周年礼盒】你是我为数不多的骄傲-HDR真彩-超清重制",
+        "url": "https://www.bilibili.com/video/BV1BuFcedEoe",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫｜十周年礼盒】美好事物-时光一如既往-100days-HDR真彩-超清重制",
+        "url": "https://www.bilibili.com/video/BV1dvfjYFEcy",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫｜十周年礼盒】和宇宙的温柔关联-HDR真彩-超清重制",
+        "url": "https://www.bilibili.com/video/BV1WSfYYREjp",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫｜十周年礼盒】下一站茶山刘-HDR真彩-超清重制",
+        "url": "https://www.bilibili.com/video/BV1zVfhYrESv",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】云烟成雨-Talking-（4K HDR真彩）2023世界青年武汉站十周年专场",
+        "url": "https://www.bilibili.com/video/BV1re411i7UL",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】逝去的歌-嘉宾 旅行团乐队-（4K HDR10）2023世界青年武汉站十周年专场",
+        "url": "https://www.bilibili.com/video/BV1HC4y1v7b3",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】潮-我看着湖底 仿佛看着谜底-（4K HDR10）2023世界青年武汉站十周年专场",
+        "url": "https://www.bilibili.com/video/BV1R94y1g7CP",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】Talking-笑忘歌-小黑快要哭了-（4K HDR10）2023世界青年武汉站十周年专场",
+        "url": "https://www.bilibili.com/video/BV1ue411U7zY",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】SOLO-王心怡-吴佩岭-（4K HDR10）2023世界青年武汉站十周年专场",
+        "url": "https://www.bilibili.com/video/BV1Si4y1z7cS",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】浅的堆叠-我是你 你是我的一面-（4K HDR真彩）2023世界青年武汉站十周年专场",
+        "url": "https://www.bilibili.com/video/BV11K411s71a",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】城市动物园-谁来打碎这扇窗户-（4K HDR真彩）2023世界青年武汉站十周年专场",
+        "url": "https://www.bilibili.com/video/BV1pi4y1z7Jd",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】所念皆星河-你是最亮那颗-（4K HDR真彩）2023世界青年武汉站十周年专场",
+        "url": "https://www.bilibili.com/video/BV1Ra4y1q73S",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】时间简史-你将星球亮起 引来生命潮汐-（4K HDR10）2023世界青年武汉站十周年专场",
+        "url": "https://www.bilibili.com/video/BV1t5411q7Jr",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】短叹-爱人不是喜欢 也不是寻欢作乐的伴-（4K HDR10）2023世界青年武汉站十周年专场",
+        "url": "https://www.bilibili.com/video/BV1Ze411f7FD",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】慢游-亲爱的一起走吧-（4K HDR10）2023世界青年武汉站十周年专场",
+        "url": "https://www.bilibili.com/video/BV1e34y1w7Sg",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】下一站茶山刘-如果世界真那么大 我就从这里出发-（4K HDR10）2023世界青年武汉站十周年专场",
+        "url": "https://www.bilibili.com/video/BV1i94y1J7Vp",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】这是你想要的生活吗-而我们或早或晚都输给时间-（4K HDR10）2023世界青年武汉站十周年专场",
+        "url": "https://www.bilibili.com/video/BV1Mu4y157Ua",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】惊喜祝福视频环节-（4K HDR真彩）2023世界青年武汉站十周年专场",
+        "url": "https://www.bilibili.com/video/BV1uw411p7vK",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】你是我为数不多的骄傲-我想要有你 陪伴的旅行-（4K HDR10）2023世界青年武汉站十周年专场",
+        "url": "https://www.bilibili.com/video/BV1Je411f7rH",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】等我们老了就定居在重庆-（4K HDR10）2023世界青年武汉站十周年专场",
+        "url": "https://www.bilibili.com/video/BV1ee411f7Yc",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】美好事物-时光一如既往-100days-（4K HDR10）2023世界青年武汉站十周年专场",
+        "url": "https://www.bilibili.com/video/BV1nN411T7m9",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】由于时间与地域的关系-怎样相见 才能更有意思-（4K HDR10）2023世界青年武汉站十周年专场",
+        "url": "https://www.bilibili.com/video/BV1kc411672P",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】秋酿-（4K HDR10）2023世界青年武汉站十周年专场",
+        "url": "https://www.bilibili.com/video/BV18j411J7cc",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】十周年生日仪式-（4K HDR10）2023世界青年武汉站十周年专场",
+        "url": "https://www.bilibili.com/video/BV1Qv411c7Pk",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】生日快乐-祝你所爱的 是值得去爱的-（4K HDR10）2023世界青年武汉站十周年专场",
+        "url": "https://www.bilibili.com/video/BV1i94y1H74q",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】至此-未来的某时某刻 我们一定会在某地相遇的-（4K HDR真彩）2023世界青年武汉站十周年专场",
+        "url": "https://www.bilibili.com/video/BV11a4y1U7SY",
         "kind": "other"
       }
     ]

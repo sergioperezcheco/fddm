@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "d0509244-2330-51eb-b8c5-eafe342e01d1",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 2,
+  "updatedAt": "2026-11-30T14:18:01.022Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2019-03-09 / 台北 / “生活”巡演特别场",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0M11M12OP；POI 名称：台大综合体育馆",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "“生活”巡演特别场",
+    "title": "房东的猫“这是你想要的生活吗”台北特别场",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "台湾",
       "city": "台北",
-      "venue": null,
-      "address": "台北",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "台大体育馆",
+      "address": "辛亥路二段与回转道交叉口南60米",
+      "coordinates": {
+        "latitude": 25.018807,
+        "longitude": 121.53891,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fSn5C7M1hg0H"
     },
     "setlistStatus": "partial",
     "setlist": [

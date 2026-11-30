@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "c29c4b2a-27cf-5bc7-8220-1845f6f11860",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2018-04-22 / 上海 / 二专巡演",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFHL47AW；POI 名称：MODERN SKY LAB(瑞虹天地月亮湾)",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "二专巡演",
+    "title": "房东的猫“由于时间与地域的关系”年度巡演（上海站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "上海",
       "city": "上海",
-      "venue": null,
-      "address": "上海",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "Modern Sky LAB",
+      "address": "嘉兴路街道瑞虹路188号瑞虹天地月亮湾3层309-310号",
+      "coordinates": {
+        "latitude": 31.265019,
+        "longitude": 121.498505,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fAWaJiy1reJs"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -297,8 +319,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1yW411575u/?spm_id_from=333.788.recommend_more_video.-1&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【饭制/LIVE】房东的猫2018巡演「由于时间与地域的关系」上海站LIVE影像纪录",
+        "url": "https://www.bilibili.com/video/BV1yW411575u/",
         "kind": "other"
       }
     ]

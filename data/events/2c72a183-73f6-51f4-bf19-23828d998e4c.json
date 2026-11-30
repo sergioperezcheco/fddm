@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "2c72a183-73f6-51f4-bf19-23828d998e4c",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 4,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -73,8 +73,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1eK4y1V7os/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "2020.12.25 南京 棱镜 房东的猫《云烟成雨》",
+        "url": "https://www.bilibili.com/video/BV1eK4y1V7os/",
         "kind": "other"
       }
     ]

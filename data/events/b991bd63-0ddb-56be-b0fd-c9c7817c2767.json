@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "b991bd63-0ddb-56be-b0fd-c9c7817c2767",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,17 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2024-04-09 / 北京 / 致美音乐会",
+      "fields": [
+        "/data/title"
+      ]
     }
   ],
   "data": {
-    "title": "致美音乐会",
+    "title": "小红花致美音乐会",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -361,8 +368,98 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1wx421S7SA/?spm_id_from=333.788.recommend_more_video.0&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】20240409北京小红花音乐会",
+        "url": "https://www.bilibili.com/video/BV1wx421S7SA/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】和宇宙的温柔关联-（4K HDR真彩）-2024北京致美演唱会",
+        "url": "https://www.bilibili.com/video/BV1ME421V7Kt",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】下一站茶山刘-总有些遗憾要学会放下-（4K HDR真彩）-2024北京致美演唱会",
+        "url": "https://www.bilibili.com/video/BV1Lw4m1y7Lx",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】边界-当你跨过边界 朝我走来那天-（4K HDR真彩）-2024北京致美演唱会",
+        "url": "https://www.bilibili.com/video/BV18b42187BN",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】是永不止息的海浪-（4K HDR真彩）-2024北京致美演唱会",
+        "url": "https://www.bilibili.com/video/BV1ri42117ah",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】城市动物园-（4K HDR真彩）-2024北京致美演唱会",
+        "url": "https://www.bilibili.com/video/BV19M4m1o74f",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】此刻是不会再拥有的此刻了-（4K HDR真彩）-2024北京致美演唱会",
+        "url": "https://www.bilibili.com/video/BV1dZ421J7qH",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】闪光-（4K HDR真彩）-2024北京致美演唱会",
+        "url": "https://www.bilibili.com/video/BV1ir421371F",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】时间简史-你将星球亮起 引来生命潮汐-（4K HDR真彩）-2024北京致美演唱会",
+        "url": "https://www.bilibili.com/video/BV1qD421H7pd",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】小彩之歌-（4K HDR真彩）-2024北京致美演唱会",
+        "url": "https://www.bilibili.com/video/BV1NF4m1P72k",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】美好事物 片段-（4K HDR真彩）-2024北京致美演唱会",
+        "url": "https://www.bilibili.com/video/BV1zp421D7zf",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】云烟成雨-（4K HDR真彩）-2024北京致美演唱会",
+        "url": "https://www.bilibili.com/video/BV1LD421p7TD",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】时光，一如既往-（4K HDR真彩）-2024北京致美演唱会",
+        "url": "https://www.bilibili.com/video/BV1gz421C7Ce",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】房东的猫 同名儿歌-（4K HDR真彩）-2024北京致美演唱会",
+        "url": "https://www.bilibili.com/video/BV1wr421V7Wh",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】不来也不去-（4K HDR真彩）-2024北京致美演唱会",
+        "url": "https://www.bilibili.com/video/BV1EJ4m1p73S",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】蜗牛的家-（4K HDR真彩）-2024北京致美演唱会",
+        "url": "https://www.bilibili.com/video/BV1zD421n7vr",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】你是我最愚蠢的一次浪漫-（4K HDR真彩）-2024北京致美演唱会",
+        "url": "https://www.bilibili.com/video/BV1nH4y1K7M6",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】所念皆星河-你是最亮那颗-（4K HDR真彩）-2024北京致美演唱会",
+        "url": "https://www.bilibili.com/video/BV17q421c7ba",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】银河迪厅-沉浸式蹦迪！-（6K VR360）-2024北京致美演唱会",
+        "url": "https://www.bilibili.com/video/BV1H1421o7Jz",
         "kind": "other"
       }
     ]

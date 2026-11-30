@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "a95d7191-8d60-51da-a6be-38f225b91189",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2023-04-16 / 东台 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0K3FOQLX7；POI 名称：黄海森林公园景区",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2023黄海森林音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "江苏",
       "city": "东台",
-      "venue": null,
-      "address": "东台",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "东台黄海国家森林公园",
+      "address": "弶港镇花林路9号黄海森林生态旅游度假区",
+      "coordinates": {
+        "latitude": 32.870281,
+        "longitude": 120.843325,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2yLYSPrYn1b4"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -169,8 +191,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1DP411S7Vg/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "[房东的猫]是谁还没看过好漂亮好可爱的现场！黄海音乐节 秋酿 下一站茶山刘 今天是星期几 银河迪厅 躺在凌晨五点半的海岸 美好事物 云烟成雨",
+        "url": "https://www.bilibili.com/video/BV1DP411S7Vg/",
         "kind": "other"
       }
     ]

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "1a624407-169c-5683-94ea-d98a14eb5f30",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 3,
+  "updatedAt": "2026-11-30T14:34:33.748Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -153,8 +153,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1pt411b7YQ/?spm_id_from=333.788.recommend_more_video.0&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "现场视频链接",
+        "url": "https://www.bilibili.com/video/BV1pt411b7YQ/",
         "kind": "other"
       }
     ]

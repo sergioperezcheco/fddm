@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "34aa3c78-8dcc-5d0c-8301-0743a21debf7",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2026-06-07 / 北京 / 音乐分享会",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B000A82UY9；POI 名称：Apple 三里屯",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐分享会",
+    "title": "Apple 三里屯音乐分享会",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "北京",
       "city": "北京",
-      "venue": null,
-      "address": "北京",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "Apple 三里屯",
+      "address": "三里屯路19号院三里屯太古里7号楼",
+      "coordinates": {
+        "latitude": 39.934774,
+        "longitude": 116.453973,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2eVVk3suCgqq"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -73,8 +95,18 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1pREh6rEQ7/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】北京三里屯Apple音乐分享会全程直拍 | 20260607",
+        "url": "https://www.bilibili.com/video/BV1pREh6rEQ7/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】下一站茶山刘-2026北京Apple三里屯音乐分享会",
+        "url": "https://www.bilibili.com/video/BV196Ex61ExC",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】如常-2026北京Apple三里屯音乐分享会",
+        "url": "https://www.bilibili.com/video/BV196Ex61EP9",
         "kind": "other"
       }
     ]

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "019ff30b-01d9-5a72-b984-5a1354778f23",
+  "kind": "source",
+  "revision": 1,
+  "updatedAt": "2026-11-30T14:18:01.022Z",
+  "sources": [],
+  "data": {
+    "title": "演出名称与场馆整理（2026-11-30）",
+    "sourceType": "spreadsheet",
+    "url": null,
+    "retrievedAt": "2026-11-30T14:01:30.262Z",
+    "contentAsOf": null,
+    "licenseNotice": "演出资料整理与比对；仅采纳事实字段。候选名称与场馆不代表主办方逐条确认。",
+    "artifactSha256": "2975d5126ae96a7e3d2f1fc717ed8e3d2f027d4c5c7cf46208041058bdaf2376"
+  }
+}

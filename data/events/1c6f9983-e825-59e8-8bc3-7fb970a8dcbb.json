@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "1c6f9983-e825-59e8-8bc3-7fb970a8dcbb",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2026-11-06 / 成都 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B001C8MVRR；POI 名称：国际非物质文化遗产博览园",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "COACH × QQ音乐「Live Your Story（你的故事，正在发生）」音乐嘉年华",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "四川",
       "city": "成都",
-      "venue": null,
-      "address": "成都",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "成都国际非物质文化遗产博览园",
+      "address": "光华大道二段601号",
+      "coordinates": {
+        "latitude": 30.666557,
+        "longitude": 103.929802,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2eVCQzGGP0by"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -89,8 +111,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1VS4B6qEXt/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【8K/Hi-res/歌词字幕】房东的猫 COACH x QQ音乐 Live Your Story音乐嘉年华 成都 2026.11.06 全程直拍",
+        "url": "https://www.bilibili.com/video/BV1VS4B6qEXt/",
         "kind": "other"
       }
     ]

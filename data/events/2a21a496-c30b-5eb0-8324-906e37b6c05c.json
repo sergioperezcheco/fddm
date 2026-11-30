@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "2a21a496-c30b-5eb0-8324-906e37b6c05c",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,26 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2025-05-02 / 滁州 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFLIQ5D2；POI 名称：明湖公园",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2025葫芦果音乐节（滁州站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +47,15 @@
       "countryCode": null,
       "region": "安徽",
       "city": "滁州",
-      "venue": null,
+      "venue": "明湖公园",
       "address": "滁州",
-      "coordinates": null,
-      "mapUrl": null
+      "coordinates": {
+        "latitude": 32.221221,
+        "longitude": 118.386649,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2f9Vt2gi1iglE"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -169,8 +190,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV13kVVzuEFy/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】滁州葫芦果音乐节全程录像2025.5.2",
+        "url": "https://www.bilibili.com/video/BV13kVVzuEFy/",
         "kind": "other"
       }
     ]

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "dbace29b-e791-5883-96e4-efb91adff380",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,18 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2023-10-22 / 淮安 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "第三届淮安龙宫音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,7 +39,7 @@
       "countryCode": null,
       "region": "江苏",
       "city": "淮安",
-      "venue": null,
+      "venue": "淮安龙宫大白鲸嬉水世界",
       "address": "淮安",
       "coordinates": null,
       "mapUrl": null
@@ -185,8 +193,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1L94y1L7Yv/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "房东的猫 《秋酿》《所念皆星河》《和宇宙的温柔关联》《城市动物园》《云烟成雨》 淮安龙宫音乐节",
+        "url": "https://www.bilibili.com/video/BV1L94y1L7Yv/",
         "kind": "other"
       }
     ]

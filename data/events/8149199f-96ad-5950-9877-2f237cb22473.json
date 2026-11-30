@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "8149199f-96ad-5950-9877-2f237cb22473",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,18 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2023-04-09 / 杭州 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2023湘湖诗歌音雄音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,7 +39,7 @@
       "countryCode": null,
       "region": "浙江",
       "city": "杭州",
-      "venue": null,
+      "venue": "萧山湘湖风景区",
       "address": "杭州",
       "coordinates": null,
       "mapUrl": null
@@ -169,8 +177,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1Ug4y1u7aM/?spm_id_from=333.337.search-card.all.click",
+        "label": "4.9杭州湘湖诗歌音雄音乐节 · 房东的猫合集",
+        "url": "https://www.bilibili.com/video/BV1Ug4y1u7aM/",
         "kind": "other"
       }
     ]

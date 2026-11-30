@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "bf70f820-70e8-58cc-a87f-8069ea8c59a8",
+  "kind": "source",
+  "revision": 1,
+  "updatedAt": "2026-11-30T14:18:01.022Z",
+  "sources": [],
+  "data": {
+    "title": "南宁本地宝：2023南宁陌里音乐节",
+    "sourceType": "web",
+    "url": "https://m.nn.bendibao.com/mip/68503.shtm",
+    "retrievedAt": "2026-11-30T09:08:47.728Z",
+    "contentAsOf": null,
+    "licenseNotice": "仅引用公开来源链接及演出事实，不转载页面内容。",
+    "artifactSha256": null
+  }
+}

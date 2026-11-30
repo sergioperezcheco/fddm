@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "5371ae86-b994-5864-8ee4-ba7259596f7e",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2024-04-21 / 武汉 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0J2S7UNN8；POI 名称：INTIME音乐公园",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2024国潮音乐嘉年华（武汉站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "湖北",
       "city": "武汉",
-      "venue": null,
-      "address": "武汉",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "武汉In Time音乐公园",
+      "address": "龟山北路",
+      "coordinates": {
+        "latitude": 30.558001,
+        "longitude": 114.27727,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2f9U2VcC1o2ww"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -169,8 +191,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1Am421x7x7/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "〔房东的猫〕2024年武汉国潮音乐节全程",
+        "url": "https://www.bilibili.com/video/BV1Am421x7x7/",
         "kind": "other"
       }
     ]
