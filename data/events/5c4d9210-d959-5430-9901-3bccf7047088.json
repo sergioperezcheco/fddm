@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "5c4d9210-d959-5430-9901-3bccf7047088",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2026-03-21 / 昆明 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0K3N7O9IC；POI 名称：滇池音乐广场",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2026五百里音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "云南",
       "city": "昆明",
-      "venue": null,
-      "address": "昆明",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "滇池音乐广场",
+      "address": "七彩云南·古滇度假区",
+      "coordinates": {
+        "latitude": 24.769538,
+        "longitude": 102.747219,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fzClTay1s1Dt"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -185,8 +207,18 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1wiAAzTEis/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281https://www.bilibili.com/video/BV1wiAAzTEis/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】五百里音乐节全程录像20260321",
+        "url": "https://www.bilibili.com/video/BV1wiAAzTEis/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】帆船-2026昆明五百里音乐节",
+        "url": "https://www.bilibili.com/video/BV1e1AczHE6J",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】你得先是你自己-新歌首唱-2026昆明五百里音乐节",
+        "url": "https://www.bilibili.com/video/BV18XAcz2EBL",
         "kind": "other"
       }
     ]

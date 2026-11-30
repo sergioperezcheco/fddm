@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "10b9450c-4e35-5ca3-ad05-91ac2e3f5928",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2024-06-16 / 长沙 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0JAXZ0784；POI 名称：长沙国际会展中心-西广场",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2024长沙草莓音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "湖南",
       "city": "长沙",
-      "venue": null,
-      "address": "长沙",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "长沙国际会展中心·西广场",
+      "address": "国展路118号长沙国际会展中心",
+      "coordinates": {
+        "latitude": 28.143124,
+        "longitude": 113.077629,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fusfi5Y165mo"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -185,8 +207,23 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV14S421d7tU/?spm_id_from=333.999.0.0&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "240616房东的猫 长沙草莓 城市动物园 边界 纵情年代 真空 你是我最愚蠢的一次浪漫",
+        "url": "https://www.bilibili.com/video/BV14S421d7tU/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】边界-2024长沙草莓音乐节",
+        "url": "https://www.bilibili.com/video/BV1fi421e7go",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】纵情年代-2024长沙草莓音乐节",
+        "url": "https://www.bilibili.com/video/BV1Ps421M7UG",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】真空（新歌浅唱）-2024长沙草莓音乐节",
+        "url": "https://www.bilibili.com/video/BV1QJ4m1u7qt",
         "kind": "other"
       }
     ]

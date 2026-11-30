@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "f9f9c3c2-4a68-5373-ba1e-0bd0dab7832d",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2023-07-22 / 上海 / 世界/青年巡演",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFGBC02P；POI 名称：浦发银行东方体育中心体育馆",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "世界/青年巡演",
+    "title": "房东的猫“世界/青年”巡回演唱会（上海站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "上海",
       "city": "上海",
-      "venue": null,
-      "address": "上海",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "上海浦发银行东方体育中心",
+      "address": "泳耀路300号",
+      "coordinates": {
+        "latitude": 31.15743,
+        "longitude": 121.47926,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fB4z1myaDJ"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -457,8 +479,113 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1gk4y1V7rG/?spm_id_from=333.999.0.0&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "‖全程记录‖【房东的猫】「世界/青年」巡演上海站（所有环节全部上传）",
+        "url": "https://www.bilibili.com/video/BV1gk4y1V7rG/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】云烟成雨-难忘今宵-（4K HDR）2023世界青年上海站",
+        "url": "https://www.bilibili.com/video/BV1ju411p7Ws",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】纵情年代-时光请送我回家吧-（4K HDR）2023世界青年上海站",
+        "url": "https://www.bilibili.com/video/BV1Xu411J7WE",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】银河迪厅-破碎的心 全都给你-（4K HDR）2023世界青年上海站",
+        "url": "https://www.bilibili.com/video/BV1hz4y1p7mJ",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】房东的猫 今天是星期几-（4K HDR）2023世界青年上海站",
+        "url": "https://www.bilibili.com/video/BV18V4y1e7Dx",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】此刻是不会再拥有的此刻了-至少我拥有这最美的一天-（4K HDR）2023世界青年上海站",
+        "url": "https://www.bilibili.com/video/BV1jc411c7uP",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】雨夜 爱你就像爱生命 海-（4K HDR）2023世界青年上海站",
+        "url": "https://www.bilibili.com/video/BV1ck4y1G7Hs",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】城市动物园-谁来打碎这扇窗户 驱散看不清的雾-（4K HDR）2023世界青年上海站",
+        "url": "https://www.bilibili.com/video/BV1yu411H7oL",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】躺在凌晨五点半的海岸-明天是全新的吗-（4K HDR）2023世界青年上海站",
+        "url": "https://www.bilibili.com/video/BV1iN411Y77Q",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】边界-当你跨过边界朝我走来那天-（4K HDR）2023世界青年上海站",
+        "url": "https://www.bilibili.com/video/BV1ej411979S",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】西部故事-背弃或善良 明日或远方-（4K HDR）2023世界青年上海站",
+        "url": "https://www.bilibili.com/video/BV12841127ua",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】潮-当我问出没有答案的问题-（4K HDR）2023世界青年上海站",
+        "url": "https://www.bilibili.com/video/BV1gV4y1i7qV",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】光的房子-愿你我能抵挡生活所有更迭-（4K HDR）2023世界青年上海站",
+        "url": "https://www.bilibili.com/video/BV1bM4y1W7zE",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】下一站茶山刘-前路不需要太重的行囊-（4K HDR）2023世界青年上海站",
+        "url": "https://www.bilibili.com/video/BV1ac411F7fa",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】短叹-珍重 来去 人海 我只与你风声笑谈-（4K HDR）2023世界青年上海站",
+        "url": "https://www.bilibili.com/video/BV1nk4y1376a",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】一则废话-他自有他的主张 附赠自我的画像-（4K HDR）2023世界青年上海站",
+        "url": "https://www.bilibili.com/video/BV1dV4y1q7UZ",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】秋酿-送你一枝含苞的花-（4K HDR）2023世界青年上海站",
+        "url": "https://www.bilibili.com/video/BV1gN411Y7cy",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】简情歌-让我们 让这一次 不一样-（4K HDR）2023世界青年上海站",
+        "url": "https://www.bilibili.com/video/BV1Fm4y1x7ad",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】浪漫日记-和你懒洋洋 躺在未来里-（4K HDR）2023世界青年上海站",
+        "url": "https://www.bilibili.com/video/BV1h14y1X754",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】八月十五/你是我最愚蠢的一次浪漫/100 days-大家好 我们是房东的猫弹唱小组合-（4K HDR）2023世界青年上海站",
+        "url": "https://www.bilibili.com/video/BV1zc411F7Tn",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】慢游-亲爱的 一起走吧-（4K HDR）2023世界青年上海站",
+        "url": "https://www.bilibili.com/video/BV15841127JY",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】浅的堆叠-等待一个永远不会消逝的夜晚-2023世界青年上海站",
+        "url": "https://www.bilibili.com/video/BV1Vc411F7SR",
         "kind": "other"
       }
     ]

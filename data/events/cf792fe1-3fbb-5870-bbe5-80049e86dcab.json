@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "cf792fe1-3fbb-5870-bbe5-80049e86dcab",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2025-06-28 / 深圳 / 世界/青年巡演",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0LRZO3713；POI 名称：华润深圳湾体育中心体育馆",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "世界/青年巡演",
+    "title": "房东的猫“世界/青年”巡回演唱会（深圳站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "广东",
       "city": "深圳",
-      "venue": null,
-      "address": "深圳",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "深圳湾体育中心体育馆",
+      "address": "滨海大道辅路与滨海大道出口交叉口西南260米",
+      "coordinates": {
+        "latitude": 22.518835,
+        "longitude": 113.948634,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fBejelcucwf"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -441,8 +463,73 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1vogXznE1T/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】「世界/青年」巡演深圳收官站全程录像20250628",
+        "url": "https://www.bilibili.com/video/BV1vogXznE1T/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】时间简史-（4K HDR真彩）-2025世界青年深圳站",
+        "url": "https://www.bilibili.com/video/BV1yVg6zwEhs",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】纵情年代-（4K HDR真彩）-2025世界青年深圳站",
+        "url": "https://www.bilibili.com/video/BV149gkzkEKk",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】你是我为数不多的骄傲-（4K HDR真彩）-2025世界青年深圳站",
+        "url": "https://www.bilibili.com/video/BV14XgkzVEtF",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】慢游-（4K HDR真彩）-2025世界青年深圳站",
+        "url": "https://www.bilibili.com/video/BV1USgkzLECn",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】100days-（4K HDR真彩）-2025世界青年深圳站",
+        "url": "https://www.bilibili.com/video/BV115gkzuEih",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】美好事物-（4K HDR真彩）-2025世界青年深圳站",
+        "url": "https://www.bilibili.com/video/BV18mgkz2E5g",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】由于时间与地域的关系-（4K HDR真彩）-2025世界青年深圳站",
+        "url": "https://www.bilibili.com/video/BV1hCgkzJEd6",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】青梅-（4K HDR真彩）-2025世界青年深圳站",
+        "url": "https://www.bilibili.com/video/BV182gkz7Eo9",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】八月十五-（4K HDR真彩）-2025世界青年深圳站",
+        "url": "https://www.bilibili.com/video/BV13ygkzSEnk",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】浅的堆叠-（4K HDR真彩）-2025世界青年深圳站",
+        "url": "https://www.bilibili.com/video/BV113g6zYEs4",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】和宇宙的温柔关联-（4K HDR真彩）-2025世界青年深圳站",
+        "url": "https://www.bilibili.com/video/BV1b1g6zgEBX",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】秋酿-（4K HDR真彩）-2025世界青年深圳站",
+        "url": "https://www.bilibili.com/video/BV1h6g6zCEtg",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】火车驶向云外，梦安魂于九霄-（4K HDR真彩）-2025世界青年深圳站",
+        "url": "https://www.bilibili.com/video/BV1PwgozyE2f",
         "kind": "other"
       }
     ]

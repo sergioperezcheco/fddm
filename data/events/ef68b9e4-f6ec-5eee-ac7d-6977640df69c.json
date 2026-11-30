@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "ef68b9e4-f6ec-5eee-ac7d-6977640df69c",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,18 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2018-12-08 / 广州 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2018广东双城超级草莓音乐节（广州站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,7 +39,7 @@
       "countryCode": null,
       "region": "广东",
       "city": "广州",
-      "venue": null,
+      "venue": "广州长隆度假区音乐广场（欢乐世界8号停车场）",
       "address": "广州",
       "coordinates": null,
       "mapUrl": null
@@ -169,8 +177,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1ht411k7Hv/?spm_id_from=333.337.search-card.all.click",
+        "label": "2018.12.8草莓音乐节广州站房东的猫现场",
+        "url": "https://www.bilibili.com/video/BV1ht411k7Hv/",
         "kind": "other"
       }
     ]

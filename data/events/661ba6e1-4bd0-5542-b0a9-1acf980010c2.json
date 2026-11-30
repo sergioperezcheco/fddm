@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "661ba6e1-4bd0-5542-b0a9-1acf980010c2",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2023-03-30 / 石家庄 / EP巡演",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0JBNKYBBS；POI 名称：红糖LIVEHOUSE",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "EP巡演",
+    "title": "房东的猫“关于彻夜不眠的事情”年度巡演（石家庄站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "河北",
       "city": "石家庄",
-      "venue": null,
-      "address": "石家庄",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "红糖LIVEHOUSE",
+      "address": "湾里庙步行街水幕广场M08星光艺术空间",
+      "coordinates": {
+        "latitude": 38.044995,
+        "longitude": 114.487464,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fkn3AhY6b1R"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -377,8 +399,93 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1cv4y1p7is/?spm_id_from=333.788.recommend_more_video.2&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫-全场合集】关于彻夜不眠的事情-石家庄站收官巡演",
+        "url": "https://www.bilibili.com/video/BV1cv4y1p7is/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】你是我为数不多的骄傲-我想要有你陪伴的旅行（4K HDR）2023石家庄巡演收官",
+        "url": "https://www.bilibili.com/video/BV1Xm4y127AP",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】同名儿歌-蹦蹦跳跳的猫猫 Q弹Q弹的猫粉（4K HDR）2023石家庄巡演收官",
+        "url": "https://www.bilibili.com/video/BV17a4y1K7NZ",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】美好事物-你看 秋月温柔撕破了花瓣（4K HDR）2023石家庄巡演收官",
+        "url": "https://www.bilibili.com/video/BV1E54y1F7Ui",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】纵情年代-让我变成锋利的细刃 也使一次坏（4K HDR）2023石家庄巡演收官",
+        "url": "https://www.bilibili.com/video/BV1Zj411F7Hs",
+        "kind": "other"
+      },
+      {
+        "label": "【Jam阿敬】差三岁（4K HDR）2023石家庄",
+        "url": "https://www.bilibili.com/video/BV14T411x7fn",
+        "kind": "other"
+      },
+      {
+        "label": "【Jam阿敬】七月上（4K HDR）2023石家庄",
+        "url": "https://www.bilibili.com/video/BV1FT411W77P",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】在无常中抛下一个锚点-人们说一切的短暂 都因为隐藏着不安（4K HDR）2023石家庄巡演收官",
+        "url": "https://www.bilibili.com/video/BV1rv4y1n7Fq",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】光的房子（半首）-我们约好要走到世界边缘（4K HDR）2023石家庄巡演收官",
+        "url": "https://www.bilibili.com/video/BV1VN411P76r",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】时间简史-你将星球亮起 引来生命潮汐（4K HDR）2023石家庄巡演收官",
+        "url": "https://www.bilibili.com/video/BV1dM411K7nU",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】闪光-在迷茫中抽身的我庆幸 看见平凡的天性（4K HDR）2023石家庄巡演收官",
+        "url": "https://www.bilibili.com/video/BV1fV4y1S77R",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】所念皆星河-茫茫的星河终点是你的身侧（4K HDR）2023石家庄巡演收官",
+        "url": "https://www.bilibili.com/video/BV1Mo4y1p722",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】关于彻夜不眠的事情乐队介绍（4K HDR）2023石家庄巡演收官",
+        "url": "https://www.bilibili.com/video/BV1ia4y1M7Tz",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫-Jam阿敬】和宇宙的温柔关联-手持星星的碎片 再各自漂流（4K HDR）2023石家庄巡演收官",
+        "url": "https://www.bilibili.com/video/BV1nV4y1S7YJ",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】Talking-抱抱（4K HDR）2023石家庄巡演收官",
+        "url": "https://www.bilibili.com/video/BV1SL411S7Lo",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】云烟成雨-我多想再见你哪怕匆匆一眼就别离（4K HDR）2023石家庄巡演收官",
+        "url": "https://www.bilibili.com/video/BV1TN411N73w",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】你是我最愚蠢的一次浪漫-沿窗听风尘 痕迹都黯然（4K HDR）2023石家庄巡演收官",
+        "url": "https://www.bilibili.com/video/BV1V84y1M7bw",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】城市动物园-在黑暗来临之时将你紧紧握住（4K HDR）2023石家庄巡演收官",
+        "url": "https://www.bilibili.com/video/BV1jm4y1z7U3",
         "kind": "other"
       }
     ]

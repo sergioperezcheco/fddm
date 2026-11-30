@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "f484ec07-6b43-57e7-8362-1bd2a019bcdd",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,18 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2018-05-01 / 泰安 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2018泰山云上音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,7 +39,7 @@
       "countryCode": null,
       "region": "山东",
       "city": "泰安",
-      "venue": null,
+      "venue": "泰山天颐湖旅游度假区沙滩",
       "address": "泰安",
       "coordinates": null,
       "mapUrl": null
@@ -185,8 +193,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/av22862190/?vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】泰山云上音乐节",
+        "url": "https://www.bilibili.com/video/av22862190/",
         "kind": "other"
       }
     ]

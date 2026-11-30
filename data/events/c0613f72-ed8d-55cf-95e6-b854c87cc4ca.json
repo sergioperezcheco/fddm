@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "c0613f72-ed8d-55cf-95e6-b854c87cc4ca",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,35 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2023-06-17 / 泰州 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFH06ND9；POI 名称：溱湖湾森林动物王国",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
+    },
+    {
+      "sourceId": "1c83b794-e715-5491-a022-282950a2d528",
+      "locator": "活动名称、活动日期范围、溱湖区域；未核实具体分区",
+      "fields": [
+        "/data/title",
+        "/data/links/1/url"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2023泰州溱湖湿地芒禾音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +56,15 @@
       "countryCode": null,
       "region": "江苏",
       "city": "泰州",
-      "venue": null,
-      "address": "泰州",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "姜堰溱湖动物园",
+      "address": "溱潼镇溱湖大道9号",
+      "coordinates": {
+        "latitude": 32.599379,
+        "longitude": 120.095125,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2xGFfB7A16dPJ"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -169,8 +199,13 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1mz4y1e7m7/?spm_id_from=333.337.search-card.all.click",
+        "label": "20230617泰州芒禾音乐节房东的猫",
+        "url": "https://www.bilibili.com/video/BV1mz4y1e7m7/",
+        "kind": "other"
+      },
+      {
+        "label": "演出资料核实来源",
+        "url": "https://jsnews.jschina.com.cn/tz/a/202306/t20230619_3234609.shtml",
         "kind": "other"
       }
     ]

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "cd40a2d9-8d0b-58da-ad87-46e7b0a5449e",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2025-06-01 / 广州 / 群星演唱会",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B00141S993；POI 名称：海心沙广场",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "群星演唱会",
+    "title": "2025珠江啤酒纯生音乐派对",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "广东",
       "city": "广州",
-      "venue": null,
-      "address": "广州",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "广州珠江新城海心沙",
+      "address": "临江大道",
+      "coordinates": {
+        "latitude": 23.113595,
+        "longitude": 113.320795,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fwbjcz0n2uD"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -185,8 +207,13 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1397UzpEer/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫陪你过6.1】2025.6.1广州珠江纯生音乐派对-房东的猫Part",
+        "url": "https://www.bilibili.com/video/BV1397UzpEer/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】下一次-2025广州珠江啤酒纯生音乐派对",
+        "url": "https://www.bilibili.com/video/BV1VZ7rziEed",
         "kind": "other"
       }
     ]

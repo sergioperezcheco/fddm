@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "313d9f3f-bb08-5248-999c-9884be89e04d",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 2,
+  "updatedAt": "2026-11-30T14:18:01.022Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2018-06-30 / 台湾嘉义 / 音乐祭",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0MRTMVZPA；POI 名称：嘉义市文化创意产业园区",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐祭",
+    "title": "覺醒音樂祭 WAKE UP FEST 2018",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "台湾",
       "city": "台湾嘉义",
-      "venue": null,
-      "address": "台湾嘉义",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "嘉義文化創意產業園區",
+      "address": "嘉义市西区书院里中山路616号",
+      "coordinates": {
+        "latitude": 23.474497,
+        "longitude": 120.444113,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2xGEeEW6Z71U"
     },
     "setlistStatus": "partial",
     "setlist": [

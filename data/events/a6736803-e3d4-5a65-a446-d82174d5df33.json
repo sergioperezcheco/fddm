@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "a6736803-e3d4-5a65-a446-d82174d5df33",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 2,
+  "updatedAt": "2026-11-30T14:18:01.022Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,18 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2018-06-25 / 香港 / 二专巡演特别场",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
     }
   ],
   "data": {
-    "title": "二专巡演特别场",
+    "title": "房东的猫「有猫了」巡演香港特别场（加场）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,7 +39,7 @@
       "countryCode": null,
       "region": "香港",
       "city": "香港",
-      "venue": null,
+      "venue": "TTN This Town Needs",
       "address": "香港",
       "coordinates": null,
       "mapUrl": null

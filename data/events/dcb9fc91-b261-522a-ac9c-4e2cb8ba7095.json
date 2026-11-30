@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "dcb9fc91-b261-522a-ac9c-4e2cb8ba7095",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2016-12-30 / 北京 / 一专知寒预演",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B000A8WV32；POI 名称：蜗牛小酒馆(交道口店)",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "一专知寒预演",
+    "title": "房东的猫蜗牛的家专场",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "北京",
       "city": "北京",
-      "venue": null,
-      "address": "北京",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "蜗牛的家",
+      "address": "交道口南大兴胡同73号(近北新桥)",
+      "coordinates": {
+        "latitude": 39.93787,
+        "longitude": 116.409965,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fvCwvGqt9jm"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -281,8 +303,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1ss411h7iw/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】蜗牛的家和斑马斑马 翻唱 蜗牛的家专场",
+        "url": "https://www.bilibili.com/video/BV1ss411h7iw/",
         "kind": "other"
       }
     ]

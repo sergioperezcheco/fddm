@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "28dda205-d1df-598d-a869-59b4656970e4",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 2,
+  "updatedAt": "2026-11-30T14:18:01.022Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,18 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2018-04-20 / 宁波 / 二专巡演",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
     }
   ],
   "data": {
-    "title": "二专巡演",
+    "title": "房东的猫“由于时间与地域的关系”年度巡演（宁波站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,7 +39,7 @@
       "countryCode": null,
       "region": "浙江",
       "city": "宁波",
-      "venue": null,
+      "venue": "宁波CMKLive-House",
       "address": "宁波",
       "coordinates": null,
       "mapUrl": null

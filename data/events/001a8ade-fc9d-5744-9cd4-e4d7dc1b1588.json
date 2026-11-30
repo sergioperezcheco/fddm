@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "001a8ade-fc9d-5744-9cd4-e4d7dc1b1588",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2026-09-11 / 上海 / 超现实AI音乐会",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0M6B7I8JK；POI 名称：Hero Dome · 上海英雄外滩国际演艺中心",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "超现实AI音乐会",
+    "title": "2026外滩大会·超现实AI音乐会",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "上海",
       "city": "上海",
-      "venue": null,
-      "address": "上海",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "英雄外滩国际演艺中心（外滩大会H馆）",
+      "address": "局门路688号(世博会博物馆地铁站2号口步行380米)",
+      "coordinates": {
+        "latitude": 31.195229,
+        "longitude": 121.483941,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fweCNHAIfcK"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -89,8 +111,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1yjY269EPK/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】上海超现实AI音乐会全程 | 20260911",
+        "url": "https://www.bilibili.com/video/BV1yjY269EPK/",
         "kind": "other"
       }
     ]

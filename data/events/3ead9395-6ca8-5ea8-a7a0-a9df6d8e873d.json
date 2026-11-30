@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "3ead9395-6ca8-5ea8-a7a0-a9df6d8e873d",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 2,
+  "updatedAt": "2026-11-30T14:29:03.743Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -73,7 +73,7 @@
     ],
     "links": [
       {
-        "label": "来源链接",
+        "label": "现场视频链接",
         "url": "https://www.bilibili.com/video/BV12x411z7tu/?buvid=Y146CC1C245D63EB4A419FFA6F6872BDF851&from_spmid=main.my-history.0.0&is_story_h5=false&mid=IQgca6kP1FdpnCxLrfTxkg%3D%3D&p=1&plat_id=122&share_from=ugc&share_medium=iphone&share_plat=ios&share_session_id=8334FAF9-2A4A-4429-896E-02EE72A121FB&share_source=WEIXIN&share_tag=s_i&spmid=united.player-video-detail.0.0&timestamp=1698142153&unique_k=ItP0RfW&up_id=4268312&vd_source=1bf4ec9100ad145d8bda4444308e0281",
         "kind": "other"
       }

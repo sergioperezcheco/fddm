@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "d2ee424b-0973-506a-88ce-55900937d0b2",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 2,
+  "updatedAt": "2026-11-30T14:18:01.022Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,18 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2017-03-31 / 宁波 / 一专春酒巡演",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
     }
   ],
   "data": {
-    "title": "一专春酒巡演",
+    "title": "房东的猫2017“四季”巡演·春酒篇（宁波站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,7 +39,7 @@
       "countryCode": null,
       "region": "浙江",
       "city": "宁波",
-      "venue": null,
+      "venue": "宁波CMKLive-House",
       "address": "宁波",
       "coordinates": null,
       "mapUrl": null

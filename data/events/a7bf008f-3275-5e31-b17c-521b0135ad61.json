@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "a7bf008f-3275-5e31-b17c-521b0135ad61",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 2,
+  "updatedAt": "2026-11-30T14:55:10.368Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -75,6 +75,11 @@
       {
         "label": "来源链接",
         "url": "https://b23.tv/gIQmW1m",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】此刻是不会再拥有的此刻了-2023胡海泉巡演北京站嘉宾",
+        "url": "https://www.bilibili.com/video/BV12j411d7gW",
         "kind": "other"
       }
     ]

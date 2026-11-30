@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "31cbee6f-8440-54b8-ba02-ff09ae914904",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2018-06-08 / 广州 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFG0V590；POI 名称：中央车站展演中心",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "华为 DIGIX Live 数字音乐节（广州站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "广东",
       "city": "广州",
-      "venue": null,
-      "address": "广州",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "广州中央车站展演中心",
+      "address": "黄埔大道中315号羊城创意产业园2-8号",
+      "coordinates": {
+        "latitude": 23.118486,
+        "longitude": 113.384828,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2eQKOhvIm1aT"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -121,8 +143,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1UW411c7nD/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫 丢火车】2018.6.8 广州数字音乐节",
+        "url": "https://www.bilibili.com/video/BV1UW411c7nD/",
         "kind": "other"
       }
     ]

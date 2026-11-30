@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "3f2c53d0-120e-5b54-a0f6-043ea232f063",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T14:55:10.368Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2023-08-27 / 沈阳 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFH9BB0O；POI 名称：沈阳和平杯世界足球公园",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2023沈阳草莓音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "辽宁",
       "city": "沈阳",
-      "venue": null,
-      "address": "沈阳",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "和平杯世界足球公园",
+      "address": "和融路与瑞湾街交叉口西300米",
+      "coordinates": {
+        "latitude": 41.742994,
+        "longitude": 123.360075,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fSwDeFk185Fl"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -185,8 +207,53 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1ru411N7mb/?spm_id_from=333.788&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】秋酿-开场-话音还在风中飘荡 他已去了遥远的北方-（4K HDR）2023沈阳草莓音乐节",
+        "url": "https://www.bilibili.com/video/BV1ru411N7mb/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】城市动物园-谁又不是一只孤独的动物-（4K HDR真彩）2023沈阳草莓音乐节",
+        "url": "https://www.bilibili.com/video/BV1yz4y1M7DS",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】云烟成雨-站台汽笛响起 想念是你的声音-（4K HDR）2023沈阳草莓音乐节",
+        "url": "https://www.bilibili.com/video/BV12p4y1E7ss",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】是永不止息的海浪-燃尽所有星光才不惧景象盲荒-（4K HDR）2023沈阳草莓音乐节",
+        "url": "https://www.bilibili.com/video/BV1NN411q7hR",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】浅的堆叠-我是你 你是我的一面-（4K HDR）2023沈阳草莓音乐节",
+        "url": "https://www.bilibili.com/video/BV1y14y1C7SN",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】银河迪厅-破碎的心全都给你-（4K HDR）2023沈阳草莓音乐节",
+        "url": "https://www.bilibili.com/video/BV1Pj41127cr",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】美好事物-把起舞的今日 写成诗篇-（4K HDR）2023沈阳草莓音乐节",
+        "url": "https://www.bilibili.com/video/BV1Lh4y1S7WJ",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】所念皆星河-你是最亮那颗-（4K HDR真彩）2023沈阳草莓音乐节",
+        "url": "https://www.bilibili.com/video/BV1Uh4y1T7Ju",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】城市动物园-谁又不是一只孤独的动物-（4K HDR）2023沈阳草莓音乐节",
+        "url": "https://www.bilibili.com/video/BV16w411Q7Y2",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】潮-你缓慢的行走 像一片凋零的落叶-（4K HDR）2023沈阳草莓音乐节",
+        "url": "https://www.bilibili.com/video/BV1sh4y1T7wK",
         "kind": "other"
       }
     ]

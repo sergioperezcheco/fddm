@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "1c83b794-e715-5491-a022-282950a2d528",
+  "kind": "source",
+  "revision": 1,
+  "updatedAt": "2026-11-30T14:18:01.022Z",
+  "sources": [],
+  "data": {
+    "title": "中国江苏网：2023年泰州溱湖湿地芒禾音乐节",
+    "sourceType": "web",
+    "url": "https://jsnews.jschina.com.cn/tz/a/202306/t20230619_3234609.shtml",
+    "retrievedAt": "2026-11-30T12:06:12.019Z",
+    "contentAsOf": null,
+    "licenseNotice": "仅引用公开来源链接及演出事实，不转载页面内容。",
+    "artifactSha256": null
+  }
+}

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "d15a7aa7-211f-5869-b03b-4cda27ae591d",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,18 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2023-03-02 / 郑州 / EP巡演",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
     }
   ],
   "data": {
-    "title": "EP巡演",
+    "title": "房东的猫“关于彻夜不眠的事情”年度巡演（郑州站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,7 +39,7 @@
       "countryCode": null,
       "region": "河南",
       "city": "郑州",
-      "venue": null,
+      "venue": "7LIVEHOUSE+",
       "address": "郑州",
       "coordinates": null,
       "mapUrl": null
@@ -409,8 +417,78 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1RT41167FL/?spm_id_from=333.788.recommend_more_video.0&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "房东的猫 关于彻夜不眠的事情 2023年度郑州站巡演 4K HDR",
+        "url": "https://www.bilibili.com/video/BV1RT41167FL/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】/帆船/太阳～刚刚升起，或是～刚刚才落下（4K HDR）郑州 2023巡演",
+        "url": "https://www.bilibili.com/video/BV1kT41167g5",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】Talking-小朋友诶，这里诶，会不会有一点吵闹呢-（4K HDR）郑州 2023巡演",
+        "url": "https://www.bilibili.com/video/BV1zM411H7Jt",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】Talking-佩：那不是在帮你打圆场嘛 黑：谢谢😂🙏-（4K HDR）郑州 2023巡演",
+        "url": "https://www.bilibili.com/video/BV15X4y1f7HA",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】/简情歌/让我们，平静度过漫长（4K HDR）郑州 2023巡演",
+        "url": "https://www.bilibili.com/video/BV1n8411F7KX",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】/闪光/我们穷极一生去追逐的，应该是自己啊（4K HDR）郑州 2023巡演",
+        "url": "https://www.bilibili.com/video/BV1KP411Z75s",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】/柔软/柔软的，上升，坠落（4K HDR）郑州 2023巡演",
+        "url": "https://www.bilibili.com/video/BV1XM411s7LB",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】/纵情年代/让我变成灿烂的星斗，也惹人崇拜（4K HDR）郑州 2023巡演",
+        "url": "https://www.bilibili.com/video/BV1oM4y167eC",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】秋酿，郑州2023巡演（180VR 3D 4K）",
+        "url": "https://www.bilibili.com/video/BV1J54y1M7Ki",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】所念皆星河-茫茫的星河 终点是你的身侧（4K HDR）郑州 2023巡演",
+        "url": "https://www.bilibili.com/video/BV1Qo4y1r7WK",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】不顾一切去过喜欢的生活（4K HDR）郑州 2023巡演",
+        "url": "https://www.bilibili.com/video/BV1E54y1u7da",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】在无常中抛下一个锚点（4K HDR）郑州 2023巡演",
+        "url": "https://www.bilibili.com/video/BV1ng4y1E7af",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】和宇宙的温柔关联-是宇宙坐标闪烁（4K HDR）郑州 2023巡演",
+        "url": "https://www.bilibili.com/video/BV1Lj41137Fj",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】想要有你陪伴的旅行，纸片机！（4K HDR）郑州 2023巡演",
+        "url": "https://www.bilibili.com/video/BV1bT411Y7XT",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】你将星球亮起，引来生命潮汐……时间简史（4K HDR）郑州 2023巡演",
+        "url": "https://www.bilibili.com/video/BV1oM4y1R7BK",
         "kind": "other"
       }
     ]

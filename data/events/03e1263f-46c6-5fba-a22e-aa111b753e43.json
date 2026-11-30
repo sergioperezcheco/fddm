@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "03e1263f-46c6-5fba-a22e-aa111b753e43",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 2,
+  "updatedAt": "2026-11-30T14:18:01.022Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,37 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2023-02-05 / 海口 / 元宵音乐会",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFL4YZXH；POI 名称：cdf海口国际免税城",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
+    },
+    {
+      "sourceId": "8bf7493f-01b2-51da-97f4-888da6eb23ca",
+      "locator": "日期、活动名称、场馆、参演阵容",
+      "fields": [
+        "/data/title",
+        "/data/time/date",
+        "/data/location/venue",
+        "/data/links/1/url"
+      ]
     }
   ],
   "data": {
-    "title": "元宵音乐会",
+    "title": "「情定中免·爱上海口」元宵换花音乐会",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +58,15 @@
       "countryCode": null,
       "region": "海南",
       "city": "海口",
-      "venue": null,
-      "address": "海口",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "cdf海口国际免税城",
+      "address": "海色路5号",
+      "coordinates": {
+        "latitude": 20.048496,
+        "longitude": 110.163029,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2x5kJSOm1xaWn"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -91,6 +123,11 @@
       {
         "label": "来源链接",
         "url": "https://weibo.com/u/5481166659?tabtype=newVideo",
+        "kind": "other"
+      },
+      {
+        "label": "演出资料核实来源",
+        "url": "https://lwj.haikou.gov.cn/ywdt/zwxw/zwzx/202302/t1224707.shtml",
         "kind": "other"
       }
     ]

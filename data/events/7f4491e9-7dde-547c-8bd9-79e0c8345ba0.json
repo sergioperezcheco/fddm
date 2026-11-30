@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "7f4491e9-7dde-547c-8bd9-79e0c8345ba0",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2021-10-03 / 长治 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFGKE46J；POI 名称：欢乐太行谷(暂停开放)",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "长治欢乐太行谷音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "山西",
       "city": "长治",
-      "venue": null,
-      "address": "长治",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "欢乐太行谷",
+      "address": "李东线",
+      "coordinates": {
+        "latitude": 36.171334,
+        "longitude": 113.239694,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fNbdVgm173at"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -185,8 +207,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1F34y1S7PU/?spm_id_from=333.337.search-card.all.click",
+        "label": "【房东的猫】2021.10.3长治欢乐太行谷音乐节 第一排中间全程录像",
+        "url": "https://www.bilibili.com/video/BV1F34y1S7PU/",
         "kind": "other"
       }
     ]

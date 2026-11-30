@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "8192588b-34f1-5809-a270-bac2d645ba6f",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 2,
+  "updatedAt": "2026-11-30T14:18:01.022Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2024-10-11 / 滨州 / 群星演唱会",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0JARSVUMY；POI 名称：滨州市全民健康文化中心体育场",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "群星演唱会",
+    "title": "“尖庄”群星演唱会",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "山东",
       "city": "滨州",
-      "venue": null,
-      "address": "滨州",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "滨州市全民健康文化中心体育场",
+      "address": "渤海十五路与黄河十路交叉口东北320米",
+      "coordinates": {
+        "latitude": 37.400317,
+        "longitude": 117.97819,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2oGiwhsml6CB"
     },
     "setlistStatus": "partial",
     "setlist": [

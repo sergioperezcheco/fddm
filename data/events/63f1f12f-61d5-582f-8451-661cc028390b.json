@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "63f1f12f-61d5-582f-8451-661cc028390b",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2018-10-19 / 珠海 / 二专巡演",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFK4JYBC；POI 名称：珠海乐坊Livehouse",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "二专巡演",
+    "title": "房东的猫“由于时间与地域的关系”年度巡演（珠海站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "广东",
       "city": "珠海",
-      "venue": null,
-      "address": "珠海",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "乐坊LIVEHOUSE",
+      "address": "前山岱山路70号珠海乐士文化区2-3栋之间滑梯上方",
+      "coordinates": {
+        "latitude": 22.241517,
+        "longitude": 113.516793,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2feUG5SG1x5LU"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -270,8 +292,8 @@
         "kind": "other"
       },
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV16t411o7GV/?spm_id_from=333.788.videocard.3&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】20181019珠海站现场手抖版？",
+        "url": "https://www.bilibili.com/video/BV16t411o7GV/",
         "kind": "other"
       }
     ]

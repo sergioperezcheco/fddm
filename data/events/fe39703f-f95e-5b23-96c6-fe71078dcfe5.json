@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "fe39703f-f95e-5b23-96c6-fe71078dcfe5",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2018-05-21 / 福州 / 二专巡演",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFKFAQ4Q；POI 名称：唯美客文创聚落(三坊七巷店)",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "二专巡演",
+    "title": "房东的猫“由于时间与地域的关系”年度巡演（福州站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,17 +48,22 @@
       "countryCode": null,
       "region": "福建",
       "city": "福州",
-      "venue": null,
-      "address": "福州",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "唯美客文创聚落",
+      "address": "南街街道三坊七巷历史文化街区南后街黄巷",
+      "coordinates": {
+        "latitude": 26.083375,
+        "longitude": 119.298275,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fvSTUWe1keXh"
     },
     "setlistStatus": "unknown",
     "setlist": [],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/av753162356/?vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "2018-5-21房东的猫【由于时间与地域的关系】福州站 片段记录",
+        "url": "https://www.bilibili.com/video/av753162356/",
         "kind": "other"
       }
     ]

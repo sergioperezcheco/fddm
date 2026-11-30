@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "e7b990c1-1c91-54c1-ac13-dd2e3133c7d9",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 4,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -89,8 +89,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1q5411G7Zc/?spm_id_from=333.337.search-card.all.click",
+        "label": "【刘思鉴巡演南京站】嘉宾房东的猫特辑:太温柔了！",
+        "url": "https://www.bilibili.com/video/BV1q5411G7Zc/",
         "kind": "other"
       }
     ]

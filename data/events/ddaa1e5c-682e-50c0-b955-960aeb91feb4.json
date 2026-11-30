@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "ddaa1e5c-682e-50c0-b955-960aeb91feb4",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2026-09-23 / 北京 / 北航问天音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFG3YL7C；POI 名称：北京航空航天大学学院路校区田径场",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "北航问天音乐节",
+    "title": "2026北航问天音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "北京",
       "city": "北京",
-      "venue": null,
-      "address": "北京",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "北京航空航天大学学院路校区操场",
+      "address": "学院路37号北京航空航天大学",
+      "coordinates": {
+        "latitude": 39.980213,
+        "longitude": 116.345994,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2gy1W43UK7Jp"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -121,8 +143,18 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1RohZ6MEq9/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【8K/Hi-Res】房东的猫全程-北航问天音乐节260923",
+        "url": "https://www.bilibili.com/video/BV1RohZ6MEq9/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】轻盈法则-2026北航问天音乐节",
+        "url": "https://www.bilibili.com/video/BV11yh86kECE",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】河与流-2026北航问天音乐节",
+        "url": "https://www.bilibili.com/video/BV1m6h86LEna",
         "kind": "other"
       }
     ]

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "b52be446-d543-56b0-b865-5562017a08fd",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2017-05-20 / 长春 / 一专热夏巡演",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFJ5MUCQ；POI 名称：音浪Live House",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "一专热夏巡演",
+    "title": "房东的猫2017“四季”巡演·热夏篇（长春站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "吉林",
       "city": "长春",
-      "venue": null,
-      "address": "长春",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "音浪livehouse",
+      "address": "吉林大路4198号",
+      "coordinates": {
+        "latitude": 43.880452,
+        "longitude": 125.404546,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2eLmXURAA2G9"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -265,8 +287,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1jx411Y7mv/?spm_id_from=333.337.search-card.all.click",
+        "label": "房东的猫2017四季巡演 “热夏”篇巡演长春站",
+        "url": "https://www.bilibili.com/video/BV1jx411Y7mv/",
         "kind": "other"
       }
     ]

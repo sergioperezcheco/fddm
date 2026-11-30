@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "953122ff-ccac-5e79-9f98-2ee23d1b7620",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2025-06-14 / 南京 / 世界/青年巡演",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0L2ZZ3IFE；POI 名称：南京奥体中心体育馆",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "世界/青年巡演",
+    "title": "房东的猫“世界/青年”巡回演唱会（南京站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "江苏",
       "city": "南京",
-      "venue": null,
-      "address": "南京",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "南京奥体中心体育馆",
+      "address": "奥体大街与巴山路交叉口北200米",
+      "coordinates": {
+        "latitude": 32.005505,
+        "longitude": 118.72498,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2eR0Z6kqgfvi"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -441,13 +463,38 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1rxM8zxEZE/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】「世界/青年」演唱会南京站全程 | 20250614",
+        "url": "https://www.bilibili.com/video/BV1rxM8zxEZE/",
         "kind": "other"
       },
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1YFMtziE3V/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】「世界/青年」巡演南京站全程录像20250614",
+        "url": "https://www.bilibili.com/video/BV1YFMtziE3V/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】和宇宙的温柔关联-（4K HDR真彩）-2025世界青年南京站",
+        "url": "https://www.bilibili.com/video/BV1vYNEz3ELi",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】所念皆星河-（4K HDR真彩）-2025世界青年南京站",
+        "url": "https://www.bilibili.com/video/BV1VeNEz6EUX",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】浪漫日记-（4K HDR真彩）-2025世界青年南京站",
+        "url": "https://www.bilibili.com/video/BV1SnN7z8Eq2",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】西部故事-（4K HDR真彩）-2025世界青年南京站",
+        "url": "https://www.bilibili.com/video/BV16LNqzvE7H",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】曾经的你-（4K HDR真彩）-2025世界青年南京站",
+        "url": "https://www.bilibili.com/video/BV1UuM8zTEQc",
         "kind": "other"
       }
     ]

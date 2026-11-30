@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "40085944-15e9-5b93-8829-376478cdb4c0",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2019-06-22 / 南京 / “生活”巡演",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFFA22H5；POI 名称：太阳宫剧场(太阳宫广场店)",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "“生活”巡演",
+    "title": "房东的猫2019“生活”巡演（南京站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "江苏",
       "city": "南京",
-      "venue": null,
-      "address": "南京",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "南京太阳宫剧场",
+      "address": "阳光路3号(岗子村地铁站3号口步行290米)",
+      "coordinates": {
+        "latitude": 32.064588,
+        "longitude": 118.812921,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fSoQHUCQ3ej"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -409,8 +431,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1T4411g7Yt/?spm_id_from=333.337.search-card.all.click",
+        "label": "【房东的猫】《生活》 2019年度巡演（南京站20190622） 自录制现场LIVE",
+        "url": "https://www.bilibili.com/video/BV1T4411g7Yt/",
         "kind": "other"
       }
     ]

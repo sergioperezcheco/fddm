@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "0bbe7571-cba4-5d83-9aa4-d0b4bbf29b44",
+  "kind": "source",
+  "revision": 1,
+  "updatedAt": "2026-11-30T14:18:01.022Z",
+  "sources": [],
+  "data": {
+    "title": "南通本地宝：2024梦想音乐盛典",
+    "sourceType": "web",
+    "url": "https://m.nt.bendibao.com/news/63382.shtm",
+    "retrievedAt": "2026-11-30T09:08:47.728Z",
+    "contentAsOf": null,
+    "licenseNotice": "仅引用公开来源链接及演出事实，不转载页面内容。",
+    "artifactSha256": null
+  }
+}

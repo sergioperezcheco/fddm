@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "38d1025e-18ff-5c88-8c9e-3355553faea0",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2018-04-30 / 上海 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0KD0U05M5；POI 名称：上海滩运动公社",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2018上海超级草莓音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "上海",
       "city": "上海",
-      "venue": null,
-      "address": "上海",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "上海滩运动公社（原上海瑞可碧橄榄球俱乐部）",
+      "address": "高行镇张杨北路2700号",
+      "coordinates": {
+        "latitude": 31.307292,
+        "longitude": 121.591666,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fN8b6HU1fgPS"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -185,8 +207,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV173411M7n5/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "房东的猫「摸鱼的下午 - 2018上海超级草莓音乐节」- 2022.4.22",
+        "url": "https://www.bilibili.com/video/BV173411M7n5/",
         "kind": "other"
       }
     ]

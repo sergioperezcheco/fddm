@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "e52f06db-203c-51f0-8920-00247f2828c5",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2024-11-16 / 杭州 / 世界/青年巡演",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0G1LH6QE1；POI 名称：杭州奥体AT中心体育馆",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "世界/青年巡演",
+    "title": "房东的猫“世界/青年”巡回演唱会（杭州站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "浙江",
       "city": "杭州",
-      "venue": null,
-      "address": "杭州",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "杭州奥体中心体育馆",
+      "address": "博奥路2657号(博览中心地铁站B2口步行220米)",
+      "coordinates": {
+        "latitude": 30.233431,
+        "longitude": 120.232761,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fCVxQSm1n7v3"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -457,13 +479,38 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1Y9UiYpELs/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】「世界/青年」巡演杭州全程记录(带时间线) 2024-11-16",
+        "url": "https://www.bilibili.com/video/BV1Y9UiYpELs/",
         "kind": "other"
       },
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1MCUvY3Eje/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】「世界／青年」巡演杭州站全程录像20241116",
+        "url": "https://www.bilibili.com/video/BV1MCUvY3Eje/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】八月十五-火车开过破晓-100days-西湖-（4K HDR真彩）-2024世界青年杭州站",
+        "url": "https://www.bilibili.com/video/BV1zqSMYWEhP",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】时间简史-（4K HDR真彩）-2024世界青年杭州站",
+        "url": "https://www.bilibili.com/video/BV16vSMYREnr",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】遇见-（4K HDR真彩）-2024世界青年杭州站",
+        "url": "https://www.bilibili.com/video/BV1AZUtYUEVG",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】下一次-（4K HDR真彩）-2024世界青年杭州站",
+        "url": "https://www.bilibili.com/video/BV1arUtYbEwy",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】如常-（4K HDR真彩）-2024世界青年杭州站",
+        "url": "https://www.bilibili.com/video/BV18kUtYZEim",
         "kind": "other"
       }
     ]

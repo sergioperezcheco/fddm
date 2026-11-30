@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "f72764ea-03ab-5110-a8c6-696187529b4b",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2019-12-31 / 上海 / “生活”巡演",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFIY351N；POI 名称：国家会展中心(上海)虹馆",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "“生活”巡演",
+    "title": "房东的猫2019“生活”巡演（上海站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "上海",
       "city": "上海",
-      "venue": null,
-      "address": "上海",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "国家会展中心（上海）虹馆EH",
+      "address": "盈港东路158号国家会展中心商业广场",
+      "coordinates": {
+        "latitude": 31.19081,
+        "longitude": 121.304717,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fNb9J7kygAa"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -473,8 +495,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1NJ411L7Vm/?spm_id_from=333.337.search-card.all.click",
+        "label": "2019年房东的猫生活巡演上海跨年场",
+        "url": "https://www.bilibili.com/video/BV1NJ411L7Vm/",
         "kind": "other"
       }
     ]

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "50c55196-be9e-57f9-8197-30f6109ecca3",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 4,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2024-05-02 / 徐州 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFLI1C31；POI 名称：徐州潘安湖奥特莱斯购物广场",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "星尚·马蹄音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "江苏",
       "city": "徐州",
-      "venue": null,
-      "address": "徐州",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "徐州市贾汪区潘安湖奥特莱斯",
+      "address": "潘安湖街道(西大吴村北侧)徐贾快速通道",
+      "coordinates": {
+        "latitude": 34.359673,
+        "longitude": 117.396335,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fw6iHMC134Y8"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -169,7 +191,7 @@
     ],
     "links": [
       {
-        "label": "来源链接",
+        "label": "【Live】240502徐州马蹄音乐节部分舞台",
         "url": "https://www.bilibili.com/video/BV1Gf421D77N?p=2&vd_source=1bf4ec9100ad145d8bda4444308e0281",
         "kind": "other"
       }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "790ed9c8-4920-5639-bbaf-eb96ed984900",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2023-06-22 / 连云港 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFMHD9L9；POI 名称：刘志洲山体育公园",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "连云港·刘志洲山体育公园帐篷音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "江苏",
       "city": "连云港",
-      "venue": null,
-      "address": "连云港",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "刘志洲山体育公园",
+      "address": "锦屏镇锦屏路与迎宾大道交叉口西南1000米",
+      "coordinates": {
+        "latitude": 34.527527,
+        "longitude": 119.156361,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2rgaMT06paNi"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -185,8 +207,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV19P411q7Ue/?spm_id_from=333.337.search-card.all.click",
+        "label": "20230622连云港帐篷音乐节房东的猫",
+        "url": "https://www.bilibili.com/video/BV19P411q7Ue/",
         "kind": "other"
       }
     ]

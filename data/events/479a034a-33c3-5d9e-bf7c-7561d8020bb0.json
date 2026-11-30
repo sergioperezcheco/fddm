@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "479a034a-33c3-5d9e-bf7c-7561d8020bb0",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,18 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2024-08-11 / 扬州 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "爱玛·追星枣林湾音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,7 +39,7 @@
       "countryCode": null,
       "region": "江苏",
       "city": "扬州",
-      "venue": null,
+      "venue": "仪征枣林湾园博园",
       "address": "扬州",
       "coordinates": null,
       "mapUrl": null
@@ -169,8 +177,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1oJebepExT/?spm_id_from=333.337.search-card.all.click",
+        "label": "【房东的猫】 下一站，茶山刘--爱玛追星 · 扬州枣林湾音乐节",
+        "url": "https://www.bilibili.com/video/BV1oJebepExT/",
         "kind": "other"
       }
     ]

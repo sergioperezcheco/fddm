@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "7bc94ef1-88bd-59c0-b7e7-52f1723c9d61",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2019-04-03 / 香港 / “生活”巡演特别场",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B073C0YGYS；POI 名称：麦花臣场馆",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "“生活”巡演特别场",
+    "title": "房东的猫“这是你想要的生活吗”香港特别场",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "香港",
       "city": "香港",
-      "venue": null,
-      "address": "香港",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "旺角麦花臣场馆",
+      "address": "奶路臣街38号",
+      "coordinates": {
+        "latitude": 22.31594,
+        "longitude": 114.177901,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fHIUD06W0Fj"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -409,12 +431,12 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV11J411j7do/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "房东的猫2019香港特别场/第一排高清视角/慢更...一集一集的更",
+        "url": "https://www.bilibili.com/video/BV11J411j7do/",
         "kind": "other"
       },
       {
-        "label": "来源链接",
+        "label": "房东的猫 | 这是你想要的生活吗 | 香港站全场 | 第一排视角 | 小黑的脱单祝福 | 薛凯琪 | 小黑唱Eason单车绵绵 | 小黑的晚安",
         "url": "https://www.bilibili.com/video/BV1Jb411W7kJ?p=1&vd_source=1bf4ec9100ad145d8bda4444308e0281",
         "kind": "other"
       }

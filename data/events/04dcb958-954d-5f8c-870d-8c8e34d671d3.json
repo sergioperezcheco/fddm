@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "04dcb958-954d-5f8c-870d-8c8e34d671d3",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2023-10-01 / 佛山 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0HRBAW4AM；POI 名称：佛山青年公园",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2023国潮音乐嘉年华（佛山站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "广东",
       "city": "佛山",
-      "venue": null,
-      "address": "佛山",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "佛山青年公园",
+      "address": "X507(江滨路)",
+      "coordinates": {
+        "latitude": 22.983566,
+        "longitude": 113.089746,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2f0Sr2ySI8KC"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -169,8 +191,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1s84y1m7oH/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "2023.10.1 佛山国潮音乐节 房东的猫 录制全程",
+        "url": "https://www.bilibili.com/video/BV1s84y1m7oH/",
         "kind": "other"
       }
     ]

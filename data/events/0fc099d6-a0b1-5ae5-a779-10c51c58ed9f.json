@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "0fc099d6-a0b1-5ae5-a779-10c51c58ed9f",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 4,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2019-07-28 / 张家口 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFG7LQ2I；POI 名称：中都原始草原度假村(暂停开放)",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2019张北草原音乐季之草原音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "河北",
       "city": "张家口",
-      "venue": null,
-      "address": "张家口",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "张北中都原始草原度假村",
+      "address": "郝家营乡三宝营盘村",
+      "coordinates": {
+        "latitude": 41.309058,
+        "longitude": 114.7432,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2szmzYWu1q1Xi"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -121,7 +143,7 @@
     ],
     "links": [
       {
-        "label": "来源链接",
+        "label": "2019张北草原音乐节28号二手玫瑰和房东的猫，还有一点九宝乐队的（九宝的时候挤到人群嗨，录得少。）",
         "url": "https://www.bilibili.com/video/av61542413?vd_source=1bf4ec9100ad145d8bda4444308e0281&spm_id_from=333.788.videopod.episodes&p=5",
         "kind": "other"
       }

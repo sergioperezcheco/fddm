@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "2eab7f45-f585-5ea9-881f-032ed3c3a4ce",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2025-09-07 / 溧阳 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0HB7X3OYC；POI 名称：焦尾琴公园",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2025天目湖大麓青年音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "江苏",
       "city": "溧阳",
-      "venue": null,
-      "address": "溧阳",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "焦尾琴公园",
+      "address": "奥体大道华府天第西北侧约230米",
+      "coordinates": {
+        "latitude": 31.420249,
+        "longitude": 119.458049,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2eR1F3MK1e2Xs"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -265,13 +287,23 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1BYYEzEEbi/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫×夏日入侵企画×霓虹花园】《尘星》| 溧阳大麓音乐节 | 20250907",
+        "url": "https://www.bilibili.com/video/BV1BYYEzEEbi/",
         "kind": "other"
       },
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1WLa9z9Erf/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】溧阳大麓音乐节60min全程 | 20250907",
+        "url": "https://www.bilibili.com/video/BV1WLa9z9Erf/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】美好事物-2025天目湖九麓青年音乐节",
+        "url": "https://www.bilibili.com/video/BV1qKYLzgE9Q",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】浪漫日记-2025天目湖九麓青年音乐节",
+        "url": "https://www.bilibili.com/video/BV1MWYLzZEnb",
         "kind": "other"
       }
     ]

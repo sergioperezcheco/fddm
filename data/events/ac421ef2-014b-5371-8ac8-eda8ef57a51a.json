@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "ac421ef2-014b-5371-8ac8-eda8ef57a51a",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 2,
+  "updatedAt": "2026-11-30T14:18:01.022Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2017-03-29 / 台州 / 一专春酒巡演",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFHCCP4F；POI 名称：黄色潜水艇酒吧",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "一专春酒巡演",
+    "title": "房东的猫2017“四季”巡演·春酒篇（台州站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "浙江",
       "city": "台州",
-      "venue": null,
-      "address": "台州",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "黄色潜水艇酒吧",
+      "address": "枫山路6号(台州老粮坊文创园东南门南100米)",
+      "coordinates": {
+        "latitude": 28.666975,
+        "longitude": 121.438225,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2f0GEXdg1c3fs"
     },
     "setlistStatus": "unknown",
     "setlist": [],

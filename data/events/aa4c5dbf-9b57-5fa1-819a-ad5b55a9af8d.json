@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "aa4c5dbf-9b57-5fa1-819a-ad5b55a9af8d",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 2,
+  "updatedAt": "2026-11-30T14:18:01.022Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2017-05-19 / 沈阳 / 一专热夏巡演",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFL7BRX0；POI 名称：美帝奇(1905音乐现场)",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "一专热夏巡演",
+    "title": "房东的猫2017“四季”巡演·热夏篇（沈阳站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "辽宁",
       "city": "沈阳",
-      "venue": null,
-      "address": "沈阳",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "美帝奇音乐现场",
+      "address": "兴华北街8号铁西1905文化创意园(东南角)",
+      "coordinates": {
+        "latitude": 41.812281,
+        "longitude": 123.382651,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fCnYGCmz2Xl"
     },
     "setlistStatus": "partial",
     "setlist": [

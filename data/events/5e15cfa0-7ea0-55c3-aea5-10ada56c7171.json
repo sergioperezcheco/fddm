@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "5e15cfa0-7ea0-55c3-aea5-10ada56c7171",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2018-05-26 / 长沙 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFI2MKC5；POI 名称：橘洲沙滩乐园",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2018长沙橘洲音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "湖南",
       "city": "长沙",
-      "venue": null,
-      "address": "长沙",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "长沙橘子洲沙滩公园",
+      "address": "橘子洲头2号橘子洲公园风景区北端近橘子洲尾橘子洲拱极楼",
+      "coordinates": {
+        "latitude": 28.202888,
+        "longitude": 112.964393,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2sueahvI12b23"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -169,8 +191,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1GW411N7Gv/?spm_id_from=333.788.videocard.15&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【2018长沙橘洲音乐节】房东的猫毛不易等合集",
+        "url": "https://www.bilibili.com/video/BV1GW411N7Gv/",
         "kind": "other"
       }
     ]

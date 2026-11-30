@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "e9ce0ce2-2e53-57c2-b293-ba2cab5eaed0",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2025-12-14 / 成都 / 民谣之夜",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B001C05DZ4；POI 名称：四川省体育馆",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "民谣之夜",
+    "title": "2025成都玉林路民谣音乐季「民谣之夜」演唱会",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "四川",
       "city": "成都",
-      "venue": null,
-      "address": "成都",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "四川省体育馆",
+      "address": "人民南路四段8号(省体育馆地铁站B口步行100米)",
+      "coordinates": {
+        "latitude": 30.630658,
+        "longitude": 104.0654,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2eGt6kKKU6qE"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -153,8 +175,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1sMmzBTENr/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【4K/Hi-Res】房东的猫 玉林路民谣音乐季 成都 2025.12.14 全程直拍",
+        "url": "https://www.bilibili.com/video/BV1sMmzBTENr/",
         "kind": "other"
       }
     ]

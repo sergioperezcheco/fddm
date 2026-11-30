@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "30b649c1-d982-53ee-b4b8-96227e458443",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 2,
+  "updatedAt": "2026-11-30T14:18:01.022Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2023-09-24 / 扬州 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0KAAZ8O3N；POI 名称：扬州影视基地",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "SUPER光影扬州音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "江苏",
       "city": "扬州",
-      "venue": null,
-      "address": "扬州",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "中国电影世界影视基地·江都（扬州空港新城）",
+      "address": "星光路与腾飞大道交叉口西280米",
+      "coordinates": {
+        "latitude": 32.550356,
+        "longitude": 119.680822,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fSxUXqW64ft"
     },
     "setlistStatus": "partial",
     "setlist": [

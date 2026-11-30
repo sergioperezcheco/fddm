@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "67b08a77-19ac-5741-bcb5-774fabb3f316",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,17 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2023-06-18 / 北京 / 音乐节",
+      "fields": [
+        "/data/title"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "雁栖湖共燃国际音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -169,8 +176,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1vM4y1E7HD/?spm_id_from=333.337.search-card.all.click",
+        "label": "230618 北京雁栖湖共燃国际音乐节房东的猫全程",
+        "url": "https://www.bilibili.com/video/BV1vM4y1E7HD/",
         "kind": "other"
       }
     ]

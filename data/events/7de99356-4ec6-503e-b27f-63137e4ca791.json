@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "7de99356-4ec6-503e-b27f-63137e4ca791",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,18 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2020-09-20 / 上海 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "麦浪花园音乐季",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,7 +39,7 @@
       "countryCode": null,
       "region": "上海",
       "city": "上海",
-      "venue": null,
+      "venue": "上海浦江郊野公园奇迹花园",
       "address": "上海",
       "coordinates": null,
       "mapUrl": null
@@ -201,8 +209,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV18D4y1o7AC/?spm_id_from=333.788.recommend_more_video.-1&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "20200920房东的猫 上海麦浪花园音",
+        "url": "https://www.bilibili.com/video/BV18D4y1o7AC/",
         "kind": "other"
       }
     ]

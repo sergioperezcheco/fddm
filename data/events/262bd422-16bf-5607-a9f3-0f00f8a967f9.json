@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "262bd422-16bf-5607-a9f3-0f00f8a967f9",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 4,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2019-05-11 / 杭州 / “生活”巡演",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B023B1EF8H；POI 名称：杭州剧院",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "“生活”巡演",
+    "title": "房东的猫2019“生活”巡演（杭州站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "浙江",
       "city": "杭州",
-      "venue": null,
-      "address": "杭州",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "杭州剧院",
+      "address": "武林广场29号(武林广场地铁站D口步行340米)",
+      "coordinates": {
+        "latitude": 30.271155,
+        "longitude": 120.161651,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2feUKi1IF7ft"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -398,7 +420,7 @@
         "kind": "other"
       },
       {
-        "label": "来源链接",
+        "label": "【房东的猫】2019生活巡演杭州站0511",
         "url": "https://www.bilibili.com/video/av52219344/",
         "kind": "other"
       }

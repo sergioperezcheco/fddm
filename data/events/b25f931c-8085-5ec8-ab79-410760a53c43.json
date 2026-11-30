@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "b25f931c-8085-5ec8-ab79-410760a53c43",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T14:55:10.368Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,18 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2023-07-09 / 新乡 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2023中原农谷音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,7 +39,7 @@
       "countryCode": null,
       "region": "河南",
       "city": "新乡",
-      "venue": null,
+      "venue": "王府井奥莱平原小镇镜湖南侧",
       "address": "新乡",
       "coordinates": null,
       "mapUrl": null
@@ -185,8 +193,43 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1rX4y1e7Qn/?spm_id_from=333.788&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】时间简史-你将星球亮起，引来生命潮汐（4K HDR）-2023新乡农谷音乐节",
+        "url": "https://www.bilibili.com/video/BV1rX4y1e7Qn/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】是永不止息的海浪-潮汐只是寻常，平静里起波浪（4K HDR）-2023新乡农谷音乐节",
+        "url": "https://www.bilibili.com/video/BV198411D796",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】城市动物园-漫长的期望和等待归于何处（4K HDR）-2023新乡农谷音乐节",
+        "url": "https://www.bilibili.com/video/BV1Xu4y1U7ne",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】浅的堆叠-我是你，你是我的一面（4K HDR）-2023新乡农谷音乐节",
+        "url": "https://www.bilibili.com/video/BV1g14y197zJ",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】银河迪厅-光影游离，柔软照进（4K HDR）-2023新乡农谷音乐节",
+        "url": "https://www.bilibili.com/video/BV1vk4y1V74a",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】下一站茶山刘-和过去和解吧（4K HDR）-2023新乡农谷音乐节",
+        "url": "https://www.bilibili.com/video/BV1QX4y1a7i7",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】所念皆星河-你眼里有我，对这世间的吝啬（4K HDR）-2023新乡农谷音乐节",
+        "url": "https://www.bilibili.com/video/BV1hN411U765",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】云烟成雨-我多想再见你，哪怕匆匆一眼就别离（4K HDR）-2023新乡农谷音乐节",
+        "url": "https://www.bilibili.com/video/BV1VN411U7GZ",
         "kind": "other"
       }
     ]

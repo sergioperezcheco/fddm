@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "e5020dfd-d8d1-55ec-9eb3-a766b1a53dd1",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T14:55:10.368Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2023-05-01 / 北京 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0MD35FWTN；POI 名称：北京温榆河公园朝阳示范区(西园)",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2023北京无限音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "北京",
       "city": "北京",
-      "venue": null,
-      "address": "北京",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "北京温榆河公园朝阳示范区西园",
+      "address": "北京温榆河公园内(西侧)",
+      "coordinates": {
+        "latitude": 40.075279,
+        "longitude": 116.463031,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2rg9Ul6G1y1Hz"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -169,8 +191,83 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1xa4y1G71j/?spm_id_from=333.337.search-card.all.click",
+        "label": "现场视频链接",
+        "url": "https://www.bilibili.com/video/BV1xa4y1G71j/",
+        "kind": "other"
+      },
+      {
+        "label": "【孟慧圆】本来（4K HDR）2023北京无限音乐节",
+        "url": "https://www.bilibili.com/video/BV148411f7wq",
+        "kind": "other"
+      },
+      {
+        "label": "【孟慧圆】白莲花（4K HDR）2023北京无限音乐节",
+        "url": "https://www.bilibili.com/video/BV1sh4y1s78H",
+        "kind": "other"
+      },
+      {
+        "label": "【孟慧圆】你吻了我这件小事（4K HDR）2023北京无限音乐节",
+        "url": "https://www.bilibili.com/video/BV1gk4y1x7Xp",
+        "kind": "other"
+      },
+      {
+        "label": "【孟慧圆】不必（4K HDR）2023北京无限音乐节",
+        "url": "https://www.bilibili.com/video/BV1Pu411s7si",
+        "kind": "other"
+      },
+      {
+        "label": "【孟慧圆】想念拟人化（4K HDR）2023北京无限音乐节",
+        "url": "https://www.bilibili.com/video/BV1gT41187sJ",
+        "kind": "other"
+      },
+      {
+        "label": "【孟慧圆】可是你呀（4K HDR）2023北京无限音乐节",
+        "url": "https://www.bilibili.com/video/BV1Tz4y1a7CZ",
+        "kind": "other"
+      },
+      {
+        "label": "【孟慧圆】植物学家的女儿（4K HDR）2023北京无限音乐节",
+        "url": "https://www.bilibili.com/video/BV1yL411a7yB",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】城市动物园-在黑暗来临之时将你紧紧握住（4K HDR）2023北京无限音乐节",
+        "url": "https://www.bilibili.com/video/BV12M4y1t7Xz",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】所念皆星河-你占领每个永恒的片刻（4K HDR）2023北京无限音乐节",
+        "url": "https://www.bilibili.com/video/BV13c411T7fi",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】今天是星期几+银河迪厅（4K HDR）2023北京无限音乐节",
+        "url": "https://www.bilibili.com/video/BV1QT411h7UD",
+        "kind": "other"
+      },
+      {
+        "label": "【孟慧圆】哈哈哈-哈哈哈哈 这样不行（4K HDR）2023北京无限音乐节",
+        "url": "https://www.bilibili.com/video/BV1Eg4y1j7Xx",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】时间简史-你将星球亮起 引来生命潮汐（4K HDR）2023北京无限音乐节",
+        "url": "https://www.bilibili.com/video/BV16o4y1w7Dq",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】美好事物-把起舞的今日 写成诗篇（4K HDR）2023北京无限音乐节",
+        "url": "https://www.bilibili.com/video/BV12T411h7CQ",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】云烟成雨-我多想再见你 哪怕匆匆一眼就别离 （4K HDR）2023北京无限音乐节",
+        "url": "https://www.bilibili.com/video/BV1y14y1Z7WR",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】是永不止息的海浪-新歌首唱-（4K HDR）2023北京无限音乐节",
+        "url": "https://www.bilibili.com/video/BV1Ng4y1j7F2",
         "kind": "other"
       }
     ]

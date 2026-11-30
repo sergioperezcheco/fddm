@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "a5511389-9e8a-5e70-b4a5-ddcef2499afa",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,17 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2018-10-26 / 济南 / 音乐节",
+      "fields": [
+        "/data/title"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "新东方远方音乐节（济南站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -153,8 +160,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1UJ411G7TV/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "房东的猫｜20181026  远方音乐节济南站",
+        "url": "https://www.bilibili.com/video/BV1UJ411G7TV/",
         "kind": "other"
       }
     ]

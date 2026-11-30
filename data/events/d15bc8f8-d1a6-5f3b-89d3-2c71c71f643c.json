@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "d15bc8f8-d1a6-5f3b-89d3-2c71c71f643c",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2024-10-19 / 保定 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFING48S；POI 名称：深保高新技术科技创新产业园",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2024保定千重浪音乐嘉年华",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "河北",
       "city": "保定",
-      "venue": null,
-      "address": "保定",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "保定深圳高新技术科技创新产业园",
+      "address": "创智路与学苑街交叉口东北40米",
+      "coordinates": {
+        "latitude": 38.901194,
+        "longitude": 115.568955,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fCU7JOG9gN6"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -185,8 +207,13 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1ebyhY8EbH/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "4K HDR 保定千重浪嘉年华 房东的猫 完整版 “一镜到底”",
+        "url": "https://www.bilibili.com/video/BV1ebyhY8EbH/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】此刻是不会再拥有的此刻了-2024保定千重浪音乐嘉年华",
+        "url": "https://www.bilibili.com/video/BV14jCdYQEYu",
         "kind": "other"
       }
     ]

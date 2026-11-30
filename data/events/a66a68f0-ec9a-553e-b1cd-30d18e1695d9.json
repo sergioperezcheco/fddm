@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "a66a68f0-ec9a-553e-b1cd-30d18e1695d9",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,17 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2018-11-02 / 深圳 / 专场音乐会",
+      "fields": [
+        "/data/title"
+      ]
     }
   ],
   "data": {
-    "title": "专场音乐会",
+    "title": "不要音乐现场（深圳站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -281,8 +288,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1rb411F7Za/?spm_id_from=333.788.videocard.3&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "房东的猫11.02深圳不要音乐现场全程（渣像素勿怪）",
+        "url": "https://www.bilibili.com/video/BV1rb411F7Za/",
         "kind": "other"
       }
     ]

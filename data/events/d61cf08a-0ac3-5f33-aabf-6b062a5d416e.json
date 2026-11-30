@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "d61cf08a-0ac3-5f33-aabf-6b062a5d416e",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,17 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2022-09-16 / 长沙 / 漱口水发布会",
+      "fields": [
+        "/data/title"
+      ]
     }
   ],
   "data": {
-    "title": "漱口水发布会",
+    "title": "云南白药漱口水复古露营计划暨新品发布会",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -89,8 +96,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1Ea411g7uF/?spm_id_from=333.999.0.0",
+        "label": "云南白药漱口水复古露营计划&新品发布会 | 房东的猫 《所念皆星河》+《今天是星期几》+《银河迪厅》",
+        "url": "https://www.bilibili.com/video/BV1Ea411g7uF/",
         "kind": "other"
       }
     ]

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "c7cc20b3-d3df-531f-a260-d0b101c150c4",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2026-11-28 / 重庆 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFFF4QRG；POI 名称：重庆国际博览中心北室外展场",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2026重庆草莓音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "重庆",
       "city": "重庆",
-      "venue": null,
-      "address": "重庆",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "重庆国际博览中心北区室外展场",
+      "address": "悦来大道66号重庆国际博览中心北入口附近",
+      "coordinates": {
+        "latitude": 29.724686,
+        "longitude": 106.543827,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fNwxD9ww0yH"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -169,8 +191,18 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1jz1gzxEfE/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】2026重庆草莓音乐节演出全程",
+        "url": "https://www.bilibili.com/video/BV1jz1gzxEfE/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】等我们老了，就定居在重庆-2026重庆草莓音乐节",
+        "url": "https://www.bilibili.com/video/BV1Nk1uzvEPB",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】Emily，生命是件神奇的事-2026重庆草莓音乐节",
+        "url": "https://www.bilibili.com/video/BV1yk1uzeEQV",
         "kind": "other"
       }
     ]

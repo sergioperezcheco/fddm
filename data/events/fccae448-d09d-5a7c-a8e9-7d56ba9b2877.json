@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "fccae448-d09d-5a7c-a8e9-7d56ba9b2877",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2025-04-05 / 西安 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B001D041S4；POI 名称：汉长安城未央宫国家考古遗址公园",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2025矩浪音乐节（西安站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "陕西",
       "city": "西安",
-      "venue": null,
-      "address": "西安",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "汉长安城未央宫国家考古遗址公园",
+      "address": "大兴西路",
+      "coordinates": {
+        "latitude": 34.302854,
+        "longitude": 108.862168,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fpBqwxA9fQE"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -185,8 +207,13 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1PdRyY1Eiy/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "4.5西安矩浪音乐节",
+        "url": "https://www.bilibili.com/video/BV1PdRyY1Eiy/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】这是你想要的生活吗-2025西安矩浪音乐节",
+        "url": "https://www.bilibili.com/video/BV1yQR9YuEa9",
         "kind": "other"
       }
     ]

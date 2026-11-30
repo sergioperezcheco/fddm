@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "e6dbf49b-d3dd-5357-a9db-125c162b45b8",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2024-12-01 / 丽水 / 群星演唱会",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFGXZQ8S；POI 名称：丽水市体育中心体育场",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "群星演唱会",
+    "title": "2024爱奇迹音乐盛典（丽水站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "浙江",
       "city": "丽水",
-      "venue": null,
-      "address": "丽水",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "丽水体育中心体育场",
+      "address": "宇雷北路与花园路交叉口东北80米",
+      "coordinates": {
+        "latitude": 28.467275,
+        "longitude": 119.926125,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2eVRNRSOR7Ol"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -169,8 +191,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1Nh6TYTE8W/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "《和宇宙的温柔关联》房东的猫丽水爱奇迹演唱会",
+        "url": "https://www.bilibili.com/video/BV1Nh6TYTE8W/",
         "kind": "other"
       }
     ]

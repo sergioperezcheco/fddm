@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "70366c6d-d33f-5f3b-ab5a-7076ce52721b",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 4,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,18 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2018-06-27 / 香港 / 二专巡演特别场",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
     }
   ],
   "data": {
-    "title": "二专巡演特别场",
+    "title": "房东的猫「有猫了」巡演香港特别场",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,7 +39,7 @@
       "countryCode": null,
       "region": "香港",
       "city": "香港",
-      "venue": null,
+      "venue": "TTN This Town Needs",
       "address": "香港",
       "coordinates": null,
       "mapUrl": null
@@ -265,7 +273,7 @@
     ],
     "links": [
       {
-        "label": "来源链接",
+        "label": "房东的猫由于时间与地域的关系巡演6.25/6.27香港站",
         "url": "https://www.bilibili.com/video/BV16s411w7VP?p=23&vd_source=1bf4ec9100ad145d8bda4444308e0281",
         "kind": "other"
       }

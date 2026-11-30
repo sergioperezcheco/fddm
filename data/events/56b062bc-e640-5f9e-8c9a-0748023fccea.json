@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "56b062bc-e640-5f9e-8c9a-0748023fccea",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2026-10-16 / 宜宾 / 迎新嘉年华",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFL047XU；POI 名称：西华大学宜宾校区",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "迎新嘉年华",
+    "title": "「音」你而来·2026宜宾大学城迎新嘉年华",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "四川",
       "city": "宜宾",
-      "venue": null,
-      "address": "宜宾",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "西华大学宜宾校区",
+      "address": "临港经济开发区大学城路三段1号",
+      "coordinates": {
+        "latitude": 28.812335,
+        "longitude": 104.678577,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2eGvoZHQX2Yg"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -105,8 +127,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1v6JR6AEEX/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "房东的猫",
+        "url": "https://www.bilibili.com/video/BV1v6JR6AEEX/",
         "kind": "other"
       }
     ]

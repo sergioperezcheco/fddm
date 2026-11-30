@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "d08defe1-50db-51ef-9e00-234c223d9e5a",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2024-05-05 / 宝鸡 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0JRV5JGPO；POI 名称：北坡西府欢乐世界",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2024宝鸡银杏音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "陕西",
       "city": "宝鸡",
-      "venue": null,
-      "address": "宝鸡",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "宝鸡西府欢乐世界",
+      "address": "胜利原西府欢乐世界",
+      "coordinates": {
+        "latitude": 34.391925,
+        "longitude": 107.137795,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fw6mTVEx2IG"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -169,8 +191,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1es421N7F3/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】宝鸡银杏音乐节4K全程，第一排视角",
+        "url": "https://www.bilibili.com/video/BV1es421N7F3/",
         "kind": "other"
       }
     ]

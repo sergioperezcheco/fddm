@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "de0d4f0d-4de4-5a0a-a939-b23961ed537d",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 4,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -73,8 +73,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1q54y187D3/?vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】【20210316阿狸生日会直播】",
+        "url": "https://www.bilibili.com/video/BV1q54y187D3/",
         "kind": "other"
       }
     ]

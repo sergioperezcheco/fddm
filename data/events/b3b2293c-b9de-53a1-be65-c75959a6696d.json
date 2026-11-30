@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "b3b2293c-b9de-53a1-be65-c75959a6696d",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 2,
+  "updatedAt": "2026-11-30T14:18:01.022Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2024-10-03 / 阿拉善 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFHCW8T2；POI 名称：阿拉善英雄会沙漠穿越大本营",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2024阿拉善英雄会·星际彩虹音乐集结",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "内蒙古",
       "city": "阿拉善",
-      "venue": null,
-      "address": "阿拉善",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "阿拉善梦想沙漠公园（阿拉善英雄会沙漠穿越大本营）",
+      "address": "英雄会沙漠穿越大本营",
+      "coordinates": {
+        "latitude": 38.66612,
+        "longitude": 105.150397,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2AqYHzOOVcmF"
     },
     "setlistStatus": "partial",
     "setlist": [

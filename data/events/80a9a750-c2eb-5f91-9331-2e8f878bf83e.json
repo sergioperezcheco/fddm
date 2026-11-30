@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "80a9a750-c2eb-5f91-9331-2e8f878bf83e",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,18 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2025-01-18 / 南平 / 群星演唱会",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
     }
   ],
   "data": {
-    "title": "群星演唱会",
+    "title": "2025大武夷青山演唱会",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,7 +39,7 @@
       "countryCode": null,
       "region": "福建",
       "city": "南平",
-      "venue": null,
+      "venue": "南平市体育中心体育场",
       "address": "南平",
       "coordinates": null,
       "mapUrl": null
@@ -153,8 +161,13 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1uaw4e9Ezw?spm_id_from=333.788.recommend_more_video.0&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "2025.1.18房东的猫福建南平大武夷青山演唱会（拼盘）一手拿着手机一手拿着ccd所以有时候对焦和手抖问题请见谅呜呜",
+        "url": "https://www.bilibili.com/video/BV1uaw4e9Ezw",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】少年时-2025南平青山演唱会",
+        "url": "https://www.bilibili.com/video/BV19kwNeiE1W",
         "kind": "other"
       }
     ]

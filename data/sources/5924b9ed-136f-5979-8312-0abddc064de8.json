@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "5924b9ed-136f-5979-8312-0abddc064de8",
+  "kind": "source",
+  "revision": 1,
+  "updatedAt": "2026-11-30T14:18:01.022Z",
+  "sources": [],
+  "data": {
+    "title": "广州市政府：2024首届琶洲音乐节",
+    "sourceType": "official",
+    "url": "https://www.gz.gov.cn/zt/zzyyzq/gqdt/content/post_10037041.html",
+    "retrievedAt": "2026-11-30T09:08:47.728Z",
+    "contentAsOf": null,
+    "licenseNotice": "仅引用公开来源链接及演出事实，不转载页面内容。",
+    "artifactSha256": null
+  }
+}

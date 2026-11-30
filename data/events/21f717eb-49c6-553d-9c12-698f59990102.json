@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "21f717eb-49c6-553d-9c12-698f59990102",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2026-10-03 / 济宁 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0K3C7B06U；POI 名称：福特纵横户外主题乐园",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "邹城福特纵横户外乐园青年音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "山东",
       "city": "济宁",
-      "venue": null,
-      "address": "济宁",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "邹城福特纵横户外乐园",
+      "address": "城前镇尚双线郑家庄公交站西320米",
+      "coordinates": {
+        "latitude": 35.447357,
+        "longitude": 117.361302,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fD2R0BQkfQ8"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -169,8 +191,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1LfHe67EEi/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】邹城福特纵横户外乐园青年音乐节20261003",
+        "url": "https://www.bilibili.com/video/BV1LfHe67EEi/",
         "kind": "other"
       }
     ]

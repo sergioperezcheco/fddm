@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "d418b778-a610-5a2f-bd2e-9ec7466339a4",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 3,
+  "updatedAt": "2026-11-30T14:55:10.368Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2023-09-02 / 乌鲁木齐 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0JRT560T5；POI 名称：璞道·梧桐樾",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "网易云音乐×65PARK·营地音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "新疆",
       "city": "乌鲁木齐",
-      "venue": null,
-      "address": "乌鲁木齐",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "璞道·梧桐樾（沙依巴克区恰尔巴格街55号）",
+      "address": "恰尔巴格街55号",
+      "coordinates": {
+        "latitude": 43.827704,
+        "longitude": 87.548307,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fw2zVLQ1r684"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -187,6 +209,11 @@
       {
         "label": "来源链接",
         "url": "https://space.bilibili.com/172336521",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】边界-（2K HDR）-2023乌鲁木齐营地音乐节",
+        "url": "https://www.bilibili.com/video/BV1ih4y1K7JZ",
         "kind": "other"
       }
     ]

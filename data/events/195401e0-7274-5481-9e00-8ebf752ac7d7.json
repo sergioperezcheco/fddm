@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "195401e0-7274-5481-9e00-8ebf752ac7d7",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2018-01-17 / 北京 / 网易云硬地围炉夜",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B000A7KB8E；POI 名称：北京工人体育馆",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "网易云硬地围炉夜",
+    "title": "硬地围炉夜·2017网易云音乐原创盛典",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "北京",
       "city": "北京",
-      "venue": null,
-      "address": "北京",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "北京工人体育馆",
+      "address": "工人体育场北路6号",
+      "coordinates": {
+        "latitude": 39.932094,
+        "longitude": 116.441909,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2f0Hxv6G1jeSa"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -57,8 +79,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1cu411g7dJ/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】2018.1《第一届硬地围炉夜》年度新人颁奖《秋酿》",
+        "url": "https://www.bilibili.com/video/BV1cu411g7dJ/",
         "kind": "other"
       }
     ]

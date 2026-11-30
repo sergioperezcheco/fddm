@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "1307a400-402e-59d6-980c-bb0694702a28",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2019-06-29 / 张家口 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B013902GM0；POI 名称：天漠自然风景区",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2019 MTA天漠音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "河北",
       "city": "张家口",
-      "venue": null,
-      "address": "张家口",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "天漠自然风景区",
+      "address": "小南辛堡镇龙宝山村",
+      "coordinates": {
+        "latitude": 40.292453,
+        "longitude": 115.695072,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2eLsMLom18h24"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -185,8 +207,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1hx411X7XY/?spm_id_from=333.337.search-card.all.click",
+        "label": "190629 房东的猫 MTA天漠音乐节",
+        "url": "https://www.bilibili.com/video/BV1hx411X7XY/",
         "kind": "other"
       }
     ]

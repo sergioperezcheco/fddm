@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "9d4cfdd1-9bb0-5f13-ad72-2e29bf428fb0",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T14:55:10.368Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2025-07-13 / 长春 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B01AF0ZZFP；POI 名称：长春奥林匹克公园",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2025长春 VOYAGEX 未知旅行音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "吉林",
       "city": "长春",
-      "venue": null,
-      "address": "长春",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "长春奥林匹克公园",
+      "address": "长春新区中科大街与大学城路交汇处",
+      "coordinates": {
+        "latitude": 43.993868,
+        "longitude": 125.418615,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2eBlzbdoudQo"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -185,8 +207,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1iVuAzCE9z/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】潮-2025长春未知旅行音乐节",
+        "url": "https://www.bilibili.com/video/BV1iVuAzCE9z/",
         "kind": "other"
       }
     ]

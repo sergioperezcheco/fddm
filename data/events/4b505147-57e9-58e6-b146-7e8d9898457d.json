@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "4b505147-57e9-58e6-b146-7e8d9898457d",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 2,
+  "updatedAt": "2026-11-30T14:18:01.022Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2018-03-21 / 台北 / 演唱会",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0L0FA0998；POI 名称：Legacy Taipei",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "演唱会",
+    "title": "房東的貓「四季之外」2018台灣巡演（台北加場）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "台湾",
       "city": "台北",
-      "venue": null,
-      "address": "台北",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "Legacy Taipei",
+      "address": "100梅花里八德路一段1号华山1914创意文化园区中5A馆",
+      "coordinates": {
+        "latitude": 25.042189,
+        "longitude": 121.533323,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2eVAC6SC1665A"
     },
     "setlistStatus": "partial",
     "setlist": [

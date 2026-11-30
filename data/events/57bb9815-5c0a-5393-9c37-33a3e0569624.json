@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "57bb9815-5c0a-5393-9c37-33a3e0569624",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2024-03-31 / 阜阳 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0JD7ZB0B5；POI 名称：斑马精酿供应链厂区",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2024斑马音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "安徽",
       "city": "阜阳",
-      "venue": null,
-      "address": "阜阳",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "阜阳斑马精酿供应链厂区",
+      "address": "天鹅湖路9号",
+      "coordinates": {
+        "latitude": 32.822632,
+        "longitude": 115.918737,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fusjuf01k7Jj"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -169,8 +191,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1e1421D7RA/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "房东的猫 2024斑马音乐节全场4K60hz",
+        "url": "https://www.bilibili.com/video/BV1e1421D7RA/",
         "kind": "other"
       }
     ]

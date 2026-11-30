@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "838889b7-224d-5c88-a923-7c4508cecd95",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2022-03-05 / 广州 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFLJ7LWX；POI 名称：太空间livehouse",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "星巢现场「你出现之前」开春返场",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "广东",
       "city": "广州",
-      "venue": null,
-      "address": "广州",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "太空间Livehouse",
+      "address": "革新路124号太古仓码头5号仓",
+      "coordinates": {
+        "latitude": 23.089024,
+        "longitude": 113.252576,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2eQPKA9421DK"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -185,8 +207,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1TT4y1D7bc/?spm_id_from=333.337.search-card.all.click",
+        "label": "房东的猫（星巢现场「你出现之前」开春返场演出全长）- 太空间 广州 - 2022.3.5",
+        "url": "https://www.bilibili.com/video/BV1TT4y1D7bc/",
         "kind": "other"
       }
     ]

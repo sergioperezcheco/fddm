@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "41bbb27d-3ba8-5c60-963e-9778aa5ec3d2",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 4,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2021-10-16 / 北京 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0MD35FWTN；POI 名称：北京温榆河公园朝阳示范区(西园)",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2021北京麦田音乐节",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "北京",
       "city": "北京",
-      "venue": null,
-      "address": "北京",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "北京温榆河公园朝阳示范区西园",
+      "address": "北京温榆河公园内(西侧)",
+      "coordinates": {
+        "latitude": 40.075279,
+        "longitude": 116.463031,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2rg9Ul6G1y1Hz"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -185,7 +207,7 @@
     ],
     "links": [
       {
-        "label": "来源链接",
+        "label": "【好耶是怡宝绿】房东的猫live全场合集 ｜北京麦田音乐节｜4K60FPS｜2021-10-16",
         "url": "https://m.bilibili.com/video/BV1V44y1i7DC",
         "kind": "other"
       }

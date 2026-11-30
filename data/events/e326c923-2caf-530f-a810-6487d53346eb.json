@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "e326c923-2caf-530f-a810-6487d53346eb",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 4,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -73,8 +73,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1E64y1i7Mu/?spm_id_from=333.337.search-card.all.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【房东的猫】《晚风轻起时》《你是我最愚蠢的一次浪漫》小黑的眼睛里有光",
+        "url": "https://www.bilibili.com/video/BV1E64y1i7Mu/",
         "kind": "other"
       }
     ]

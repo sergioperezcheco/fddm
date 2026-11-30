@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "29c37f1c-1dbd-57d9-9f6f-4857a04c967e",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 2,
+  "updatedAt": "2026-11-30T14:18:01.022Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,17 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2013-12-11 / 武汉 / 吉他协会晚会",
+      "fields": [
+        "/data/title"
+      ]
     }
   ],
   "data": {
-    "title": "吉他协会晚会",
+    "title": "中南财经政法大学2013年“吉结号”晚会",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],

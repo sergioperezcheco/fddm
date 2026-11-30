@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "e4f38a26-5fe9-5bf5-ae8c-975aff3c0e82",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 6,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,18 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2025-08-02 / 北京 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2025世园·草莓派对",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,7 +39,7 @@
       "countryCode": null,
       "region": "北京",
       "city": "北京",
-      "venue": null,
+      "venue": "北京世园国际旅游度假区1号门内",
       "address": "北京",
       "coordinates": null,
       "mapUrl": null
@@ -217,8 +225,28 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1kohVz6EsF/?spm_id_from=333.1007.tianma.1-1-1.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "房东的猫 250802 延庆草莓派对 全程",
+        "url": "https://www.bilibili.com/video/BV1kohVz6EsF/",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】至此-2025北京世园草莓派对",
+        "url": "https://www.bilibili.com/video/BV1kFhNz2E77",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】在无常中抛下一个锚点-2025北京世园草莓派对",
+        "url": "https://www.bilibili.com/video/BV1kFhNz2EYo",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】短叹-2025北京世园草莓派对",
+        "url": "https://www.bilibili.com/video/BV1W6hNzJEq7",
+        "kind": "other"
+      },
+      {
+        "label": "【房东的猫】Indigo-2025北京世园草莓派对",
+        "url": "https://www.bilibili.com/video/BV1nyhNz2E19",
         "kind": "other"
       }
     ]

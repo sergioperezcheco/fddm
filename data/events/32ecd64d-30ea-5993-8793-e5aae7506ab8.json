@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "32ecd64d-30ea-5993-8793-e5aae7506ab8",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,27 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2025-07-06 / 成都 / 音乐节",
+      "fields": [
+        "/data/title",
+        "/data/location/venue"
+      ]
+    },
+    {
+      "sourceId": "5b514ce9-fb4a-5834-a5c0-34119845fc57",
+      "locator": "POI ID=B0FFI0DGZW；POI 名称：中国西部国际博览城国际展览展示中心北广场",
+      "fields": [
+        "/data/location/mapUrl",
+        "/data/location/coordinates",
+        "/data/location/address"
+      ]
     }
   ],
   "data": {
-    "title": "音乐节",
+    "title": "2025 NEW BEE 新蜂音乐节（成都站）",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -31,10 +48,15 @@
       "countryCode": null,
       "region": "四川",
       "city": "成都",
-      "venue": null,
-      "address": "成都",
-      "coordinates": null,
-      "mapUrl": null
+      "venue": "中国西部国际博览城北广场",
+      "address": "福州路东段与蜀州路交汇处中国西部国际博览城国际展览展示中心",
+      "coordinates": {
+        "latitude": 30.421927,
+        "longitude": 104.079785,
+        "system": "GCJ02",
+        "precision": "venue"
+      },
+      "mapUrl": "https://surl.amap.com/2fI1wv3Y2Pn"
     },
     "setlistStatus": "partial",
     "setlist": [
@@ -185,8 +207,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1GF32zFERA/?spm_id_from=333.1387.homepage.video_card.click&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "《今天是星期几》破音版丨成都新蜂音乐节",
+        "url": "https://www.bilibili.com/video/BV1GF32zFERA/",
         "kind": "other"
       }
     ]

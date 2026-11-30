@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "d0ef916b-238b-5c5a-ad99-f9efafb688f7",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 5,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -11,10 +11,17 @@
       "fields": [
         "/data"
       ]
+    },
+    {
+      "sourceId": "019ff30b-01d9-5a72-b984-5a1354778f23",
+      "locator": "原记录：2023-07-03 / 北京 / 汽车发布会",
+      "fields": [
+        "/data/title"
+      ]
     }
   ],
   "data": {
-    "title": "汽车发布会",
+    "title": "腾势N7全球上市发布会",
     "artistIds": [
       "1ca4258d-4ec2-56a0-a2a0-d32eb9caaf78"
     ],
@@ -121,8 +128,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1dk4y1N7Yq/?spm_id_from=333.788.recommend_more_video.-1&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "腾势N7全球上市发布会｜房东的猫《期遇新势界》+《银河迪厅》+《边界》+《newboy》+《云烟成雨》",
+        "url": "https://www.bilibili.com/video/BV1dk4y1N7Yq/",
         "kind": "other"
       }
     ]

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "19b88e22-8015-58b3-bbb5-2e980ef9741e",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 4,
+  "updatedAt": "2026-11-30T15:02:45.053Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -73,8 +73,8 @@
     ],
     "links": [
       {
-        "label": "来源链接",
-        "url": "https://www.bilibili.com/video/BV1C64y1C76d/?spm_id_from=333.788.recommend_more_video.2&vd_source=1bf4ec9100ad145d8bda4444308e0281",
+        "label": "【20150922】房东的猫-南方姑娘/少年锦时",
+        "url": "https://www.bilibili.com/video/BV1C64y1C76d/",
         "kind": "other"
       }
     ]
