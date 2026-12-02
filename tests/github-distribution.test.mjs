@@ -1,17 +1,19 @@
 // SPDX-License-Identifier: Apache-2.0
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {mkdtempSync,rmSync,writeFileSync,symlinkSync,mkdirSync} from 'node:fs';
+import {mkdtempSync,rmSync,writeFileSync,symlinkSync,mkdirSync,readFileSync,copyFileSync} from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {tmpdir} from 'node:os';
-import {join} from 'node:path';
-import {assetName,releaseTag,releaseVersion,planAssets,selectBases,findRelease,restoreDraftRecords} from '../scripts/lib/github-distribution.mjs';
+import {join,basename,dirname} from 'node:path';
+import {assetName,releaseTag,releaseVersion,planAssets,stageUploadAssets,selectBases,findRelease,restoreDraftRecords} from '../scripts/lib/github-distribution.mjs';
 import {fileIntegrity} from '../scripts/lib/file-integrity.mjs';
 import {buildPublicRelease} from '../scripts/lib/distribution.mjs';
+import {verifyRelease} from '../scripts/lib/release.mjs';
 import {source,artist,now} from './fixtures/factory.mjs';
 
 test('logical release/media paths map to constrained GitHub asset names',()=>{
- assert.equal(assetName('releases/42/fddm-public.nexttime',42),'fddm-public.nexttime');
+ assert.equal(assetName('releases/42/fddm-public.nexttime',42),'fddm-public-r42.nexttime');
+ assert.equal(assetName('releases/3/fddm-public.nexttime',3),'fddm-public-r3.nexttime');
  const h='a'.repeat(64);assert.equal(assetName(`media/sha256/aa/${h}.png`,42),`${h}.png`);
  for(const path of ['../private.json','releases/41/manifest.json','releases/42/secret.json','media/sha256/ab/'+h+'.png','latest.json/../x'])assert.throws(()=>assetName(path,42));
  assert.equal(releaseTag(42),'catalog-r42');assert.equal(releaseVersion('catalog-r42'),42);
@@ -44,7 +46,20 @@ test('asset planning includes the public package and no arbitrary local files',a
  const out=mkdtempSync(join(tmpdir(),'fddm-assets-'));t.after(()=>rmSync(out,{recursive:true,force:true}));
  const records=[source(),artist()];const m=await buildPublicRelease({records,out,version:1,publishedAt:now,sourceCommit:'a'.repeat(40)});
  writeFileSync(join(out,'private.json'),'PRIVATE_SENTINEL');
- assert.deepEqual(planAssets(out,m,records).map(a=>a.name).sort(),['fddm-public.nexttime','latest.json','manifest.json','snapshot.ndjson.gz']);
+ assert.deepEqual(planAssets(out,m,records).map(a=>a.name).sort(),['fddm-public-r1.nexttime','latest.json','manifest.json','snapshot.ndjson.gz']);
+});
+test('upload staging uses versioned filenames and readback restores verifiable logical paths',async t=>{
+ const out=mkdtempSync(join(tmpdir(),'fddm-upload-'));t.after(()=>rmSync(out,{recursive:true,force:true}));
+ const records=[source(),artist()];
+ const m=await buildPublicRelease({records,out,version:1,publishedAt:now,sourceCommit:'a'.repeat(40)});
+ const uploads=stageUploadAssets(planAssets(out,m,records),join(out,'upload'));
+ assert.deepEqual(uploads.map(a=>basename(a.file)).sort(),['fddm-public-r1.nexttime','latest.json','manifest.json','snapshot.ndjson.gz']);
+ const packageAsset=uploads.find(a=>a.name==='fddm-public-r1.nexttime');
+ assert.equal(packageAsset.path,'releases/1/fddm-public.nexttime');
+ assert.deepEqual(readFileSync(packageAsset.file),readFileSync(join(out,m.publicPackage.path)));
+ const restored=join(out,'readback');
+ for(const asset of uploads){const file=join(restored,asset.path);mkdirSync(dirname(file),{recursive:true});copyFileSync(asset.file,file);}
+ assert.equal(verifyRelease(join(restored,'releases/1/manifest.json'),{channel:join(restored,'latest.json')}).manifest.stateSha256,m.stateSha256);
 });
 test('release file hashing refuses symlinks and byte limits before consuming content',t=>{
  const out=mkdtempSync(join(tmpdir(),'fddm-integrity-'));t.after(()=>rmSync(out,{recursive:true,force:true}));

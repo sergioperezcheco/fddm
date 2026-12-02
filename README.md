@@ -11,8 +11,9 @@
 ## 下载公共资料
 
 - [最新正式版本和发布说明](https://github.com/solar-42/fddm/releases/latest)
-- [下载完整公共资料包](https://github.com/solar-42/fddm/releases/latest/download/fddm-public.nexttime)
 - [固定订阅入口 latest.json](https://github.com/solar-42/fddm/releases/latest/download/latest.json)
+
+在最新版本页面的 Assets 中下载 `fddm-public-r<版本号>.nexttime`。2026-12-02 起的新发布使用带版本号的附件名；已发布的 r1–r3 保留原名 `fddm-public.nexttime`。请通过版本页面或 `latest.json` 确认版本，不再使用固定的完整包附件地址。
 
 完整包使用 NTIME002 / content v3，包含全部公共记录、墓碑和当前可分发图片，私人分区为 null。首个正式版本 [catalog-r1](https://github.com/solar-42/fddm/releases/tag/catalog-r1) 已于 2026-11-30（北京时间）发布：597 条记录，无实际图片、歌曲/专辑实体和歌词正文；歌单仍随演出记录保存。需支持新版格式的客户端或本仓库 CLI 才能读取，现有 PWA/Swift 界面尚未适配。
 
@@ -65,7 +66,7 @@ npm run verify -- --manifest dist/releases/2/manifest.json --previous dist/relea
 
 ## 维护者发布
 
-审核改动并合入 main，确认 CI 通过后，在 Actions → **Publish public catalog** → Run workflow 中选择 main，输入新版本整数与更新说明。流水线会测试、恢复历史基线、构建、创建草稿、上传、下载回验，然后发布为 Latest。首次输入 `1`；后续使用更大的未公开版本号，无变化不发布。
+审核改动并合入 main，确认 CI 通过后，在 Actions → **Publish public catalog** → Run workflow 中选择 main，输入新版本整数与更新说明。流水线会测试、恢复历史基线、构建、创建草稿、上传、下载回验，然后发布为 Latest。完整包附件自动命名为 `fddm-public-r<版本号>.nexttime`，发布说明使用同一文件名。首次输入 `1`；后续使用更大的未公开版本号，无变化不发布。
 
 本地可先演练（要求工作树干净且 HEAD 等于远端 main）：
 

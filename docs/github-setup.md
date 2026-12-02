@@ -31,6 +31,6 @@ Actions → Publish public catalog，手动指定 main、新整数版本号和�
 
 1. 审核贡献与第三方来源权利，合并到 main。
 2. 确认 CI，通过 Actions 手动发布新版本。
-3. 检查 Release 包含 latest、manifest、snapshot、完整公共包、适用增量及当前图片附件。
+3. 检查 Release 包含 latest、manifest、snapshot、带版本号的完整公共包 `fddm-public-r<版本号>.nexttime`、适用增量及当前图片附件。历史 r1–r3 的完整包仍为原文件名。
 4. 查看运行日志中的状态摘要和包摘要；必要时用仓库 CLI 下载验证。
 5. 错误用新版本修正；撤回先发布替代基线，再下架不应继续分发的旧附件。
