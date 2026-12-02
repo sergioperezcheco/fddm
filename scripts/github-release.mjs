@@ -9,7 +9,7 @@ import {collectMediaFiles} from './lib/media.mjs';
 import {buildPublicRelease} from './lib/distribution.mjs';
 import {verifyRelease} from './lib/release.mjs';
 import {fileIntegrity} from './lib/file-integrity.mjs';
-import {releaseTag,releaseVersion,selectBases,assetName,planAssets,findRelease,restoreDraftRecords} from './lib/github-distribution.mjs';
+import {releaseTag,releaseVersion,selectBases,assetName,planAssets,stageUploadAssets,findRelease,restoreDraftRecords} from './lib/github-distribution.mjs';
 
 const repo='solar-42/fddm';
 const command=(name,argv)=>execFileSync(name,argv,{encoding:'utf8',maxBuffer:16*1024*1024,stdio:['ignore','pipe','pipe']}).trim();
@@ -110,8 +110,9 @@ await main(async()=>{
  const manifestPath=join(out,`releases/${version}/manifest.json`);
  verifyRelease(manifestPath,{previous,channel:join(out,'latest.json')});
  const assets=planAssets(out,manifest,records);
+ const staged=stageUploadAssets(assets,join(out,'github-upload'));
  const counts={};for(const r of records)counts[r.kind]=(counts[r.kind]??0)+1;
- const body=[`公共资料版本 ${version}`,a.summary,`记录：${Object.entries(counts).map(([kind,count])=>`${kind} ${count}`).join('；')}。`,`公共状态 SHA-256：\`${manifest.stateSha256}\``,`完整包 SHA-256：\`${manifest.publicPackage.sha256}\``,`来源提交：\`${sourceCommit}\``,`格式：发布协议 v3；NTIME002 / content v3；私人分区为 null。`,`下载 fddm-public.nexttime 可离线导入。snapshot 和 delta 用于客户端同步，latest.json 为版本入口。`,`第三方资料的来源与权利声明保留；详见仓库 LICENSE 和 DATA_POLICY.md。`,`PWA/原生客户端自动订阅与 Cloudflare 镜像尚未接入。`].join('\n\n')+'\n';
+ const body=[`公共资料版本 ${version}`,a.summary,`记录：${Object.entries(counts).map(([kind,count])=>`${kind} ${count}`).join('；')}。`,`公共状态 SHA-256：\`${manifest.stateSha256}\``,`完整包 SHA-256：\`${manifest.publicPackage.sha256}\``,`来源提交：\`${sourceCommit}\``,`格式：发布协议 v3；NTIME002 / content v3；私人分区为 null。`,`下载 ${assetName(manifest.publicPackage.path,version)} 可离线导入。snapshot 和 delta 用于客户端同步，latest.json 为版本入口。`,`第三方资料的来源与权利声明保留；详见仓库 LICENSE 和 DATA_POLICY.md。`,`PWA/原生客户端自动订阅与 Cloudflare 镜像尚未接入。`].join('\n\n')+'\n';
  const notes=join(out,'release-notes.md');writeFileSync(notes,body);
  if(mode==='prepare'){console.log(`Validated ${assets.length} assets; no GitHub mutation performed`);return;}
  if(!ref)api('git/refs','--method','POST','-f',`ref=refs/tags/${tag}`,'-f',`sha=${sourceCommit}`);
@@ -127,7 +128,7 @@ await main(async()=>{
   download(tag,[asset.name],resume);const actual=fileIntegrity(join(resume,asset.name));
   if(actual.sha256!==expected.sha256)throw new Error(`Draft asset differs: ${asset.name}; never overwrite it`);
  }
- const missing=assets.filter(a=>!uploaded.some(x=>x.name===a.name));
+ const missing=staged.filter(a=>!uploaded.some(x=>x.name===a.name));
  for(let i=0;i<missing.length;i+=20)gh('release','upload',tag,'--repo',repo,...missing.slice(i,i+20).map(a=>a.file));
  const check=join(out,'remote-check');verifyRemoteAssets(tag,assets,check);
  verifyRelease(join(check,`releases/${version}/manifest.json`),{previous,channel:join(check,'latest.json')});

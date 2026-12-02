@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
 import {join} from 'node:path';
-import {mkdirSync} from 'node:fs';
+import {mkdirSync,copyFileSync,constants} from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {loadRecords} from './catalog.mjs';
 import {collectMediaFiles} from './media.mjs';
@@ -35,7 +35,8 @@ export function assetName(path,version) {
  const prefix=`releases/${version}/`;
  if(path.startsWith(prefix)) {
   const name=path.slice(prefix.length);
-  if(/^(manifest\.json|snapshot\.ndjson\.gz|delta-from-[1-9][0-9]*\.ndjson\.gz|fddm-public\.nexttime)$/.test(name))return name;
+  if(name==='fddm-public.nexttime')return `fddm-public-r${version}.nexttime`;
+  if(/^(manifest\.json|snapshot\.ndjson\.gz|delta-from-[1-9][0-9]*\.ndjson\.gz)$/.test(name))return name;
  }
  const media=/^media\/sha256\/([a-f0-9]{2})\/([a-f0-9]{64})\.(png|jpg|webp)$/.exec(path);
  if(media && media[1]===media[2].slice(0,2))return `${media[2]}.${media[3]}`;
@@ -55,4 +56,14 @@ export function planAssets(root,manifest,records) {
  const assets=paths.map(path=>({path,name:assetName(path,version),file:join(root,path),...fileIntegrity(join(root,path))}));
  if(new Set(assets.map(a=>a.name)).size!==assets.length)throw new Error('Duplicate GitHub asset name');
  return assets;
+}
+// gh uses the upload file's basename; preserve logical paths for manifest verification.
+export function stageUploadAssets(assets,dir) {
+ mkdirSync(dir,{recursive:false});
+ return assets.map(asset=>{
+  const file=join(dir,asset.name);copyFileSync(asset.file,file,constants.COPYFILE_EXCL);
+  const actual=fileIntegrity(file);
+  if(actual.bytes!==asset.bytes || actual.sha256!==asset.sha256)throw new Error(`Upload asset changed after validation: ${asset.name}`);
+  return {...asset,file};
+ });
 }

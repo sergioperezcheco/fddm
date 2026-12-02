@@ -5,7 +5,7 @@
 ## 下载入口
 
 - 最新正式版：https://github.com/solar-42/fddm/releases/latest
-- 完整公共包：https://github.com/solar-42/fddm/releases/latest/download/fddm-public.nexttime
+- 完整公共包：在最新正式版页面的 Assets 中下载 `fddm-public-r<releaseVersion>.nexttime`。
 - 固定订阅入口：https://github.com/solar-42/fddm/releases/latest/download/latest.json
 
 读取一次 latest 后固定其中 releaseVersion，后续使用具体标签下载：`https://github.com/solar-42/fddm/releases/download/catalog-r<releaseVersion>/<附件名>`。禁止对每个文件重复使用 latest，以免下载时跨越版本。
@@ -17,10 +17,14 @@ GitHub Release 附件名不能带目录。可信下载器按下表映射逻辑�
 | `releases/42/manifest.json` | `manifest.json` |
 | `releases/42/snapshot.ndjson.gz` | `snapshot.ndjson.gz` |
 | `releases/42/delta-from-41.ndjson.gz` | `delta-from-41.ndjson.gz` |
-| `releases/42/fddm-public.nexttime` | `fddm-public.nexttime` |
+| `releases/42/fddm-public.nexttime` | `fddm-public-r42.nexttime` |
 | `media/sha256/ab/<hash>.jpg` | `<hash>.jpg` |
 
 每版携带该版所有当前 hosted 图片，客户端按 hash 复用本地缓存。GitHub 首版负责分发；Cloudflare 同源镜像尚未部署，PWA 的 GitHub 重定向/CORS 和网络可用性仍需实测。公共下载不需要用户 GitHub 登录，客户端不得内置 GitHub Token。
+
+2026-12-02 起的新发布为完整包附件添加版本号，具体下载地址为 `https://github.com/solar-42/fddm/releases/download/catalog-r<releaseVersion>/fddm-public-r<releaseVersion>.nexttime`。已发布的 r1–r3 保留 `fddm-public.nexttime`，其附件、清单和标签不改写。旧版本按既有附件名下载；新版本按上表映射。`latest.json`、manifest、snapshot、delta 和图片附件的名称规则保持原样。
+
+manifest 的 `publicPackage.path` 与本地 `build` 的逻辑目录继续使用 `releases/<releaseVersion>/fddm-public.nexttime`，保持发布协议 v3 和现有客户端校验兼容。发布器将经过验证的文件复制到本次输出目录的 `github-upload/`，用带版本号的 basename 上传；`--mode prepare` 也会生成该目录供检查。回读时按映射恢复逻辑目录，再校验全部摘要。手动下载后，`nexttime:verify` 可直接校验带版本号的包；使用 `verify` 校验整版时，应先按表恢复逻辑目录。文件名变化不改变包字节、Schema 或摘要。
 
 ## 发布协议 v3
 
@@ -83,7 +87,7 @@ npm run verify -- --manifest dist/local-r1/releases/2/manifest.json --previous d
 
 首选 Actions → **Publish public catalog** → Run workflow → main，输入 version 和 summary。此工作流仅手动触发，不从 PR 或腾讯文档自动发布；相同仓库发布串行执行。
 
-流程：检查已推送 main → 测试/数据/仓库扫描 → 取得最新正式频道和最多 30 个旧基线 → 构建 → 验证 → 保留标签 → 创建 Draft Release → 上传 → 下载全部附件逐字节摘要比对并重新验证 → 检查 Latest 未被其他发布改变 → 正式发布并设为 Latest。
+流程：检查已推送 main → 测试/数据/仓库扫描 → 取得最新正式频道和最多 30 个旧基线 → 构建 → 验证 → 按附件名暂存并校验待上传文件 → 保留标签 → 创建 Draft Release → 上传 → 下载全部附件、恢复逻辑目录、逐字节摘要比对并重新验证 → 检查 Latest 未被其他发布改变 → 正式发布并设为 Latest。
 
 流水线只在发布步骤向 `gh` 传入临时 GITHUB_TOKEN；没有长期个人 Token Secret。PR 校验使用只读权限和可信基线验证器，不运行拥有发布凭据的贡献者脚本。仓库配置见 [GitHub 设置](github-setup.md)。
 
