@@ -1,6 +1,6 @@
 # 公共资料版本发布与持续更新
 
-正式版本采用独立整数 `releaseVersion`，标签为 `catalog-r1`、`catalog-r2`。单条记录的 `revision`、公共记录 Schema、发布协议和 NextTime 内容版本彼此独立。数据先审核进入 main，再生成正式版本。没有变化不发布，删除使用同 ID 墓碑，不让旧 ID 静默消失。
+正式版本采用独立整数 `releaseVersion`，标签为 `catalog-r1`、`catalog-r2`。单条记录的 `revision`、公共记录 Schema、发布协议和 NextTime 内容版本彼此独立。数据先审核进入 main，再生成正式版本。普通发布要求资料有变化；仅调整分发方式时可显式重新打包，公共记录必须与当前最新版本完全一致。删除使用同 ID 墓碑，不让旧 ID 静默消失。
 
 ## 下载入口
 
@@ -101,6 +101,21 @@ npm run release:github -- --version 2 --summary '本次已审核的资料变化'
 ```
 
 默认输出全新 `dist/github-release-*`。GitHub 按标签接口不返回草稿，发布器通过已认证的发布列表查找草稿。修复发布工具后，可从最新 main 重试已有草稿：只恢复预留标签所指祖先提交的 data 与时间，不采用新 main 的资料；重新构建必须与草稿说明中的状态/包摘要及已有附件一致，否则停止。标签不移动。新图片在本地另加 `--media-root media-staging`；运行器只能自动复用上一正式版的同摘要图片，不从来源页面抓取。不要同时本地和 Actions 发布。工作流的串行锁约束 Actions，外部维护者仍应避免并发；脚本在提交前再次核对频道并拒绝同版本覆盖。
+
+## 仅重新打包
+
+当公共记录不变，但需要新的附件名称或打包方式时，在工作流中设置新 `version`、说明原因的 `summary`，并将可选 `repackage_from` 填为当前最新正式版的整数版本号。例如沿用 r3 发布 r4：`version=4`、`repackage_from=3`，新附件为 `fddm-public-r4.nexttime`。普通发布留空此字段，继续拒绝无变化发布。
+
+本地构建和 GitHub 发布命令都支持 `--repackage-from 3`；`build` 仍须用 `--previous` 提供当前基线，`release:github` 自动下载并验证历史基线。例如：
+
+```sh
+npm run release:github -- --version 4 --repackage-from 3 --summary '沿用 r3 数据，完整包改用带版本号文件名' --mode prepare
+# 使用相同参数，将 prepare 改为 publish 执行正式发布
+```
+
+重新打包只接受最新基线，且要求全部公共记录（含 revision、墓碑、图片描述）的 `stateSha256` 不变；有数据变更时必须使用普通发布。新版本保留相同记录与快照内容，版本清单、来源提交、包身份和创建时间可以变化，因此完整包 SHA-256 可以不同。旧标签、附件和记录不改写，私人分区仍为 null。
+
+没有变更的来源版本不生成空增量；其他旧版本到本版的有效累计增量继续提供。客户端若没有适用增量，按现有协议使用快照更新订阅游标，无需更改 Schema。草稿重试应保留原 `repackage_from`、summary 和版本号。
 
 ## 失败、撤回与限制
 

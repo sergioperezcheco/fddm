@@ -62,11 +62,11 @@ npm run build -- --version 2 --out dist --previous dist/releases/1/manifest.json
 npm run verify -- --manifest dist/releases/2/manifest.json --previous dist/releases/1/manifest.json
 ```
 
-`build` 生成发布协议 v3、公共包和快照/增量；上述命令只写本地产物。`--previous` 支持最多 30 个旧 manifest。空基线、无变化、缺少图片、私有分区或完整性错误都会阻止发布。哈希不是作者签名，客户端仍需固定可信下载源。
+`build` 生成发布协议 v3、公共包和快照/增量；上述命令只写本地产物。`--previous` 支持最多 30 个旧 manifest。空基线、未显式声明的无变化发布、缺少图片、私有分区或完整性错误都会阻止发布。哈希不是作者签名，客户端仍需固定可信下载源。
 
 ## 维护者发布
 
-审核改动并合入 main，确认 CI 通过后，在 Actions → **Publish public catalog** → Run workflow 中选择 main，输入新版本整数与更新说明。流水线会测试、恢复历史基线、构建、创建草稿、上传、下载回验，然后发布为 Latest。完整包附件自动命名为 `fddm-public-r<版本号>.nexttime`，发布说明使用同一文件名。首次输入 `1`；后续使用更大的未公开版本号，无变化不发布。
+审核改动并合入 main，确认 CI 通过后，在 Actions → **Publish public catalog** → Run workflow 中选择 main，输入新版本整数与更新说明。流水线会测试、恢复历史基线、构建、创建草稿、上传、下载回验，然后发布为 Latest。完整包附件自动命名为 `fddm-public-r<版本号>.nexttime`，发布说明使用同一文件名。首次输入 `1`；后续使用更大的未公开版本号，普通发布要求资料有变化。仅调整分发文件名或打包方式时，可在 `repackage_from` 填入当前最新版本号；工具强制核对公共记录与该版完全一致。
 
 本地可先演练（要求工作树干净且 HEAD 等于远端 main）：
 
@@ -74,6 +74,8 @@ npm run verify -- --manifest dist/releases/2/manifest.json --previous dist/relea
 npm run release:github -- --version 2 --summary '修正演出资料' --mode prepare
 # 确认已审核且需要正式发布时：
 npm run release:github -- --version 2 --summary '修正演出资料' --mode publish
+# 仅重新打包：例如沿用 r3 全部资料发布 r4
+npm run release:github -- --version 4 --repackage-from 3 --summary '沿用 r3 数据，完整包改用带版本号文件名' --mode prepare
 ```
 
 新图片需在本地以 `--media-root media-staging` 提供获准字节；GitHub 托管运行器只能复用上次发布已有图片，缺图会停止。日常优先使用串行工作流；不要同时在本地与 Actions 发布。失败草稿按同一提交和说明重跑，脚本仅补齐缺失附件并验证已有附件，绝不覆盖。完整流程及仓库保护配置见 [发布指南](docs/releases.md) 和 [GitHub 设置](docs/github-setup.md)。

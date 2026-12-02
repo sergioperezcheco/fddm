@@ -45,9 +45,11 @@ function verifyRemoteAssets(tag,assets,root) {
 }
 
 await main(async()=>{
- const a=args(['version','summary','out','media-root','mode']);
+ const a=args(['version','summary','out','media-root','mode','repackage-from']);
  if(!a.version || !a.summary)throw new Error('--version and --summary are required');
  const version=Number(a.version),tag=releaseTag(version),mode=a.mode??'prepare';
+ const repackageFrom=a['repackage-from']?Number(a['repackage-from']):undefined;
+ if(repackageFrom!==undefined && (!Number.isSafeInteger(repackageFrom) || repackageFrom<1))throw new Error('Invalid repackage source version');
  if(!['prepare','publish'].includes(mode))throw new Error('--mode must be prepare or publish');
  if(command('git',['status','--porcelain']))throw new Error('Commit all reviewed changes before building an official release');
  const toolCommit=command('git',['rev-parse','HEAD']);
@@ -56,6 +58,7 @@ await main(async()=>{
  if(process.env.GITHUB_ACTIONS==='true' && (process.env.GITHUB_REPOSITORY!==repo || process.env.GITHUB_REF!=='refs/heads/main'))throw new Error('Release workflow must run on the upstream main branch');
  const latest=optional('releases/latest');
  const currentVersion=latest?releaseVersion(latest.tag_name):null;
+ if(repackageFrom!==undefined && repackageFrom!==currentVersion)throw new Error('Repackage source must be the latest published version');
  if(currentVersion!==null && version<=currentVersion)throw new Error('Published versions cannot be reused or downgraded');
  if(currentVersion===null && version!==1)throw new Error('First public release must use version 1');
  const existing=releaseByTag(tag);
@@ -106,7 +109,7 @@ await main(async()=>{
   const temporary=join(out,'media-download');download(latest.tag_name,[assetName(f.path,version)],temporary);
   mkdirSync(dirname(join(out,f.path)),{recursive:true});copyFileSync(join(temporary,assetName(f.path,version)),join(out,f.path));
  }
- const manifest=await buildPublicRelease({records,out,version,previous,sourceCommit,publishedAt,summary:a.summary,mediaRoot:a['media-root']});
+ const manifest=await buildPublicRelease({records,out,version,previous,sourceCommit,publishedAt,summary:a.summary,mediaRoot:a['media-root'],repackageFrom});
  const manifestPath=join(out,`releases/${version}/manifest.json`);
  verifyRelease(manifestPath,{previous,channel:join(out,'latest.json')});
  const assets=planAssets(out,manifest,records);
