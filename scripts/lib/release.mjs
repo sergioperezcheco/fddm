@@ -66,10 +66,11 @@ export function verifyRelease(manifestPath,{previous=[],channel,requireBases=tru
   }
   return {manifest:m,records};
 }
-export function buildRelease({records,out,version,publishedAt,sourceCommit,previous=[],summary='公共资料更新',mediaRoot,packageFile,omitLargeDeltas=false}) {
+export function buildRelease({records,out,version,publishedAt,sourceCommit,previous=[],summary='公共资料更新',mediaRoot,packageFile,omitLargeDeltas=false,repackageFrom}) {
   validateRecords(records);
   if(!records.length)throw new Error('No reviewed records; an empty public release is not created');
   if(!Number.isSafeInteger(version) || version<1)throw new Error('Invalid release version');
+  if(repackageFrom!==undefined && (!Number.isSafeInteger(repackageFrom) || repackageFrom<1))throw new Error('Invalid repackage source version');
   const root=resolve(out),dest=join(root,'releases',String(version));if(existsSync(dest))throw new Error('Release exists and is immutable');
   const bases=previous.map(p=>verifyRelease(p,{requireBases:false,verifyMedia:false,verifyPublicPackage:false}));
   if(new Set(bases.map(b=>b.manifest.releaseVersion)).size!==bases.length || bases.length>30)throw new Error('Duplicate or too many delta bases');
@@ -88,7 +89,11 @@ export function buildRelease({records,out,version,publishedAt,sourceCommit,previ
     validateRecords(records,{previousRecords:base.records,allowLaterNewRevision:true});
   }
   const prior=bases.sort((a,b)=>b.manifest.releaseVersion-a.manifest.releaseVersion)[0];
-  if(prior?.manifest.stateSha256===stateHash(records))throw new Error('Catalog unchanged; no release needed');
+  const unchanged=prior?.manifest.stateSha256===stateHash(records);
+  if(repackageFrom!==undefined) {
+    if(!prior || repackageFrom!==prior.manifest.releaseVersion)throw new Error('Repackage source must be the latest baseline version');
+    if(!unchanged)throw new Error('Repackage requires unchanged public data');
+  } else if(unchanged)throw new Error('Catalog unchanged; no release needed');
   const prefix=`releases/${version}`,raw=ndjson(records),snapshot=gzipSync(raw,{level:9});
   const files=new Map([['snapshot.ndjson.gz',snapshot]]),deltas=[];
   for(const base of bases) {

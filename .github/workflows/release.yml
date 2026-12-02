@@ -10,6 +10,11 @@ on:
         description: 'Reviewed public changes in this release'
         required: true
         type: string
+      repackage_from:
+        description: 'Optional: latest version to repackage with identical public data'
+        required: false
+        default: ''
+        type: string
 permissions:
   contents: read
 concurrency:
@@ -40,4 +45,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           RELEASE_VERSION: ${{ inputs.version }}
           RELEASE_SUMMARY: ${{ inputs.summary }}
-        run: npm run release:github -- --version "$RELEASE_VERSION" --summary "$RELEASE_SUMMARY" --mode publish
+          REPACKAGE_FROM: ${{ inputs.repackage_from }}
+        run: npm run release:github -- --version "$RELEASE_VERSION" --summary "$RELEASE_SUMMARY" --repackage-from "$REPACKAGE_FROM" --mode publish

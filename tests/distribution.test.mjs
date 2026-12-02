@@ -62,6 +62,35 @@ test('release v1 baselines can upgrade to v3 without rewriting records',async t=
  await buildPublicRelease({...options,records,out,version:2,previous:[join(out,'releases/1/manifest.json')]});
  assert.equal(verifyRelease(join(out,'releases/2/manifest.json'),{previous:[join(out,'releases/1/manifest.json')]}).manifest.protocolVersion,3);
 });
+test('explicit repackaging preserves records and old releases without an empty delta',async t=>{
+ const out=dir(t);await buildPublicRelease({...options,out});const p1=join(out,'releases/1/manifest.json');
+ const records=structuredClone(options.records);records[2].revision++;records[2].data.title='更正演出';
+ const prior=await buildPublicRelease({...options,records,out,version:2,previous:[p1]});
+ const p2=join(out,'releases/2/manifest.json'),original=readFileSync(p2);
+ const m=await buildPublicRelease({...options,records,out,version:3,previous:[p1,p2],repackageFrom:2,summary:'沿用 r2 数据，调整分发方式'});
+ assert.equal(m.previousReleaseVersion,2);assert.equal(m.stateSha256,prior.stateSha256);
+ assert.deepEqual(m.deltas.map(d=>d.fromVersion),[1]);
+ assert.equal(existsSync(join(out,'releases/3/delta-from-2.ndjson.gz')),false);
+ assert.deepEqual(readFileSync(p2),original);
+ assert.deepEqual(readFileSync(join(out,m.snapshot.path)),readFileSync(join(out,prior.snapshot.path)));
+ const verified=verifyRelease(join(out,'releases/3/manifest.json'),{previous:[p1,p2],channel:join(out,'latest.json')});
+ assert.deepEqual(verified.records,verifyRelease(p2,{previous:[p1]}).records);
+ const pkg=await verifyPackage(join(out,m.publicPackage.path));
+ assert.equal(pkg.manifest.content.private,null);assert.equal(pkg.manifest.content.public.recordSetSha256,prior.stateSha256);
+});
+test('repackaging requires the exact latest baseline and unchanged public data',async t=>{
+ const out=dir(t);
+ await assert.rejects(()=>buildPublicRelease({...options,out,repackageFrom:1}),/repackage.*baseline/i);
+ await buildPublicRelease({...options,out});const p1=join(out,'releases/1/manifest.json');
+ const records=structuredClone(options.records);records[2].revision++;records[2].data.title='有数据变更';
+ const latest=readFileSync(join(out,'latest.json'));
+ for(const repackageFrom of [0,-1,1.5,NaN,'1']) {
+  await assert.rejects(()=>buildPublicRelease({...options,out,version:2,previous:[p1],repackageFrom}),/invalid.*repackage/i);
+ }
+ await assert.rejects(()=>buildPublicRelease({...options,out,version:2,previous:[p1],repackageFrom:2}),/repackage.*latest baseline/i);
+ await assert.rejects(()=>buildPublicRelease({...options,records,out,version:2,previous:[p1],repackageFrom:1}),/repackage.*unchanged/i);
+ assert.deepEqual(readFileSync(join(out,'latest.json')),latest);assert.equal(existsSync(join(out,'releases/2')),false);
+});
 test('every hosted public image is included and missing bytes do not advance the channel',async t=>{
  const out=dir(t),staging=dir(t),records=gallery(),f=records.at(-1).data.files[0];
  await assert.rejects(()=>buildPublicRelease({...options,records,out}),/media|ENOENT|missing/i);
