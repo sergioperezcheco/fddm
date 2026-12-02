@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "793465f7-f6d9-5b51-8a24-6191dd8137e7",
   "kind": "event",
-  "revision": 6,
-  "updatedAt": "2026-11-30T15:02:45.053Z",
+  "revision": 7,
+  "updatedAt": "2026-12-02T04:28:01.733Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -37,7 +37,7 @@
     "location": {
       "mode": "physical",
       "countryCode": null,
-      "region": "美国",
+      "region": "北美",
       "city": "华盛顿",
       "venue": "Union Stage",
       "address": "华盛顿",

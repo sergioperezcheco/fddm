@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "1315f7cf-a698-5665-9808-6b70485e99bb",
   "kind": "event",
-  "revision": 1,
-  "updatedAt": "2026-11-29T16:41:09.769Z",
+  "revision": 2,
+  "updatedAt": "2026-12-02T04:28:01.733Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -29,7 +29,7 @@
     "location": {
       "mode": "physical",
       "countryCode": null,
-      "region": "马来西亚",
+      "region": "东南亚",
       "city": "吉隆坡",
       "venue": null,
       "address": "吉隆坡",
