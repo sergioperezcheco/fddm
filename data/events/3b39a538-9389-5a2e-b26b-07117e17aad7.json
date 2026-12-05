@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "3b39a538-9389-5a2e-b26b-07117e17aad7",
   "kind": "event",
-  "revision": 5,
-  "updatedAt": "2026-11-30T15:02:45.053Z",
+  "revision": 6,
+  "updatedAt": "2026-12-05T12:21:54.498Z",
   "sources": [
     {
       "sourceId": "2b45e5cf-d296-5b9c-bdfb-7ed10610a876",
@@ -145,6 +145,11 @@
       {
         "label": "房东的猫 4K | 北京外国语大学草坪音乐节",
         "url": "https://www.bilibili.com/video/BV1hxp76ZEKD/?spm_id_from=333.788.videopod.sections&vd_source=1bf4ec9100ad145d8bda4444308e0281&p=2",
+        "kind": "other"
+      },
+      {
+        "label": "房东的猫北外全程 | 北京外国语大学草坪音乐节",
+        "url": "https://www.bilibili.com/video/BV1VypE6vE8d/",
         "kind": "other"
       },
       {
